@@ -5,7 +5,7 @@
   - Live area: 14x14 px, 1 px margin (guides at 1 and 15)
   - Grid: 0.5 px (snap 1 px stroke centerlines to x.5)
   - Default stroke: 1 px, round join/cap, no fill
-  - Tone swatches in <defs> (Gray #A8A8A8 default + accents)
+  - Tone swatches in <defs> (Gray #8f8f8f default + accents)
   Draw inside the guides, then Path > Stroke to Path before export.
 -->
 
@@ -93,17 +93,17 @@
        only_selected="false"
        hide_knots="false" />
     <!-- Dual Tone palette (from STYLE_GUIDE.md) -->
-    <!-- Gray  #A8A8A8  default base icon color -->
-    <!-- Green #499C54  action        Red #C80000 error/stop -->
-    <!-- Yellow #FFD700 warning       Blue #0065C7 information -->
-    <!-- Orange #FF7F27 interaction -->
+    <!-- Gray  #8f8f8f  default base icon color -->
+    <!-- Green #4ca157  action        Red #C80000 error/stop -->
+    <!-- Yellow #FFD700 warning       Blue #0086ff information -->
+    <!-- Orange #f26300 interaction -->
     <inkscape:swatch
        id="tone-gray"
-       style="fill:#a8a8a8;stroke:#a8a8a8"
+       style="fill:#8f8f8f;stroke:#8f8f8f"
        inkscape:label="Gray (default)" />
     <inkscape:swatch
        id="tone-green"
-       style="fill:#499c54;stroke:#499c54"
+       style="fill:#4ca157;stroke:#4ca157"
        inkscape:label="Green (action)" />
     <inkscape:swatch
        id="tone-red"
@@ -115,11 +115,11 @@
        inkscape:label="Yellow (warning)" />
     <inkscape:swatch
        id="tone-blue"
-       style="fill:#0065c7;stroke:#0065c7"
+       style="fill:#0086ff;stroke:#0086ff"
        inkscape:label="Blue (information)" />
     <inkscape:swatch
        id="tone-orange"
-       style="fill:#ff7f27;stroke:#ff7f27"
+       style="fill:#f26300;stroke:#f26300"
        inkscape:label="Orange (interaction)" />
     <inkscape:path-effect
        effect="fillet_chamfer"
@@ -215,13 +215,13 @@
      inkscape:groupmode="layer"
      id="layer-icon"
      inkscape:label="icon"
-     style="fill:none;stroke:#a8a8a8;stroke-width:1;stroke-linecap:round;stroke-linejoin:round">
+     style="fill:none;stroke:#8f8f8f;stroke-width:1;stroke-linecap:round;stroke-linejoin:round">
     <path
        id="path5-1"
-       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#7a7a7a;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000;fill-opacity:1"
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000;fill-opacity:1"
        d="M 5.5,1 A 0.4999955,0.4999955 0 0 1 6,1.5 0.4999955,0.4999955 0 0 1 5.5,2 H 2 V 14 H 5.5 A 0.4999955,0.4999955 0 0 1 6,14.5 0.4999955,0.4999955 0 0 1 5.5,15 h -4 A 0.5,0.5 0 0 1 1.43555,14.9961 0.4999955,0.4999955 0 0 1 1.0000001,14.5 V 1.5 A 0.4999955,0.4999955 0 0 1 1.5,1 Z" />
     <path
-       style="fill:#7a7a7a;stroke:none;stroke-width:0.912871;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;fill-opacity:1"
+       style="fill:#8f8f8f;stroke:none;stroke-width:0.912871;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;fill-opacity:1"
        id="rect1"
        width="5"
        height="14"
