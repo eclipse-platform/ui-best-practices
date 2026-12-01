@@ -60,18 +60,18 @@ The key element provides the second visual tone of the icon.
 
 ### **Coloring**
 
-<img width=25% height=25% alt="Bildschirmfoto 2026-11-25 um 14 40 55" src="https://github.com/user-attachments/assets/678865a2-729e-41af-8c13-c3a9f25d93db" />
+<img width=25% height=25% alt="Bildschirmfoto 2026-12-01 um 15 27 49" src="https://github.com/user-attachments/assets/198e8119-fcc1-4370-a8e9-29f814ffa25e" />
 
 Each color has a specific meaning and should be applied consistently:
 
 | Color       | Purpose                                          | Hex-Code        |
 |-------------|--------------------------------------------------|-----------------|
-| **Gray**    | Default color for all base icons                      | `#7A7A7A`       |
-  | **Green**   | Indicates action (e.g. "Run")                   | `#499C54` |
-  | **Red**     | Error, alert, or stop (e.g. "Stop")             | `#EB1C24` |
-  | **Yellow**  | Warnings                                         | `#A88A00` |
-  | **Blue**    | General Information                              | `#0086FF` |
-  | **Orange**  | Interaction (e.g. "Pause")                      | `#D55E00` |
+| **Gray**    | Default color for all base icons                 | `#8F8F8F`       |
+  | **Green**   | Indicates action (e.g. "Run")                  | `#4CA157` |
+  | **Red**     | Error, alert, or stop (e.g. "Stop")            | `#EB1C24` |
+  | **Yellow**  | Warnings                                       | `#FEBB00` |
+  | **Blue**    | General Information                            | `#0086FF` |
+  | **Orange**  | Interaction (e.g. "Pause")                     | `#F26300` |
   
 ---
 
