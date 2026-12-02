@@ -7,7 +7,7 @@
    version="1.1"
    id="svg6"
    sodipodi:docname="new-enum.svg"
-   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
    inkscape:export-filename="import_config_obj_16x16.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
@@ -24,13 +24,13 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:zoom="14.133223"
-     inkscape:cx="9.1274297"
-     inkscape:cy="13.90341"
-     inkscape:window-width="1972"
-     inkscape:window-height="1211"
-     inkscape:window-x="1711"
-     inkscape:window-y="131"
+     inkscape:zoom="18.064546"
+     inkscape:cx="7.1964165"
+     inkscape:cy="5.8678473"
+     inkscape:window-width="1728"
+     inkscape:window-height="1005"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg6"
      showguides="true"
@@ -54,11 +54,11 @@
   <defs
      id="defs6" />
   <path
-     id="path1"
-     style="fill:#a8a8a8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
-     d="M 8 0 A 7.9999995 7.9999995 0 0 0 0 8 A 7.9999995 7.9999995 0 0 0 8 16 A 7.9999995 7.9999995 0 0 0 9.6484375 15.828125 C 9.5562885 15.569739 9.5058594 15.293288 9.5058594 15.005859 L 9.5058594 14.503906 L 9.0039062 14.503906 C 8.4502132 14.503908 7.9324797 14.315043 7.5136719 14 L 6 14 A 1.000005 1.000005 0 0 1 5 13 L 5 8 L 5 3 A 1 1 0 0 1 6 2 L 10.285156 2 A 1 1 0 0 1 11.285156 3 A 1 1 0 0 1 10.285156 4 L 7 4 L 7 7 L 9.2871094 7 A 1 1 0 0 1 10.091797 7.40625 C 10.551732 6.8557514 11.2394 6.4999978 12 6.5 C 13.362944 6.500002 14.503906 7.6387671 14.503906 9.0019531 L 14.503906 9.4960938 L 15.005859 9.4960938 C 15.293736 9.496094 15.571355 9.5476031 15.830078 9.640625 A 7.9999995 7.9999995 0 0 0 16 8 A 7.9999995 7.9999995 0 0 0 8 0 z M 9.5058594 8.9765625 A 1 1 0 0 1 9.2871094 9 L 7 9 L 7 10.513672 C 7.4601747 9.8995499 8.1927232 9.496092 9.0039062 9.4960938 L 9.5058594 9.4960938 L 9.5058594 9.0019531 C 9.5058594 8.9930603 9.5057633 8.985436 9.5058594 8.9765625 z " />
+     id="path11"
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+     d="M 8 1 A 7 7 0 0 0 1 8 A 7 7 0 0 0 8 15 A 7 7 0 0 0 10.013672 14.703125 C 10.004235 14.636326 10.000001 14.569035 10 14.5 L 10 13 L 8.5 13 L 5.5 13 A 0.5 0.5 0 0 1 5 12.5 L 5 8 L 5 3.5 A 0.5 0.5 0 0 1 5.5 3 L 10.5 3 A 0.5 0.5 0 0 1 11 3.5 A 0.5 0.5 0 0 1 10.5 4 L 6 4 L 6 7.5 L 8.5 7.5 A 0.49999851 0.49999851 0 0 1 9 8 A 0.49999851 0.49999851 0 0 1 8.5 8.5 L 6 8.5 L 6 12 L 7.0878906 12 C 7.0308147 11.842999 7.0000018 11.674542 7 11.5 C 7.0000082 10.683426 7.6834257 10.000008 8.5 10 L 10 10 L 10 8.5 C 10.000008 7.6834257 10.683426 7.0000082 11.5 7 C 12.316574 7.0000082 12.999992 7.6834257 13 8.5 L 13 10 L 14.5 10 C 14.569035 10.000001 14.636326 10.004235 14.703125 10.013672 A 7 7 0 0 0 15 8 A 7 7 0 0 0 8 1 z " />
   <path
-     id="path1-2"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#499c54;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
-     d="m 12.000001,8 a 1,1 0 0 0 -1.000002,1 v 2 H 9.0000012 a 1,1 0 0 0 -1.0000026,1 1,1 0 0 0 1.0000026,1 h 1.9999978 v 2 A 1,1 0 0 0 12.000001,16 1,1 0 0 0 13,15 v -2 h 2.000001 A 1,1 0 0 0 16,12 1,1 0 0 0 15.000001,11 H 13 V 9 A 1,1 0 0 0 12.000001,8 Z" />
+     id="path5"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#4ca157;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000"
+     d="M 11.5,8 A 0.50000501,0.50000501 0 0 0 11,8.5 V 11 H 8.5 A 0.50000501,0.50000501 0 0 0 8,11.5 0.50000501,0.50000501 0 0 0 8.5,12 H 11 v 2.5 A 0.50000501,0.50000501 0 0 0 11.5,15 0.50000501,0.50000501 0 0 0 12,14.5 V 12 h 2.5 A 0.50000501,0.50000501 0 0 0 15,11.5 0.50000501,0.50000501 0 0 0 14.5,11 H 12 V 8.5 A 0.50000501,0.50000501 0 0 0 11.5,8 Z" />
 </svg>

@@ -26,9 +26,9 @@
      inkscape:deskcolor="#545454"
      inkscape:zoom="26.942836"
      inkscape:cx="6.792158"
-     inkscape:cy="5.9570566"
+     inkscape:cy="5.9384988"
      inkscape:window-width="1728"
-     inkscape:window-height="990"
+     inkscape:window-height="1005"
      inkscape:window-x="0"
      inkscape:window-y="33"
      inkscape:window-maximized="1"
@@ -423,11 +423,14 @@
        hide_knots="false" />
   </defs>
   <path
-     id="rect1"
-     style="stroke:#a8a8a8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
-     d="M 1,1 H 15 V 15 H 1 Z" />
-  <path
      id="path1"
-     style="fill:#a8a8a8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
-     d="M 10,8 A 2,2 0 0 1 8,10 2,2 0 0 1 6,8 2,2 0 0 1 8,6 2,2 0 0 1 10,8 Z" />
+     style="fill:#8f8f8f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill-opacity:1"
+     d="m 10,8 a 2,2 0 0 1 -2.0000003,2 2,2 0 0 1 -2,-2 2,2 0 0 1 2,-2 A 2,2 0 0 1 10,8 Z" />
+  <rect
+     style="fill:none;stroke:#8f8f8f;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+     id="rect2"
+     width="13"
+     height="13"
+     x="1.5"
+     y="1.5" />
 </svg>

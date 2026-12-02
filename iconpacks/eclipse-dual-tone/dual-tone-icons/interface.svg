@@ -6,7 +6,7 @@
    fill="none"
    version="1.1"
    id="svg6"
-   sodipodi:docname="interface 1.svg"
+   sodipodi:docname="interface.svg"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
    inkscape:export-filename="import_config_obj_16x16.png"
    inkscape:export-xdpi="96"
@@ -24,9 +24,9 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:zoom="31.127056"
-     inkscape:cx="5.9915722"
-     inkscape:cy="9.4290961"
+     inkscape:zoom="25.999132"
+     inkscape:cx="2.4231578"
+     inkscape:cy="7.2887049"
      inkscape:window-width="1728"
      inkscape:window-height="990"
      inkscape:window-x="0"
@@ -423,7 +423,7 @@
        hide_knots="false" />
   </defs>
   <path
-     id="path2"
-     style="fill:#a8a8a8;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"
-     d="M 8.0214844,0 A 8,7.9997372 0 0 0 4.0234375,1.058559 8,7.9997372 0 0 0 1.0488281,11.960545 8,7.9997372 0 0 0 11.943359,14.960447 8,7.9997372 0 0 0 14.96875,4.0721318 L 14.93164,4.0076809 A 8,7.9997372 0 0 0 8.0214844,0 Z M 6.3105469,1.7597078 H 9.6894531 A 1,0.99996715 0 0 1 10.689453,2.7596749 1,0.99996715 0 0 1 9.6894531,3.7596421 H 9 v 8.4801899 h 0.6894531 a 1,0.99996715 0 0 1 0.9999999,0.999967 1,0.99996715 0 0 1 -0.9999999,0.999967 H 6.3105469 a 1,0.99996715 0 0 1 -1,-0.999967 1,0.99996715 0 0 1 1,-0.999967 H 7 V 3.7596421 H 6.3105469 a 1,0.99996715 0 0 1 -1,-0.9999672 1,0.99996715 0 0 1 1,-0.9999671 z" />
+     id="path1"
+     style="fill:#8f8f8f;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;fill-opacity:1"
+     d="M 8 1 A 7 7 0 0 0 1 8 A 7 7 0 0 0 8 15 A 7 7 0 0 0 15 8 A 7 7 0 0 0 8 1 z M 7 2 L 9 2 A 0.49999851 0.49999851 0 0 1 9.5 2.5 A 0.49999851 0.49999851 0 0 1 9 3 L 8.5 3 L 8.5 13 L 9 13 A 0.49999851 0.49999851 0 0 1 9.5 13.5 A 0.49999851 0.49999851 0 0 1 9 14 L 7 14 A 0.49999851 0.49999851 0 0 1 6.5 13.5 A 0.49999851 0.49999851 0 0 1 7 13 L 7.5 13 L 7.5 3 L 7 3 A 0.49999851 0.49999851 0 0 1 6.5 2.5 A 0.49999851 0.49999851 0 0 1 7 2 z " />
 </svg>
