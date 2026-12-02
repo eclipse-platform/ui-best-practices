@@ -1,41 +1,46 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  Eclipse Dual Tone icon template
+  - Canvas: 16x16 px
+  - Live area: 14x14 px, 1 px margin (guides at 1 and 15)
+  - Grid: 0.5 px (snap 1 px stroke centerlines to x.5)
+  - Default stroke: 1 px, round join/cap, no fill
+  - Tone swatches in <defs> (Gray #A8A8A8 default + accents)
+  Draw inside the guides, then Path > Stroke to Path before export.
+-->
+
 <svg
    width="16"
    height="16"
    viewBox="0 0 16 16"
-   fill="none"
    version="1.1"
-   id="svg6"
+   id="svg-dual-tone-template"
    sodipodi:docname="annotation-package-private.svg"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
-   inkscape:export-filename="import_config_obj_16x16.png"
-   inkscape:export-xdpi="96"
-   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:sodipodi0="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd">
   <sodipodi:namedview
-     id="namedview6"
+     id="namedview1"
      pagecolor="#ffffff"
-     bordercolor="#0c0005"
-     borderopacity="0.36078431"
-     inkscape:showpageshadow="0"
-     inkscape:pageopacity="0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#ffffff"
-     inkscape:zoom="19.987395"
-     inkscape:cx="7.0544461"
-     inkscape:cy="8.9806601"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="34.427568"
+     inkscape:cx="6.4337975"
+     inkscape:cy="8.9753653"
      inkscape:window-width="1728"
-     inkscape:window-height="990"
+     inkscape:window-height="999"
      inkscape:window-x="0"
      inkscape:window-y="33"
      inkscape:window-maximized="0"
-     inkscape:current-layer="svg6"
-     showguides="true"
-     showgrid="true"
-     inkscape:lockguides="false">
+     inkscape:current-layer="layer-icon"
+     showgrid="true">
     <inkscape:grid
        id="grid1"
        units="px"
@@ -52,17 +57,161 @@
        visible="true" />
   </sodipodi:namedview>
   <defs
-     id="defs6" />
-  <path
-     id="path1-2"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-width:3.77953;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
-     d="M 7.7558594 0.00390625 C 6.2500945 0.04962415 4.7481962 0.51874005 3.4453125 1.4199219 C 0.46729233 3.479766 -0.75312051 7.2993626 0.47070312 10.707031 C 1.4633077 13.470882 3.8693392 15.415367 6.6679688 15.888672 C 6.5599998 15.611573 6.5 15.311504 6.5 15 L 6.5 13.8125 C 4.6137552 13.328553 3.0330586 11.943199 2.3457031 10.029297 C 1.4249614 7.4655436 2.3434759 4.6161261 4.5839844 3.0664062 C 6.8244926 1.516686 9.8121946 1.6620324 11.886719 3.4277344 C 13.721818 4.9896537 14.42377 7.462871 13.75 9.7148438 A 2.5 2.5 0 0 1 14.166016 10.251953 L 14.177734 10.273438 A 2.5 2.5 0 0 1 14.423828 10.888672 C 14.60913 10.843662 14.802385 10.820312 15 10.820312 C 15.160834 10.820312 15.317657 10.837017 15.470703 10.867188 C 16.675721 7.7247845 15.7819 4.1160996 13.185547 1.90625 C 11.806848 0.73278947 10.118338 0.095754525 8.4003906 0.009765625 C 8.1856473 -0.000983075 7.9709686 -0.00262495 7.7558594 0.00390625 z M 10.017578 4.1054688 A 1.0002809 1.0001711 0 0 0 9.0917969 4.7363281 C 8.5462311 4.4254212 7.9164057 4.2460938 7.2480469 4.2460938 C 5.1882467 4.2460938 3.4960935 5.9384727 3.4960938 7.9980469 C 3.4960938 9.9983842 5.0933625 11.650725 7.0722656 11.744141 C 7.5337772 11.183114 8.2304073 10.820312 9 10.820312 C 9.197615 10.820312 9.3908699 10.843659 9.5761719 10.888672 A 2.5 2.5 0 0 1 10.757812 9.3300781 A 2.5 2.5 0 0 1 11.029297 9.1953125 L 11.023438 5.1035156 A 1.0002809 1.0001711 0 0 0 10.017578 4.1054688 z M 7.2480469 6.2480469 C 8.226666 6.2480473 8.9980469 7.0195355 8.9980469 7.9980469 C 8.9980469 8.9765579 8.226666 9.7480469 7.2480469 9.7480469 C 6.2694285 9.7480469 5.5 8.9765579 5.5 7.9980469 C 5.5 7.0195355 6.2694285 6.2480473 7.2480469 6.2480469 z " />
-  <path
-     id="path1-2-9"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#0065c7;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;fill-opacity:1"
-     d="m 9,12.320312 a 1,1 0 0 0 -1,1 V 15 a 1,1 0 0 0 1,1 h 6 a 1,1 0 0 0 1,-1 v -1.679688 a 1,1 0 0 0 -1,-1 1,1 0 0 0 -1,1 V 14 h -4 v -0.679688 a 1,1 0 0 0 -1,-1 z" />
-  <path
-     id="path4-14"
-     style="stroke:#0065c7;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
-     d="m 11.998673,11.5 a 0.00301576,0.00443773 0 0 1 -0.0012,0.006 0.00301576,0.00443773 0 0 1 -0.0041,-0.0017 0.00301576,0.00443773 0 0 1 0.0011,-0.006 0.00301576,0.00443773 0 0 1 0.0041,0.0016" />
+     id="defs-tones">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
+       radius="1"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <!-- Dual Tone palette (from STYLE_GUIDE.md) -->
+    <!-- Gray  #A8A8A8  default base icon color -->
+    <!-- Green #499C54  action        Red #C80000 error/stop -->
+    <!-- Yellow #FFD700 warning       Blue #0065C7 information -->
+    <!-- Orange #FF7F27 interaction -->
+    <inkscape:swatch
+       id="tone-gray"
+       style="fill:#a8a8a8;stroke:#a8a8a8"
+       inkscape:label="Gray (default)" />
+    <inkscape:swatch
+       id="tone-green"
+       style="fill:#499c54;stroke:#499c54"
+       inkscape:label="Green (action)" />
+    <inkscape:swatch
+       id="tone-red"
+       style="fill:#c80000;stroke:#c80000"
+       inkscape:label="Red (error)" />
+    <inkscape:swatch
+       id="tone-yellow"
+       style="fill:#ffd700;stroke:#ffd700"
+       inkscape:label="Yellow (warning)" />
+    <inkscape:swatch
+       id="tone-blue"
+       style="fill:#0065c7;stroke:#0065c7"
+       inkscape:label="Blue (information)" />
+    <inkscape:swatch
+       id="tone-orange"
+       style="fill:#ff7f27;stroke:#ff7f27"
+       inkscape:label="Orange (interaction)" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect2-2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
+       radius="1"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect2-2-2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
+       radius="1"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <sodipodi0:namedview
+     id="namedview-template"
+     pagecolor="#ffffff"
+     bordercolor="#0c0005"
+     inkscape:deskcolor="#ffffff"
+     inkscape:document-units="px"
+     inkscape:bbox-paths="true"
+     inkscape:bbox-nodes="true"
+     showgrid="true"
+     inkscape:snap-grids="true"
+     inkscape:snap-to-guides="true"
+     inkscape:snap-page="true"
+     inkscape:object-nodes="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:snap-midpoints="true"
+     inkscape:zoom="32"
+     inkscape:cx="8"
+     inkscape:cy="8">
+    <!-- 0.5 px grid: lands stroke centerlines on x.5 for crisp 1 px strokes -->
+    <inkscape:grid
+       id="grid-half-px"
+       type="xygrid"
+       units="px"
+       spacingx="0.5"
+       spacingy="0.5"
+       empspacing="2"
+       color="#3f3fff"
+       opacity="0.12"
+       empcolor="#3f3fff"
+       empopacity="0.24" />
+    <!-- 14x14 live area: 1 px margin on every side -->
+    <sodipodi0:guide
+       id="guide-left"
+       position="1,8"
+       orientation="1,0"
+       inkscape:locked="true"
+       inkscape:label="live area" />
+    <sodipodi0:guide
+       id="guide-right"
+       position="15,8"
+       orientation="1,0"
+       inkscape:locked="true" />
+    <sodipodi0:guide
+       id="guide-top"
+       position="8,15"
+       orientation="0,1"
+       inkscape:locked="true" />
+    <sodipodi0:guide
+       id="guide-bottom"
+       position="8,1"
+       orientation="0,1"
+       inkscape:locked="true" />
+  </sodipodi0:namedview>
+  <!-- Locked reference layer: live-area outline + default-style sample. Hide or delete before export. -->
+  <!-- Draw your icon here. New shapes inherit this 1 px round-stroke default style. -->
+  <g
+     inkscape:groupmode="layer"
+     id="layer-icon"
+     inkscape:label="icon"
+     style="fill:none;stroke:#a8a8a8;stroke-width:1;stroke-linecap:round;stroke-linejoin:round">
+    <path
+       id="path3"
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke:none;stroke-linecap:butt;stroke-linejoin:miter;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1;fill-opacity:1"
+       d="M 7.4785156 1.0195312 C 6.038082 1.1271484 4.6308177 1.6804295 3.4746094 2.6601562 C 1.1621927 4.6196094 0.37407929 7.8497098 1.5234375 10.654297 C 2.4854378 13.001706 4.6226718 14.608806 7.0664062 14.9375 C 7.0634461 14.928077 7.063314 14.917696 7.0605469 14.908203 C 7.0448574 14.854438 7.0329462 14.800029 7.0234375 14.744141 C 7.0212322 14.731045 7.0174762 14.718278 7.015625 14.705078 C 7.0060967 14.637962 7 14.569375 7 14.5 L 7 13.916016 C 4.9878954 13.577116 3.2466596 12.226018 2.4472656 10.275391 C 1.4607089 7.8680593 2.1362209 5.1037801 4.1210938 3.421875 C 6.1059667 1.7399698 8.943492 1.5281912 11.15625 2.8964844 C 13.369008 4.2647775 14.446015 6.8985814 13.828125 9.4257812 A 0.499998 0.499998 0 0 0 13.818359 9.4785156 C 13.77426 9.6358869 13.673662 9.9432534 13.494141 10.242188 C 13.372776 10.444275 13.235885 10.62612 13.0625 10.759766 C 13.226998 10.965672 13.352157 11.204405 13.425781 11.462891 C 13.623193 11.258697 13.875961 11.108964 14.158203 11.041016 C 14.230482 10.947122 14.295575 10.851043 14.351562 10.757812 C 14.708483 10.163495 14.824219 9.5722656 14.824219 9.5722656 A 0.49999899 0.49999899 0 0 0 14.832031 9.5195312 C 15.477542 6.6190399 14.217915 3.6152199 11.681641 2.046875 C 10.392687 1.2498305 8.9189492 0.91191432 7.4785156 1.0195312 z M 8 5 C 6.3490679 5 5 6.3490675 5 8 C 4.9999998 9.6509326 6.3490678 11 8 11 C 8.7840199 11 9.4994501 10.695561 10.035156 10.199219 C 10.056445 10.28454 10.091868 10.402894 10.146484 10.537109 C 10.393587 10.307974 10.696036 10.139022 11.03125 10.056641 C 11.00751 9.9817248 11.000896 9.9333658 11 9.9277344 L 11 8 L 11 5.5 A 0.49999899 0.49999899 0 0 0 10.5 5 A 0.49999899 0.49999899 0 0 0 10 5.5 L 10 5.7675781 C 9.4683818 5.2905024 8.7667465 5.0000001 8 5 z M 8 6 C 9.1104921 6.0000002 10 6.889507 10 8 C 10 9.1104931 9.1104922 9.9999998 8 10 C 6.8895077 10 5.9999999 9.1104933 6 8 C 6 6.8895068 6.8895078 6 8 6 z " />
+    <path
+       id="path6"
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#0086ff;stroke:none;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1;fill-opacity:1"
+       d="M 8.5 12 A 0.5 0.5 0 0 0 8 12.5 L 8 14.5 A 0.5 0.5 0 0 0 8.5 15 L 14.5 15 A 0.5 0.5 0 0 0 15 14.5 L 15 12.5 A 0.5 0.5 0 0 0 14.5 12 A 0.5 0.5 0 0 0 14 12.5 L 14 14 L 9 14 L 9 12.5 A 0.5 0.5 0 0 0 8.5 12 z " />
+    <circle
+       style="fill:#0086ff;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path7"
+       cx="11.5"
+       cy="12"
+       r="1" />
+  </g>
 </svg>
