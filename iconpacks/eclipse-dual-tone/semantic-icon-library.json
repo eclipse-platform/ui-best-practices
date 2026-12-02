@@ -1,6 +1,8 @@
 {
   "application-model.svg" : "Indicates an e4 application model.",
   "java-applet.svg" : "Indicates a Java applet launch configuration.",
+  "autoformat-menu.svg" : "Automatically formats the source code in the editor.",
+  "method-result.svg" : "Displays the return value of the last executed method in a debug session.",
   "breakpoint-installed.svg" : "Indicates an installed (pending) breakpoint.",
   "java-classload-breakpoint.svg" : "Indicates a Java class load breakpoint.",
   "java-method-breakpoint.svg" : "Indicates a Java method breakpoint.",
