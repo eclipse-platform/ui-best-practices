@@ -25,7 +25,7 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
      inkscape:zoom="19.987395"
-     inkscape:cx="8.7805339"
+     inkscape:cx="8.8055497"
      inkscape:cy="10.681732"
      inkscape:window-width="1728"
      inkscape:window-height="990"
@@ -54,15 +54,17 @@
   <defs
      id="defs6" />
   <path
-     id="path1"
-     style="fill:#a8a8a8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
-     d="M 8,0 A 7.9999995,8.0560539 0 0 0 0,8.0560544 7.9999995,8.0560539 0 0 0 6.6679688,16.000001 C 6.5600351,15.721 6.5,15.418734 6.5,15.105102 V 14.098095 H 6 A 1.000005,1.0070118 0 0 1 5,13.091088 V 8.0560544 3.0210204 A 1,1.0070068 0 0 1 6,2.0140136 h 4.285156 a 1,1.0070068 0 0 1 1,1.0070068 1,1.0070068 0 0 1 -1,1.0070068 H 7 V 7.0490476 H 9.2871094 A 1,1.0070068 0 0 1 10.287109,8.0560544 1,1.0070068 0 0 1 9.2871094,9.0630612 H 7 v 2.8538408 c 0.4591405,-0.61669 1.1896436,-1.020774 2,-1.020774 0.197615,1e-6 0.3908699,0.02351 0.5761719,0.06884 a 2.5,2.517517 0 0 1 1.1816401,-1.5695149 2.5,2.517517 0 0 1 1.248047,-0.3323909 2.5,2.517517 0 0 1 2.160157,1.2607248 l 0.01172,0.02164 a 2.5,2.517517 0 0 1 0.246094,0.619545 c 0.185302,-0.04533 0.378557,-0.06884 0.576172,-0.06884 0.159959,0 0.316487,0.01517 0.46875,0.04523 A 7.9999995,8.0560539 0 0 0 16,8.0560544 7.9999995,8.0560539 0 0 0 8,0 Z" />
+     id="path11"
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+     d="M 8 1 A 7 7 0 0 0 1 8 A 7 7 0 0 0 7.0664062 14.9375 C 7.0228059 14.798584 7 14.65162 7 14.5 L 7 13 L 5.5 13 A 0.5 0.5 0 0 1 5 12.5 L 5 8 L 5 3.5 A 0.5 0.5 0 0 1 5.5 3 L 10.5 3 A 0.5 0.5 0 0 1 11 3.5 A 0.5 0.5 0 0 1 10.5 4 L 6 4 L 6 7.5 L 8.5 7.5 A 0.49999851 0.49999851 0 0 1 9 8 A 0.49999851 0.49999851 0 0 1 8.5 8.5 L 6 8.5 L 6 12 L 7.0878906 12 C 7.2978335 11.422485 7.8579594 11 8.5 11 C 8.9177217 11 9.2998493 11.178873 9.5742188 11.462891 C 9.8127626 10.625316 10.59285 10 11.5 10 C 12.40715 10 13.187237 10.625315 13.425781 11.462891 C 13.659817 11.220625 13.972142 11.055212 14.318359 11.011719 A 7 7 0 0 0 15 8 A 7 7 0 0 0 8 1 z " />
   <path
-     id="path1-2-9"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#0065c7;fill-opacity:1;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
-     d="m 8.9999998,12.320312 a 1,1 0 0 0 -1,1 V 15 a 1,1 0 0 0 1,1 H 15 a 1,1 0 0 0 1,-1 v -1.679688 a 1,1 0 0 0 -1,-1 1,1 0 0 0 -1,1 V 14 H 9.9999998 v -0.679688 a 1,1 0 0 0 -1,-1 z" />
-  <path
-     id="path4-14-4"
-     style="stroke:#0065c7;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
-     d="m 11.995797,11.5 a 0.00186138,0.00443773 0 0 0 7.1e-4,0.006 0.00186138,0.00443773 0 0 0 0.0025,-0.0017 0.00186138,0.00443773 0 0 0 -6.74e-4,-0.006 0.00186138,0.00443773 0 0 0 -0.0025,0.0016" />
+     id="path6"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#0086ff;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000"
+     d="M 8.5,12 A 0.5,0.5 0 0 0 8,12.5 v 2 A 0.5,0.5 0 0 0 8.5,15 h 6 A 0.5,0.5 0 0 0 15,14.5 v -2 A 0.5,0.5 0 0 0 14.5,12 0.5,0.5 0 0 0 14,12.5 V 14 H 9 V 12.5 A 0.5,0.5 0 0 0 8.5,12 Z" />
+  <circle
+     style="fill:#0086ff;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
+     id="path7"
+     cx="11.5"
+     cy="12"
+     r="1" />
 </svg>
