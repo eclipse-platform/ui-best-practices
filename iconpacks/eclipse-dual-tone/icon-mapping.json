@@ -2,6 +2,13 @@
   "application-model.svg" : [
     "org.eclipse.e4.tools.emf.editor3x/icons/full/obj16/application_view_tile.svg"
   ],
+  "autoformat-menu.svg" : [
+    "org.eclipse.jdt.debug.ui/elcl16/autoform_menu.svg",
+    "org.eclipse.jdt.debug.ui/icons/full/elcl16/autoform_menu.svg"
+  ],
+  "method-result.svg" : [
+    "org.eclipse.jdt.debug.ui/icons/full/obj16/methodresult_obj.svg"
+  ],
   "java-applet.svg" : [
     "org.eclipse.jdt.debug.ui/icons/full/etool16/java_applet.svg"
   ],

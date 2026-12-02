@@ -1,39 +1,45 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  Eclipse Dual Tone icon template
+  - Canvas: 16x16 px
+  - Live area: 14x14 px, 1 px margin (guides at 1 and 15)
+  - Grid: 0.5 px (snap 1 px stroke centerlines to x.5)
+  - Default stroke: 1 px, round join/cap, no fill
+  - Tone swatches in <defs> (Gray #A8A8A8 default + accents)
+  Draw inside the guides, then Path > Stroke to Path before export.
+-->
+
 <svg
    width="16"
    height="16"
    viewBox="0 0 16 16"
-   fill="none"
    version="1.1"
-   id="svg6"
+   id="svg-dual-tone-template"
    sodipodi:docname="active-frame.svg"
-   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
-   inkscape:export-filename="stckframe_running_obj_16x16.png"
-   inkscape:export-xdpi="96"
-   inkscape:export-ydpi="96"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:sodipodi0="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd">
   <sodipodi:namedview
-     id="namedview6"
+     id="namedview1"
      pagecolor="#ffffff"
-     bordercolor="#eeeeee"
-     borderopacity="1"
-     inkscape:showpageshadow="0"
-     inkscape:pageopacity="0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#545454"
-     inkscape:zoom="33.385112"
-     inkscape:cx="9.4053899"
-     inkscape:cy="8.7913438"
-     inkscape:window-width="1728"
-     inkscape:window-height="990"
-     inkscape:window-x="0"
-     inkscape:window-y="344"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="svg6"
-     showguides="false"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="false"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#ffffff"
+     inkscape:zoom="19.072573"
+     inkscape:cx="3.6177604"
+     inkscape:cy="13.81565"
+     inkscape:window-width="2299"
+     inkscape:window-height="1319"
+     inkscape:window-x="1448"
+     inkscape:window-y="92"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer-icon"
      showgrid="true">
     <inkscape:grid
        id="grid1"
@@ -51,42 +57,43 @@
        visible="true" />
   </sodipodi:namedview>
   <defs
-     id="defs6">
-    <inkscape:perspective
-       sodipodi:type="inkscape:persp3d"
-       inkscape:vp_x="1.4641604e-15 : -21.061751 : 0"
-       inkscape:vp_y="-2385.4101 : 1378.6851 : 0"
-       inkscape:vp_z="20.115543 : 11.626094 : 0"
-       inkscape:persp3d-origin="17.786866 : 1.777515 : 1"
-       id="perspective1" />
-    <clipPath
-       clipPathUnits="userSpaceOnUse"
-       id="clipPath7">
-      <g
-         id="g8">
-        <rect
-           width="16"
-           height="16"
-           fill="#ffffff"
-           id="rect8"
-           x="0"
-           y="0" />
-      </g>
-    </clipPath>
-    <inkscape:perspective
-       sodipodi:type="inkscape:persp3d"
-       inkscape:vp_x="1.4641604e-15 : -21.061751 : 0"
-       inkscape:vp_y="-2385.4101 : 1378.6851 : 0"
-       inkscape:vp_z="20.115543 : 11.626094 : 0"
-       inkscape:persp3d-origin="30.236303 : -7.549373 : 1"
-       id="perspective1-4" />
+     id="defs-tones">
+    <!-- Dual Tone palette (from STYLE_GUIDE.md) -->
+    <!-- Gray  #A8A8A8  default base icon color -->
+    <!-- Green #499C54  action        Red #C80000 error/stop -->
+    <!-- Yellow #FFD700 warning       Blue #0065C7 information -->
+    <!-- Orange #FF7F27 interaction -->
+    <inkscape:swatch
+       id="tone-gray"
+       style="fill:#a8a8a8;stroke:#a8a8a8"
+       inkscape:label="Gray (default)" />
+    <inkscape:swatch
+       id="tone-green"
+       style="fill:#499c54;stroke:#499c54"
+       inkscape:label="Green (action)" />
+    <inkscape:swatch
+       id="tone-red"
+       style="fill:#c80000;stroke:#c80000"
+       inkscape:label="Red (error)" />
+    <inkscape:swatch
+       id="tone-yellow"
+       style="fill:#ffd700;stroke:#ffd700"
+       inkscape:label="Yellow (warning)" />
+    <inkscape:swatch
+       id="tone-blue"
+       style="fill:#0065c7;stroke:#0065c7"
+       inkscape:label="Blue (information)" />
+    <inkscape:swatch
+       id="tone-orange"
+       style="fill:#ff7f27;stroke:#ff7f27"
+       inkscape:label="Orange (interaction)" />
     <inkscape:path-effect
        effect="fillet_chamfer"
-       id="path-effect1"
+       id="path-effect1-55-8-7-5-3"
        is_visible="true"
        lpeversion="1"
-       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
-       radius="0.25"
+       nodesatellites_param="F,0,0,1,0,1.2168723e-06,0,1 @ F,0,0,1,0,1.2168723e-06,0,1 @ F,0,0,1,0,1.2168723e-06,0,1 @ F,0,0,1,0,1.2168723e-06,0,1"
+       radius="1"
        unit="px"
        method="auto"
        mode="F"
@@ -99,113 +106,11 @@
        hide_knots="false" />
     <inkscape:path-effect
        effect="fillet_chamfer"
-       id="path-effect1-8"
+       id="path-effect1-55-8-7"
        is_visible="true"
        lpeversion="1"
-       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
-       radius="0.25"
-       unit="px"
-       method="auto"
-       mode="F"
-       chamfer_steps="1"
-       flexible="false"
-       use_knot_distance="true"
-       apply_no_radius="true"
-       apply_with_radius="true"
-       only_selected="false"
-       hide_knots="false" />
-    <inkscape:path-effect
-       effect="fillet_chamfer"
-       id="path-effect1-2"
-       is_visible="true"
-       lpeversion="1"
-       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
-       radius="0.25"
-       unit="px"
-       method="auto"
-       mode="F"
-       chamfer_steps="1"
-       flexible="false"
-       use_knot_distance="true"
-       apply_no_radius="true"
-       apply_with_radius="true"
-       only_selected="false"
-       hide_knots="false" />
-    <inkscape:path-effect
-       effect="fillet_chamfer"
-       id="path-effect1-1"
-       is_visible="true"
-       lpeversion="1"
-       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
-       radius="0.25"
-       unit="px"
-       method="auto"
-       mode="F"
-       chamfer_steps="1"
-       flexible="false"
-       use_knot_distance="true"
-       apply_no_radius="true"
-       apply_with_radius="true"
-       only_selected="false"
-       hide_knots="false" />
-    <inkscape:path-effect
-       effect="fillet_chamfer"
-       id="path-effect1-6"
-       is_visible="true"
-       lpeversion="1"
-       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
-       radius="0.25"
-       unit="px"
-       method="auto"
-       mode="F"
-       chamfer_steps="1"
-       flexible="false"
-       use_knot_distance="true"
-       apply_no_radius="true"
-       apply_with_radius="true"
-       only_selected="false"
-       hide_knots="false" />
-    <inkscape:path-effect
-       effect="fillet_chamfer"
-       id="path-effect1-6-3"
-       is_visible="true"
-       lpeversion="1"
-       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
-       radius="0.25"
-       unit="px"
-       method="auto"
-       mode="F"
-       chamfer_steps="1"
-       flexible="false"
-       use_knot_distance="true"
-       apply_no_radius="true"
-       apply_with_radius="true"
-       only_selected="false"
-       hide_knots="false" />
-    <inkscape:path-effect
-       effect="fillet_chamfer"
-       id="path-effect1-6-9"
-       is_visible="true"
-       lpeversion="1"
-       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
-       radius="0.25"
-       unit="px"
-       method="auto"
-       mode="F"
-       chamfer_steps="1"
-       flexible="false"
-       use_knot_distance="true"
-       apply_no_radius="true"
-       apply_with_radius="true"
-       only_selected="false"
-       hide_knots="false" />
-    <inkscape:path-effect
-       effect="fillet_chamfer"
-       id="path-effect1-6-5"
-       is_visible="true"
-       lpeversion="1"
-       nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
-       radius="0.25"
+       nodesatellites_param="F,0,0,1,0,1.2168723e-06,0,1 @ F,0,0,1,0,1.2168723e-06,0,1 @ F,0,0,1,0,1.2168723e-06,0,1 @ F,0,0,1,0,1.2168723e-06,0,1"
+       radius="1"
        unit="px"
        method="auto"
        mode="F"
@@ -217,27 +122,73 @@
        only_selected="false"
        hide_knots="false" />
   </defs>
-  <path
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
-     d="m 1,1.7324219 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 14 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z"
-     id="path1-0-9-5" />
-  <path
-     id="path1-0-9-5-1"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
-     d="M 1 5.2441406 A 1 1 0 0 0 0 6.2441406 A 1 1 0 0 0 1 7.2441406 L 8.484375 7.2441406 C 8.8719697 6.804466 9.446634 6.5304817 10.03125 6.5214844 C 10.373836 6.5162121 10.720152 6.6019788 11.033203 6.7988281 L 11.742188 7.2441406 L 15 7.2441406 A 1 1 0 0 0 16 6.2441406 A 1 1 0 0 0 15 5.2441406 L 1 5.2441406 z " />
-  <path
-     id="path1-0-9-5-7"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
-     d="M 1 8.7558594 A 1 1 0 0 0 0 9.7558594 A 1 1 0 0 0 1 10.755859 L 8.0039062 10.755859 L 8.0039062 8.7558594 L 1 8.7558594 z M 14.144531 8.7558594 L 15.988281 9.9140625 A 1 1 0 0 0 16 9.7558594 A 1 1 0 0 0 15 8.7558594 L 14.144531 8.7558594 z " />
-  <path
-     id="path1-0-9-5-8"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
-     d="M 1 12.267578 A 1 1 0 0 0 0 13.267578 A 1 1 0 0 0 1 14.267578 L 8.0039062 14.267578 L 8.0039062 12.267578 L 1 12.267578 z " />
-  <path
-     style="color:#000000;display:inline;fill:#0065c7;fill-opacity:1;stroke:none;stroke-width:1.14203;stroke-linecap:square;-inkscape-stroke:none;paint-order:markers stroke fill"
-     d="M 9.4700011,15.152002 5.5299989,8.8479983 a 0.625,0.625 0 0 0 -1.0599978,0 L 0.52999894,15.152002 A 0.55424764,0.55424764 61.002692 0 0 1,16 h 8 a 0.55424764,0.55424764 118.99731 0 0 0.4700011,-0.847998 z"
-     id="path40-3-0"
-     inkscape:path-effect="#path-effect1-6"
-     inkscape:original-d="M 10,16 5,8 0,16 Z"
-     transform="matrix(0,0.87830094,-0.87298096,0,23.467695,7.6084953)" />
+  <sodipodi0:namedview
+     id="namedview-template"
+     pagecolor="#ffffff"
+     bordercolor="#0c0005"
+     inkscape:deskcolor="#ffffff"
+     inkscape:document-units="px"
+     inkscape:bbox-paths="true"
+     inkscape:bbox-nodes="true"
+     showgrid="true"
+     inkscape:snap-grids="true"
+     inkscape:snap-to-guides="true"
+     inkscape:snap-page="true"
+     inkscape:object-nodes="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:snap-midpoints="true"
+     inkscape:zoom="32"
+     inkscape:cx="8"
+     inkscape:cy="8">
+    <!-- 0.5 px grid: lands stroke centerlines on x.5 for crisp 1 px strokes -->
+    <inkscape:grid
+       id="grid-half-px"
+       type="xygrid"
+       units="px"
+       spacingx="0.5"
+       spacingy="0.5"
+       empspacing="2"
+       color="#3f3fff"
+       opacity="0.12"
+       empcolor="#3f3fff"
+       empopacity="0.24" />
+    <!-- 14x14 live area: 1 px margin on every side -->
+    <sodipodi0:guide
+       id="guide-left"
+       position="1,8"
+       orientation="1,0"
+       inkscape:locked="true"
+       inkscape:label="live area" />
+    <sodipodi0:guide
+       id="guide-right"
+       position="15,8"
+       orientation="1,0"
+       inkscape:locked="true" />
+    <sodipodi0:guide
+       id="guide-top"
+       position="8,15"
+       orientation="0,1"
+       inkscape:locked="true" />
+    <sodipodi0:guide
+       id="guide-bottom"
+       position="8,1"
+       orientation="0,1"
+       inkscape:locked="true" />
+  </sodipodi0:namedview>
+  <!-- Locked reference layer: live-area outline + default-style sample. Hide or delete before export. -->
+  <!-- Draw your icon here. New shapes inherit this 1 px round-stroke default style. -->
+  <g
+     inkscape:groupmode="layer"
+     id="layer-icon"
+     inkscape:label="icon"
+     style="fill:none;stroke:#a8a8a8;stroke-width:1;stroke-linecap:round;stroke-linejoin:round">
+    <path
+       id="path5"
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#0086ff;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+       d="m 8.5000683,8.000013 a 0.50006371,0.49999401 0 0 0 -0.087903,0.0078 0.50005921,0.49998951 0 0 0 -0.019534,0.0059 0.50006371,0.49999401 0 0 0 -0.2129203,0.103515 0.50005921,0.49998951 0 0 0 -0.01758,0.01563 0.50006371,0.49999401 0 0 0 -0.029301,0.0293 0.50005921,0.49998951 0 0 0 -0.013674,0.01563 0.50006371,0.49999401 0 0 0 -0.029301,0.03906 0.50005921,0.49998951 0 0 0 -0.00586,0.0078 A 0.50006371,0.49999401 0 0 0 8.0293,8.33207 0.50005921,0.49998951 0 0 0 8.02149,8.35746 0.50006371,0.49999401 0 0 0 8.01563,8.37699 0.50005921,0.49998951 0 0 0 8.00782,8.41801 0.50006371,0.49999401 0 0 0 8.00196,8.46098 a 0.50005921,0.49998951 0 0 0 0,0.0078 A 0.50006371,0.49999401 0 0 0 8,8.50004 v 6 a 0.50006371,0.49999401 0 0 0 0.00195,0.03125 0.50005921,0.49998951 0 0 0 0,0.0078 0.50006371,0.49999401 0 0 0 0.00586,0.04297 0.50005921,0.49998951 0 0 0 0.00781,0.04102 0.50006371,0.49999401 0 0 0 0.00586,0.01953 0.50005921,0.49998951 0 0 0 0.00781,0.02539 0.50006371,0.49999401 0 0 0 0.02344,0.05469 0.50006371,0.49999401 0 0 0 0.031254,0.05274 0.50005921,0.49998951 0 0 0 0.00586,0.0078 0.50006371,0.49999401 0 0 0 0.029301,0.03906 0.50005921,0.49998951 0 0 0 0.013674,0.01563 0.50006371,0.49999401 0 0 0 0.029301,0.0293 0.50005921,0.49998951 0 0 0 0.01758,0.01562 0.50006371,0.49999401 0 0 0 0.044928,0.0332 0.50006371,0.49999401 0 0 0 0.056649,0.0332 0.50006371,0.49999401 0 0 0 0.060556,0.02344 0.50006371,0.49999401 0 0 0 0.050788,0.01367 0.50005921,0.49998951 0 0 0 0.019534,0.0059 0.50006371,0.49999401 0 0 0 0.056649,0.0059 0.50006371,0.49999401 0 0 0 0.03126,0.0019 0.50006371,0.49999401 0 0 0 0.031254,-0.002 0.50006371,0.49999401 0 0 0 0.00391,0 0.50005921,0.49998951 0 0 0 0.00391,0 0.50006371,0.49999401 0 0 0 0.044928,-0.0059 0.50006371,0.49999401 0 0 0 0.027348,-0.0059 0.50006371,0.49999401 0 0 0 0.039068,-0.0098 0.50006371,0.49999401 0 0 0 0.019534,-0.0078 0.50005921,0.49998951 0 0 0 0.013674,-0.0039 0.50006371,0.49999401 0 0 0 0.039068,-0.01758 l 0.01758,-0.0098 5.979349,-2.988281 a 0.50005921,0.49998951 0 0 0 0.06056,-0.03516 0.50005921,0.49998951 0 0 0 0.04884,-0.03711 0.50005921,0.49998951 0 0 0 0.002,-0.002 0.50005921,0.49998951 0 0 0 0.04493,-0.04492 0.50005921,0.49998951 0 0 0 0.002,-0.002 0.50005921,0.49998951 0 0 0 0.03712,-0.04883 0.50005921,0.49998951 0 0 0 0.002,-0.0039 0.50005921,0.49998951 0 0 0 0.03125,-0.05274 0.50005921,0.49998951 0 0 0 0.002,-0.0039 0.50005921,0.49998951 0 0 0 0.0039,-0.0098 0.50005921,0.49998951 0 0 0 0.01953,-0.05078 0.50005921,0.49998951 0 0 0 0.01758,-0.05859 0.50005921,0.49998951 0 0 0 0,-0.0039 0.50005921,0.49998951 0 0 0 0.0078,-0.06055 0.50005921,0.49998951 0 0 0 0,-0.0039 0.50005921,0.49998951 0 0 0 0,-0.0625 0.50005921,0.49998951 0 0 0 0,-0.0039 0.50005921,0.49998951 0 0 0 -0.0078,-0.06055 0.50005921,0.49998951 0 0 0 0,-0.0039 0.50005921,0.49998951 0 0 0 -0.01758,-0.05859 0.50005921,0.49998951 0 0 0 -0.01953,-0.05078 0.50005921,0.49998951 0 0 0 -0.0039,-0.0098 0.50005921,0.49998951 0 0 0 -0.002,-0.0039 0.50005921,0.49998951 0 0 0 -0.03125,-0.05274 0.50005921,0.49998951 0 0 0 -0.002,-0.0039 0.50005921,0.49998951 0 0 0 -0.03712,-0.04883 0.50005921,0.49998951 0 0 0 -0.002,-0.002 0.50005921,0.49998951 0 0 0 -0.04493,-0.04492 0.50005921,0.49998951 0 0 0 -0.002,-0.002 0.50005921,0.49998951 0 0 0 -0.04884,-0.03711 0.50005921,0.49998951 0 0 0 -0.0039,-0.002 0.50005921,0.49998951 0 0 0 -0.05665,-0.0332 L 8.7403376,8.06254 A 0.50006371,0.49999401 0 0 0 8.7227566,8.05274 0.50005921,0.49998951 0 0 0 8.6836886,8.03516 0.50006371,0.49999401 0 0 0 8.5000692,8 Z" />
+    <path
+       id="path2"
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke:none;enable-background:accumulate;stop-color:#000000;fill-opacity:1"
+       d="M 1.5 1 A 0.5 0.5 0 0 0 1 1.5 A 0.5 0.5 0 0 0 1.5 2 L 14.5 2 A 0.5 0.5 0 0 0 15 1.5 A 0.5 0.5 0 0 0 14.5 1 L 1.5 1 z M 1.5 4 A 0.5 0.5 0 0 0 1 4.5 A 0.5 0.5 0 0 0 1.5 5 L 14.5 5 A 0.5 0.5 0 0 0 15 4.5 A 0.5 0.5 0 0 0 14.5 4 L 1.5 4 z M 1.5 7 A 0.5 0.5 0 0 0 1 7.5 A 0.5 0.5 0 0 0 1.5 8 L 7.0859375 8 A 1.0001 1.0000252 0 0 1 7.0898438 7.9902344 C 7.1313438 7.8765914 7.1864162 7.7683718 7.2539062 7.6679688 A 1.0001 1.0000252 0 0 1 7.2617188 7.65625 C 7.2671988 7.64815 7.2736969 7.6408125 7.2792969 7.6328125 C 7.2850869 7.6249525 7.290975 7.617075 7.296875 7.609375 C 7.314225 7.585765 7.3308894 7.5616225 7.3496094 7.5390625 A 1.0001 1.0000252 0 0 1 7.3535156 7.5351562 C 7.3668656 7.5192563 7.3805312 7.5036213 7.3945312 7.4882812 A 1.0001 1.0000252 0 0 0 7.3964844 7.4863281 C 7.4233044 7.4572081 7.4514188 7.4292738 7.4804688 7.4023438 C 7.4976787 7.3863038 7.5152631 7.3706787 7.5332031 7.3554688 A 1.0001 1.0000252 0 0 1 7.5410156 7.3476562 C 7.7001346 7.2159372 7.8857664 7.1195 8.0839844 7.0625 C 8.0913544 7.0601 8.0980687 7.0569875 8.1054688 7.0546875 C 8.1177287 7.0512875 8.1302381 7.0479219 8.1425781 7.0449219 A 1.0001 1.0000252 0 0 1 8.1816406 7.0371094 A 1.0001 1.0000252 0 0 1 8.2363281 7.0234375 C 8.3200714 7.0084839 8.4051826 7.0005856 8.4902344 7 L 1.5 7 z M 8.5097656 7 C 8.6956505 7.0012028 8.8798603 7.0371395 9.0527344 7.1054688 A 1.0001 1.0000252 0 0 0 9.0546875 7.1074219 C 9.0944845 7.1233019 9.133585 7.1409163 9.171875 7.1601562 A 1.0001 1.0000252 0 0 1 9.1914062 7.1699219 L 10.851562 8 L 14.5 8 A 0.5 0.5 0 0 0 15 7.5 A 0.5 0.5 0 0 0 14.5 7 L 8.5097656 7 z M 1.5 10 A 0.5 0.5 0 0 0 1 10.5 A 0.5 0.5 0 0 0 1.5 11 L 7 11 L 7 10 L 1.5 10 z M 1.5 13 A 0.5 0.5 0 0 0 1 13.5 A 0.5 0.5 0 0 0 1.5 14 L 7 14 L 7 13 L 1.5 13 z M 14.736328 13.058594 L 12.853516 14 L 14.5 14 A 0.5 0.5 0 0 0 15 13.5 A 0.5 0.5 0 0 0 14.736328 13.058594 z " />
+  </g>
 </svg>
