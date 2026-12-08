@@ -83,6 +83,17 @@ git commit -m "Update icon mapping and semantic library for <icon-name>"
 
 ---
 
+## Check the Icon Pack Bundles
+
+The icon pack bundles of the Eclipse SDK are generated from `dual-tone-icons/` and `icon-mapping.json` when they are built, so there is nothing to update for them.
+The pull request check builds them and fails if the generator rejects the mapping, for example because an icon is missing in `dual-tone-icons/`, or if a version is not increased.
+Running `java icon-pack-generator/GenerateIconPack.java` in `eclipse-sdk/` with a JDK 17 or newer shows the generator's errors without a build.
+
+- If the generator names a bundle that is assigned to no icon pack, add it to the pack of its project in `eclipse-sdk/icon-packs.properties`, or to `ignored`.
+- If the check fails with "Only qualifier changed for", the packs changed for the first time since the last Eclipse release. Increase the versions the message names, see [Versions](../../eclipse-sdk/README.md#versions).
+
+---
+
 ## Create a Pull Request Linking the Resolved Issue
 
 1. Go to the repository on GitHub and open the **Pull Requests** tab.
