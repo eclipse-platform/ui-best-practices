@@ -1,46 +1,48 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
 <svg
    width="16"
    height="16"
-   viewBox="0 0 4.2333332 4.2333333"
+   viewBox="0 0 16 16"
+   fill="none"
    version="1.1"
-   id="svg1"
-   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   id="svg6"
    sodipodi:docname="default.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   inkscape:export-filename="import_config_obj_16x16.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <sodipodi:namedview
-     id="namedview1"
+     id="namedview6"
      pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="false"
-     inkscape:pageopacity="0.0"
+     bordercolor="#0c0005"
+     borderopacity="0.36078431"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:document-units="px"
-     showgrid="true"
-     inkscape:zoom="10.539062"
-     inkscape:cx="6.4996297"
-     inkscape:cy="7.2112679"
-     inkscape:window-width="2894"
-     inkscape:window-height="1308"
-     inkscape:window-x="253"
-     inkscape:window-y="185"
+     inkscape:zoom="19.987395"
+     inkscape:cx="7.0794618"
+     inkscape:cy="9.0306916"
+     inkscape:window-width="2328"
+     inkscape:window-height="1211"
+     inkscape:window-x="609"
+     inkscape:window-y="163"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1"
-     showguides="true">
+     inkscape:current-layer="svg6"
+     showguides="true"
+     showgrid="true"
+     inkscape:lockguides="false">
     <inkscape:grid
        id="grid1"
        units="px"
        originx="0"
        originy="0"
-       spacingx="0.26458333"
-       spacingy="0.26458333"
+       spacingx="1"
+       spacingy="1"
        empcolor="#0099e5"
        empopacity="0.30196078"
        color="#0099e5"
@@ -50,14 +52,9 @@
        visible="true" />
   </sodipodi:namedview>
   <defs
-     id="defs1" />
-  <g
-     inkscape:label="Layer 1"
-     inkscape:groupmode="layer"
-     id="layer1">
-    <path
-       id="path1"
-       style="fill:#a8a8a8;stroke-width:0.793749;stroke-linecap:round;stroke-linejoin:bevel"
-       d="M 2.1166666 0 A 2.1166666 2.1166666 0 0 0 0.10593668 1.4552083 L 4.1273966 1.4552083 A 2.1166666 2.1166666 0 0 0 2.1166666 0 z M 0.016536458 1.8515665 A 2.1166666 2.1166666 0 0 0 0 2.1166666 A 2.1166666 2.1166666 0 0 0 0.016536458 2.3807332 L 4.2167968 2.3807332 A 2.1166666 2.1166666 0 0 0 4.2333332 2.1166666 A 2.1166666 2.1166666 0 0 0 4.2167968 1.8515665 L 0.016536458 1.8515665 z M 0.10593668 2.7770914 A 2.1166666 2.1166666 0 0 0 2.1166666 4.2333332 A 2.1166666 2.1166666 0 0 0 4.1273966 2.7770914 L 0.10593668 2.7770914 z " />
-  </g>
+     id="defs6" />
+  <path
+     id="path2"
+     style="fill:#8f8f8f;stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:round"
+     d="M 7.9765625 1 A 7.000001 7.000001 0 0 0 1.2910156 6 L 14.708984 6 A 7.000001 7.000001 0 0 0 8.0039062 1 L 7.9765625 1 z M 1.0722656 7 A 7.000001 7.000001 0 0 0 1 8.015625 A 7.000001 7.000001 0 0 0 1.0722656 9 L 14.927734 9 A 7.000001 7.000001 0 0 0 15 7.9980469 A 7.000001 7.000001 0 0 0 14.927734 7 L 1.0722656 7 z M 1.2910156 10 A 7.000001 7.000001 0 0 0 8.0097656 15 A 7.000001 7.000001 0 0 0 14.708984 10 L 1.2910156 10 z " />
 </svg>
