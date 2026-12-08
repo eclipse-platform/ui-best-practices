@@ -1,0 +1,38 @@
+name: Verify Icon Packs
+concurrency:
+    group: ${{ github.workflow }}-${{ github.ref }}
+    cancel-in-progress: true
+on:
+  pull_request:
+    branches:
+      - 'main'
+    paths:
+      - 'iconpacks/**'
+      - '.github/workflows/iconpacks.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        fetch-depth: 0 # the jgit qualifiers need the history, else every pack seems changed
+    - name: Set up JDK
+      uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+      with:
+        java-version: '25' # the Java of the Platform's target, so that its execution environment is known
+        distribution: 'temurin'
+        cache: maven
+    - name: Build with Maven
+      run: mvn -B clean verify -Dcompare-version-with-baselines.skip=false --file iconpacks/eclipse-sdk/pom.xml
+    - name: Check that the generated mapping files are committed
+      run: |
+        if [ -n "$(git status --porcelain)" ]; then
+          git status --porcelain
+          git diff
+          echo "::error::The icon packs changed. In iconpacks/eclipse-sdk/, run 'java icon-pack-generator/GenerateIconPack.java' and commit the changed iconpack.properties files."
+          exit 1
+        fi

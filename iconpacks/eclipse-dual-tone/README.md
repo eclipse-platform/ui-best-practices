@@ -34,7 +34,7 @@ New to the project? The design guide walks you through every step — from setti
 | 02 | [Propose a New Icon](design-guide/02_propose-new-icon-design.md) | Find an icon in Eclipse, check for duplicates, open a GitHub issue |
 | 03 | [Create a Standard Icon](design-guide/03_create-standard-icon.md) | Inkscape setup, drawing rules, checklist |
 | 04 | [Create a Dual Tone Icon](design-guide/04_create-dual-tone-icon.md) | Base icon + key element, cutout technique, checklist |
-| 05 | [Contribute an Icon](design-guide/05_contribute-icon.md) | Branch, JSON updates, pull request, reviewer |
+| 05 | [Contribute an Icon](design-guide/05_contribute-icon.md) | Branch, JSON updates, icon pack update, pull request, reviewer |
 | 06 | [Replace Icons (Prototype)](design-guide/06_replace-icons.md) | Run the IconReplacer tool, preview in Eclipse |
 
 ---

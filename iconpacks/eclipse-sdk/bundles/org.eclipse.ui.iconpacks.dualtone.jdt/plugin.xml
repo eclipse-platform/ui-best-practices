@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="org.eclipse.e4.ui.iconpacks.iconPacks">
+      <iconPack
+            description="%iconPack.description"
+            id="org.eclipse.ui.iconpacks.dualtone.jdt"
+            mapping="iconpack.properties"
+            name="%iconPack.name">
+      </iconPack>
+   </extension>
+</plugin>
