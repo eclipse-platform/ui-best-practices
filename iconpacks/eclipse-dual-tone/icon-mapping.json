@@ -871,8 +871,7 @@
   ],
   "breakpoint.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/brkp_obj.svg",
-    "org.eclipse.jdt.debug.ui/icons/full/obj16/brkp_obj.svg",
-    "org.eclipse.debug.ui/icons/full/obj16/envvar_obj.svg"
+    "org.eclipse.jdt.debug.ui/icons/full/obj16/brkp_obj.svg"
   ],
   "group-breakpoints-by-working-sets.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/brkp_grp.svg",
