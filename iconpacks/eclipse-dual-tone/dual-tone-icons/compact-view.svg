@@ -24,14 +24,14 @@
      inkscape:deskcolor="#ffffff"
      inkscape:document-units="px"
      showgrid="true"
-     inkscape:zoom="14.904485"
-     inkscape:cx="-1.5096127"
-     inkscape:cy="1.5096127"
+     inkscape:zoom="20.869518"
+     inkscape:cx="4.8875111"
+     inkscape:cy="5.3187621"
      inkscape:window-width="1728"
-     inkscape:window-height="990"
+     inkscape:window-height="1005"
      inkscape:window-x="0"
-     inkscape:window-y="344"
-     inkscape:window-maximized="0"
+     inkscape:window-y="33"
+     inkscape:window-maximized="1"
      inkscape:current-layer="layer1"
      showguides="true">
     <inkscape:grid
@@ -56,12 +56,15 @@
      inkscape:groupmode="layer"
      id="layer1">
     <path
-       id="path1"
-       style="fill:#a8a8a8;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round"
-       d="M 2.5135415,1.3229166 A 0.39687499,0.39687499 0 0 1 2.1166666,1.7197915 0.39687499,0.39687499 0 0 1 1.7197916,1.3229166 0.39687499,0.39687499 0 0 1 2.1166666,0.92604162 0.39687499,0.39687499 0 0 1 2.5135415,1.3229166 Z" />
-    <path
-       id="rect1"
-       style="fill:#a8a8a8;fill-opacity:1;fill-rule:evenodd;stroke-width:0.264582"
-       d="M 0,0.26458332 V 2.3812501 A 0.26458321,0.26458321 0 0 0 0.2645832,2.6458333 H 3.9687497 A 0.2645835,0.2645835 0 0 0 4.2333332,2.3812498 V 0.26458352 A 0.26458348,0.26458348 0 0 0 3.9687497,0 H 0.2645833 A 0.26458329,0.26458329 0 0 0 0,0.26458332 Z m 0.5291666,0.2645833 h 3.175 V 2.1166666 h -3.175 z" />
+       id="path1-4"
+       style="fill:#8f8f8f;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;fill-opacity:1"
+       d="M 2.6458334,1.3229167 A 0.52916672,0.52916668 0 0 1 2.1166668,1.8520833 0.52916672,0.52916668 0 0 1 1.5875,1.3229167 0.52916672,0.52916668 0 0 1 2.1166668,0.79374998 0.52916672,0.52916668 0 0 1 2.6458334,1.3229167 Z" />
+    <rect
+       style="fill:none;stroke:#8f8f8f;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect2"
+       width="3.4395835"
+       height="1.8520837"
+       x="0.39687482"
+       y="0.39687482" />
   </g>
 </svg>
