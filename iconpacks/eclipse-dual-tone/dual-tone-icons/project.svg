@@ -6,8 +6,8 @@
    fill="none"
    version="1.1"
    id="svg6"
-   sodipodi:docname="prj_obj.svg"
-   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="project.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
    inkscape:export-filename="prj_obj_16x16.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
@@ -24,13 +24,13 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#545454"
-     inkscape:zoom="32"
-     inkscape:cx="6.96875"
-     inkscape:cy="7.796875"
-     inkscape:window-width="1920"
-     inkscape:window-height="991"
-     inkscape:window-x="-9"
-     inkscape:window-y="-9"
+     inkscape:zoom="17.135815"
+     inkscape:cx="-5.1938003"
+     inkscape:cy="8.9286679"
+     inkscape:window-width="1728"
+     inkscape:window-height="1005"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg6"
      showguides="true"
@@ -270,12 +270,7 @@
        hide_knots="false" />
   </defs>
   <path
-     id="rect5"
-     style="fill:#a8a8a8;stroke-width:2;stroke-linecap:round;paint-order:markers stroke fill"
-     d="M 1 5.0117188 C 0.4460002 5.0117188 7.4014868e-17 5.4577187 0 6.0117188 L 0 15 C 0 15.554 0.4460002 16 1 16 L 15 16 C 15.554 16 16 15.554 16 15 L 16 6.0117188 C 16 5.4577187 15.554 5.0117188 15 5.0117188 L 1 5.0117188 z M 7.9765625 7.4121094 A 0.22609391 0.22609391 0 0 1 8.1835938 7.546875 L 9.140625 9.6972656 L 11.46875 9.9453125 A 0.23136462 0.23136462 0 0 1 11.599609 10.347656 L 9.859375 11.914062 L 10.332031 14.154297 A 0.25386209 0.25386209 0 0 1 9.9570312 14.427734 L 7.9726562 13.28125 L 5.9980469 14.417969 A 0.25922069 0.25922069 0 0 1 5.6152344 14.138672 L 6.0898438 11.910156 L 4.4121094 10.396484 A 0.26864272 0.26864272 0 0 1 4.5644531 9.9296875 L 6.8105469 9.6953125 L 7.7714844 7.546875 A 0.22609391 0.22609391 0 0 1 7.9765625 7.4121094 z " />
-  <path
-     id="rect5-2"
-     style="fill:#a8a8a8;stroke-width:2;stroke-linecap:round;paint-order:markers stroke fill"
-     d="m 1.0000002,6.7207168 h 6.0008541 c 0.554,0 0.446,-0.9983584 1,-0.9989136 L 9.7133775,5.7317232 7.6568751,3.66072 A 2.2361013,2.233673 0 0 0 6.0693121,2.9999998 H 1.0000002 C 0.44600022,2.9999998 2.2e-7,3.4455149 2.2e-7,3.9989136 v 1.7228896 c 0,0.5533968 0.446,0.9989136 0.99999998,0.9989136 z"
-     sodipodi:nodetypes="sssccssss" />
+     id="rect1"
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 1.513672,2.0000001 A 0.51286934,0.51286934 0 0 0 1.0000001,2.513672 V 4.0000001 13.482422 A 0.51827723,0.51827723 0 0 0 1.5175782,14 H 14.511719 A 0.48803194,0.48803194 0 0 0 15,13.511719 V 4.5488282 A 0.5488032,0.5488032 0 0 0 14.451172,4.0000001 H 9.0000001 l -1,-1 -0.640625,-0.640625 A 1.2244375,1.2244375 0 0 0 6.4921876,2.0000001 Z m 6.4863281,4 L 8.9277345,7.9746095 11,8.2910157 9.5000001,9.8300782 9.8535157,12 8.0000001,10.974609 6.1464845,12 6.5000001,9.8300782 l -1.5,-1.5390625 2.0722656,-0.3164062 z" />
 </svg>
