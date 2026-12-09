@@ -1,3 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <path fill="#a8a8a8" d="M 1,0 A 1,1 0 0,0 0,1 L 0,8 A 1,1 0 0,0 0.292,8.707 L 7.292,15.707 A 1,1 0 0,0 8.707,15.707 L 15.707,8.707 A 1,1 0 0,0 15.707,7.292 L 8.707,0.292 A 1,1 0 0,0 8,0 L 1,0 z M 2,2 L 7.585,2 L 13.585,8 L 8,13.585 L 2,7.585 L 2,2 z M 6,3.5 C 5.402,3.5 4.792,3.693 4.304,4.126 C 3.817,4.56 3.5,5.25 3.5,6 C 3.5,6.749 3.817,7.439 4.304,7.873 C 4.792,8.306 5.402,8.5 6,8.5 C 6.597,8.5 7.207,8.306 7.695,7.873 C 8.182,7.439 8.5,6.749 8.5,6 C 8.5,5.25 8.182,4.56 7.695,4.126 C 7.207,3.693 6.597,3.5 6,3.5 z M 6,5.5 C 6.152,5.5 6.292,5.556 6.367,5.623 C 6.442,5.689 6.5,5.75 6.5,6 C 6.5,6.249 6.442,6.31 6.367,6.376 C 6.292,6.443 6.152,6.5 6,6.5 C 5.847,6.5 5.707,6.443 5.632,6.376 C 5.557,6.31 5.5,6.249 5.5,6 C 5.5,5.75 5.557,5.689 5.632,5.623 C 5.707,5.556 5.847,5.5 6,5.5 z"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="16"
+   height="16"
+   viewBox="0 0 16 16"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="tag.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="true"
+     inkscape:zoom="10.977601"
+     inkscape:cx="-4.828013"
+     inkscape:cy="9.4738369"
+     inkscape:window-width="1728"
+     inkscape:window-height="1005"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1">
+    <inkscape:grid
+       id="grid1"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <rect
+     style="fill:none;stroke:#8f8f8f;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+     id="rect1-6"
+     width="6.1282787"
+     height="12.256557"
+     x="-3.0641394"
+     y="5.1854296"
+     transform="rotate(-45)" />
+  <circle
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+     id="path2-4-7"
+     cx="-1.0547495e-08"
+     cy="8.2495699"
+     r="1.0213798"
+     transform="rotate(-45)" />
 </svg>
