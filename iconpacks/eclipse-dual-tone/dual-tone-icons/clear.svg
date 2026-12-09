@@ -1,46 +1,48 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
 <svg
    width="16"
    height="16"
-   viewBox="0 0 4.2333332 4.2333333"
+   viewBox="0 0 16 16"
+   fill="none"
    version="1.1"
-   id="svg1"
-   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   id="svg6"
    sodipodi:docname="clear.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   inkscape:export-filename="import_config_obj_16x16.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <sodipodi:namedview
-     id="namedview1"
+     id="namedview6"
      pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="false"
-     inkscape:pageopacity="0.0"
+     bordercolor="#0c0005"
+     borderopacity="0.36078431"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:document-units="px"
-     showgrid="true"
-     inkscape:zoom="29.80897"
-     inkscape:cx="6.893898"
-     inkscape:cy="8.1686821"
-     inkscape:window-width="1728"
-     inkscape:window-height="990"
-     inkscape:window-x="0"
-     inkscape:window-y="33"
+     inkscape:zoom="39.974791"
+     inkscape:cx="11.132016"
+     inkscape:cy="16.497897"
+     inkscape:window-width="2124"
+     inkscape:window-height="1363"
+     inkscape:window-x="207"
+     inkscape:window-y="110"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1"
-     showguides="true">
+     inkscape:current-layer="svg6"
+     showguides="false"
+     showgrid="true"
+     inkscape:lockguides="false">
     <inkscape:grid
        id="grid1"
        units="px"
        originx="0"
        originy="0"
-       spacingx="0.26458333"
-       spacingy="0.26458333"
+       spacingx="1"
+       spacingy="1"
        empcolor="#0099e5"
        empopacity="0.30196078"
        color="#0099e5"
@@ -50,14 +52,14 @@
        visible="true" />
   </sodipodi:namedview>
   <defs
-     id="defs1" />
-  <g
-     inkscape:label="Layer 1"
-     inkscape:groupmode="layer"
-     id="layer1">
-    <path
-       id="rect6-4-5"
-       style="fill:#ff7f27;fill-opacity:1;fill-rule:evenodd;stroke-width:0.264583"
-       d="M 2.4721201,1.2870918e-5 A 0.26442034,0.2606429 44.988009 0 0 2.2871643,0.07544177 L 0.71452352,1.6480827 2.5842302,3.5177894 4.1568711,1.9451485 A 0.26442034,0.2606429 44.988009 0 0 4.1542878,1.5742037 L 2.6581092,0.07802495 A 0.26442034,0.2606429 44.988009 0 0 2.4721201,1.2870918e-5 Z M 0.43295674,1.9296494 0.07544444,2.2871617 a 0.26442034,0.2606429 44.988009 0 0 0.0025832,0.3709449 L 1.5742063,4.1542852 a 0.26442034,0.2606429 44.988009 0 0 0.2262866,0.074912 0.26451795,0.26451795 0 0 0 0.046498,0.00413 H 3.9698487 A 0.26451795,0.26451795 0 0 0 4.2333332,3.9698461 0.26451795,0.26451795 0 0 0 3.9698487,3.7063616 H 2.2096689 Z" />
-  </g>
+     id="defs6" />
+  <path
+     id="rect20"
+     style="fill:#f26300;fill-opacity:1;fill-rule:evenodd;stroke-width:1.02368"
+     d="M 26.924742 20.150292 A 0.46607446 0.472463 0.093036943 0 0 26.594539 20.012603 L 18.835955 20.013313 L 18.83566 28.79892 L 26.534068 28.799278 A 0.52629238 0.53350634 0.093036943 0 0 27.060032 28.26529 L 27.061235 20.48539 A 0.46607446 0.472463 0.093036943 0 0 26.924742 20.150292 z M 17.824466 20.000117 L 15.552155 20.000803 A 0.52764345 0.52764345 0 0 0 15.024865 20.527641 L 15.025221 28.291836 A 0.50853475 0.50853475 13.282526 0 0 15.53354 28.799158 L 17.824026 28.800008 L 17.824466 20.000117 z "
+     transform="matrix(0.6938512,-0.70203341,0.69073928,0.67646467,-23.453878,6.2711077)" />
+  <path
+     id="path1-8-5"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#f26300;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="M 9.570562,14 8.594,14.988281 A 0.49999699,0.49999699 0 0 0 8.699468,15 h 5.800782 a 0.49999699,0.49999699 0 0 0 0.5,-0.5 0.49999699,0.49999699 0 0 0 -0.5,-0.5 z" />
 </svg>
