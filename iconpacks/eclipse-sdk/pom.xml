@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Copyright (c) 2026 Vector Informatik GmbH and others.
+
+  This program and the accompanying materials
+  are made available under the terms of the Eclipse Public License 2.0
+  which accompanies this distribution, and is available at
+  https://www.eclipse.org/legal/epl-2.0/
+
+  SPDX-License-Identifier: EPL-2.0
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- the parent of the Eclipse SDK repositories, so that the aggregator build can include this build as a module -->
+  <parent>
+    <groupId>org.eclipse</groupId>
+    <artifactId>eclipse-platform-parent</artifactId>
+    <version>4.43.0-SNAPSHOT</version>
+    <relativePath>../../../eclipse-platform-parent</relativePath>
+  </parent>
+
+  <groupId>org.eclipse.platform</groupId>
+  <artifactId>ui-best-practices.iconpacks</artifactId>
+  <packaging>pom</packaging>
+
+  <properties>
+    <tycho.scmUrl>scm:git:https://github.com/eclipse-platform/ui-best-practices.git</tycho.scmUrl>
+    <tycho.source.skip>true</tycho.source.skip>
+    <!-- resolved in the pack bundles, two levels below -->
+    <iconpacks.sdk.dir>${project.basedir}/../..</iconpacks.sdk.dir>
+    <!-- the pack bundles enable the generator in their build.properties -->
+    <iconpacks.generator.skip>true</iconpacks.generator.skip>
+  </properties>
+
+  <!-- pomless: Tycho builds every project in these folders from its MANIFEST.MF, feature.xml or category.xml -->
+  <modules>
+    <module>bundles</module>
+    <module>features</module>
+  </modules>
+
+  <profiles>
+    <profile>
+      <!-- outside the aggregator build: get the parent from repo.eclipse.org and build a p2 repository to install the packs from -->
+      <id>build-individual-bundles</id>
+      <activation>
+        <property>
+          <name>!aggregatorBuild</name>
+        </property>
+      </activation>
+      <repositories>
+        <repository>
+          <releases>
+            <enabled>true</enabled>
+          </releases>
+          <snapshots>
+            <enabled>true</enabled>
+          </snapshots>
+          <id>eclipse-hosted</id>
+          <url>https://repo.eclipse.org/content/repositories/eclipse/</url>
+        </repository>
+      </repositories>
+      <modules>
+        <module>repository</module>
+      </modules>
+    </profile>
+  </profiles>
+
+  <build>
+    <plugins>
+      <plugin>
+        <!-- generates icons/ and iconpack.properties of a pack bundle, see README.md -->
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>generate-icon-pack</id>
+            <phase>generate-resources</phase>
+            <goals>
+              <goal>exec</goal>
+            </goals>
+            <configuration>
+              <skip>${iconpacks.generator.skip}</skip>
+              <executable>${java.home}/bin/java</executable>
+              <arguments>
+                <argument>${iconpacks.sdk.dir}/icon-pack-generator/GenerateIconPack.java</argument>
+                <argument>${iconpacks.sdk.dir}/../eclipse-dual-tone</argument>
+                <argument>${project.basedir}</argument>
+              </arguments>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <!-- runs the generator when m2e imports or updates a pack project, so that the pack works when launched from the workspace -->
+          <groupId>org.eclipse.m2e</groupId>
+          <artifactId>lifecycle-mapping</artifactId>
+          <version>1.0.0</version>
+          <configuration>
+            <lifecycleMappingMetadata>
+              <pluginExecutions>
+                <pluginExecution>
+                  <pluginExecutionFilter>
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>exec-maven-plugin</artifactId>
+                    <versionRange>[3.0.0,)</versionRange>
+                    <goals>
+                      <goal>exec</goal>
+                    </goals>
+                  </pluginExecutionFilter>
+                  <action>
+                    <execute>
+                      <runOnConfiguration>true</runOnConfiguration>
+                      <runOnIncremental>false</runOnIncremental>
+                    </execute>
+                  </action>
+                </pluginExecution>
+              </pluginExecutions>
+            </lifecycleMappingMetadata>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
+</project>

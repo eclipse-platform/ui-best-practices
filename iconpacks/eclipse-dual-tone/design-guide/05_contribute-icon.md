@@ -83,6 +83,24 @@ git commit -m "Update icon mapping and semantic library for <icon-name>"
 
 ---
 
+## Update the Icon Pack Bundles
+
+Each icon pack bundle has a generated `iconpack.properties` with a hash of its icons, which the Eclipse build needs to ship changed icons.
+After changing an icon or `icon-mapping.json`, regenerate them with a JDK 17 or newer and commit the result, as the pull request check fails until you do:
+
+```bash
+cd ../eclipse-sdk
+java icon-pack-generator/GenerateIconPack.java
+git add bundles/*/iconpack.properties
+git commit -m "Update icon packs for <icon-name>"
+```
+
+- If the generator names a bundle that is assigned to no icon pack, add it to `eclipse-sdk/icon-packs.properties`.
+- If `iconpack.properties` conflicts after a merge, take either side and run the generator again.
+- If the check fails with "Only qualifier changed for", increase the versions it names, see [Versions](../../eclipse-sdk/README.md#versions).
+
+---
+
 ## Create a Pull Request Linking the Resolved Issue
 
 1. Go to the repository on GitHub and open the **Pull Requests** tab.
