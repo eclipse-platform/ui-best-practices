@@ -27,4 +27,8 @@
          id="org.eclipse.sdk.iconpacks.dualtone.jdt"
          version="0.0.0"/>
 
+   <plugin
+         id="org.eclipse.sdk.iconpacks.dualtone.pde"
+         version="0.0.0"/>
+
 </feature>
