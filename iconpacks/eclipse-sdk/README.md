@@ -8,6 +8,7 @@ users enable in _Preferences > General > Appearance_ and products in their `plug
 |-------------|-------------------|
 | `org.eclipse.sdk.iconpacks.dualtone.platform` | the Eclipse Platform, including Platform UI, debug, team, help and update UI |
 | `org.eclipse.sdk.iconpacks.dualtone.jdt` | the Java development tools |
+| `org.eclipse.sdk.iconpacks.dualtone.pde` | the Plug-in Development Environment, including the e4 tools |
 
 ## Generating the packs
 
