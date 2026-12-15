@@ -24,13 +24,13 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:zoom="9.9936978"
-     inkscape:cx="7.7048557"
-     inkscape:cy="13.458482"
+     inkscape:zoom="38.272155"
+     inkscape:cx="4.298164"
+     inkscape:cy="9.2626088"
      inkscape:window-width="1972"
      inkscape:window-height="1211"
-     inkscape:window-x="1767"
-     inkscape:window-y="77"
+     inkscape:window-x="509"
+     inkscape:window-y="176"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg6"
      showguides="true"
@@ -54,7 +54,7 @@
   <defs
      id="defs6" />
   <path
-     id="path1-8-2-9"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#499c54;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;fill-opacity:1"
-     d="M 8.1875 0.001953125 C 7.8017971 -0.008003421 7.4157499 0.010188475 7.0292969 0.056640625 C 5.9987559 0.18051302 4.9781655 0.50781879 4.0234375 1.0546875 C 0.20452247 3.2421621 -1.131706 8.1369414 1.046875 11.960938 C 3.225457 15.784933 8.1162599 17.132571 11.945312 14.962891 C 15.774364 12.793211 17.13342 7.9044047 14.972656 4.0703125 A 1 1 0 0 0 14.921875 4.0566406 A 1 1 0 0 0 14.935547 4.0058594 C 13.494191 1.5030423 10.887421 0.071648947 8.1875 0.001953125 z M 8.0078125 1.9921875 L 8 6.9414062 A 5.7913753 5.7913753 0 0 0 8.3320312 8.8847656 L 10.021484 13.654297 C 7.3223018 14.627994 4.2559478 13.552338 2.7851562 10.970703 C 1.1408122 8.0844375 2.133196 4.4420716 5.015625 2.7910156 C 5.736232 2.3782516 6.5062521 2.1299457 7.2792969 2.0351562 C 7.5224816 2.0053373 7.7650367 1.9920522 8.0078125 1.9921875 z " />
+     id="path2"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#4ca157;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;fill-opacity:1"
+     d="M 8 1 C 4.1399383 1 1 4.1399349 1 8 C 1.0000001 11.860065 4.1399384 15 8 15 C 11.860062 15 15 11.860065 15 8 C 15 4.139935 11.860062 1.0000001 8 1 z M 8 2 L 8 7.5820312 A 2.8356409 2.8356409 0 0 0 8.171875 8.5527344 L 10.027344 13.650391 C 9.3946131 13.876604 8.7115786 14 8 14 C 4.6803769 14 2.0000001 11.319628 2 8 C 2 4.6803723 4.6803769 2 8 2 z " />
 </svg>
