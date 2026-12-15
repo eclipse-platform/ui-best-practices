@@ -24,13 +24,13 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:zoom="14.133223"
-     inkscape:cx="2.1934133"
-     inkscape:cy="23.738393"
+     inkscape:zoom="22.627417"
+     inkscape:cx="9.3691648"
+     inkscape:cy="3.7344077"
      inkscape:window-width="1972"
-     inkscape:window-height="1211"
-     inkscape:window-x="1568"
-     inkscape:window-y="170"
+     inkscape:window-height="1357"
+     inkscape:window-x="982"
+     inkscape:window-y="107"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg6"
      showguides="true"
@@ -54,7 +54,7 @@
   <defs
      id="defs6" />
   <path
-     id="path1-8-2-9"
-     style="fill:#c80000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill-opacity:1"
-     d="M 14.969427,4.0722666 A 8,8 0 0 1 11.943939,14.96027 8,8 0 0 1 1.0489259,11.960123 8,8 0 0 1 4.0237149,1.0581586 8,8 0 0 1 14.932571,4.0075736" />
+     id="path3"
+     style="fill:#eb1c24;stroke-linecap:round;stroke-linejoin:round"
+     d="M 15,8 A 7,7 0 0 1 8,15 7,7 0 0 1 1,8 7,7 0 0 1 8,1 7,7 0 0 1 15,8 Z" />
 </svg>

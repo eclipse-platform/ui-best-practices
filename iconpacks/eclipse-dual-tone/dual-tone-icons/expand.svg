@@ -6,7 +6,7 @@
    fill="none"
    version="1.1"
    id="svg6"
-   sodipodi:docname="z_expand.svg"
+   sodipodi:docname="expand.svg"
    inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
    inkscape:export-filename="import_config_obj_16x16.png"
    inkscape:export-xdpi="96"
@@ -25,12 +25,12 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
      inkscape:zoom="19.987395"
-     inkscape:cx="7.0044145"
+     inkscape:cx="7.0544461"
      inkscape:cy="8.9806601"
      inkscape:window-width="1972"
      inkscape:window-height="1211"
-     inkscape:window-x="1716"
-     inkscape:window-y="83"
+     inkscape:window-x="1369"
+     inkscape:window-y="109"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg6"
      showguides="true"
@@ -58,11 +58,7 @@
      d="M 1.5,1 A 0.50005,0.50005 0 0 0 1,1.5 v 13 A 0.50005,0.50005 0 0 0 1.5,15 h 13 A 0.50005,0.50005 0 0 0 15,14.5 V 1.5 A 0.50005,0.50005 0 0 0 14.5,1 Z M 2,2 H 14 V 14 H 2 Z"
      id="rect1" />
   <path
-     style="fill:#eb1c24;stroke:#8f8f8f;stroke-width:0.999996;stroke-linecap:round;stroke-linejoin:round"
-     d="m 8,3.499918 v 9.000164"
-     id="path2" />
-  <path
-     style="fill:#eb1c24;stroke:#8f8f8f;stroke-width:0.999996;stroke-linecap:round;stroke-linejoin:round"
-     d="m 3.499918,8 h 9.000164"
-     id="path2-4" />
+     id="path1"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;fill-opacity:1"
+     d="M 8 4 A 0.5 0.5 0 0 0 7.5 4.5 L 7.5 7.5 L 4.5 7.5 A 0.5 0.5 0 0 0 4 8 A 0.5 0.5 0 0 0 4.5 8.5 L 7.5 8.5 L 7.5 11.5 A 0.5 0.5 0 0 0 8 12 A 0.5 0.5 0 0 0 8.5 11.5 L 8.5 8.5 L 11.5 8.5 A 0.5 0.5 0 0 0 12 8 A 0.5 0.5 0 0 0 11.5 7.5 L 8.5 7.5 L 8.5 4.5 A 0.5 0.5 0 0 0 8 4 z " />
 </svg>
