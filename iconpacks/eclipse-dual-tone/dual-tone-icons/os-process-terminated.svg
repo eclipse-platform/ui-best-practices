@@ -26,11 +26,11 @@
      inkscape:deskcolor="#545454"
      inkscape:zoom="22.627417"
      inkscape:cx="1.5026019"
-     inkscape:cy="6.4744465"
+     inkscape:cy="6.4965436"
      inkscape:window-width="1728"
-     inkscape:window-height="990"
+     inkscape:window-height="1005"
      inkscape:window-x="0"
-     inkscape:window-y="344"
+     inkscape:window-y="33"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg6"
      showguides="true"
@@ -53,6 +53,23 @@
   </sodipodi:namedview>
   <defs
      id="defs6">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1"
+       radius="0.5"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
     <inkscape:path-effect
        effect="fillet_chamfer"
        id="path-effect15"
@@ -421,19 +438,73 @@
        apply_with_radius="true"
        only_selected="false"
        hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect3-3"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1"
+       radius="0.5"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect3-2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1"
+       radius="0.5"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
   </defs>
   <path
-     id="rect2"
-     style="fill:#a8a8a8;stroke-linecap:round"
-     d="M 0.97425804 2.9945951 C -0.14117041 2.9945951 -1.130405 3.8879386 -1.130405 5.0365256 L -1.130405 8.9947293 C -1.130405 9.3762426 -1.0205701 9.7295944 -0.83391473 10.031402 C -1.0205697 10.333208 -1.130405 10.686562 -1.130405 11.068074 L -1.130405 15.026278 C -1.130405 16.174866 -0.14117035 17.068208 0.97425804 17.068208 L 3.7157486 17.068208 L 5.8183237 17.068208 L 5.8183237 14.994864 L 3.9663037 14.994864 L 0.97425804 14.994864 C 0.96129813 14.994864 0.95127191 14.994519 0.94711457 14.994864 L 0.94502661 14.996827 L 0.94293865 14.996827 L 0.94293865 11.097525 L 0.94502661 11.097525 L 0.94711457 11.097525 L 0.94920253 11.097525 C 0.95301868 11.098168 0.96052573 11.099488 0.97425804 11.099488 L 6.0187677 11.099488 C 6.423041 10.186691 7.3905301 9.5287727 8.4909116 9.5287727 L 14.905123 9.5287727 C 15.234131 9.5287727 15.551066 9.5868379 15.844704 9.6936979 C 15.927936 9.4765186 15.974157 9.2419096 15.974158 8.9947293 L 15.974158 7.714596 L 15.974158 5.0365256 C 15.974158 3.9831928 15.139215 3.1460891 14.140929 3.014229 L 14.138842 3.014229 C 14.049933 3.0026612 13.960556 2.9946025 13.869495 2.9945951 L 0.97425804 2.9945951 z M 0.94293865 5.0659765 L 0.94502661 5.0659765 L 0.94711457 5.0679399 L 0.94920253 5.0679399 C 0.95335983 5.0682783 0.96129805 5.0679399 0.97425804 5.0679399 L 13.869495 5.0679399 C 13.888934 5.0679399 13.895506 5.0667003 13.898726 5.0659765 L 13.900814 5.0659765 L 13.900814 7.4848788 L 13.900814 8.9652784 L 13.898726 8.9652784 L 13.896638 8.963315 C 13.892481 8.9629707 13.882457 8.963315 13.869495 8.963315 L 3.9663037 8.963315 L 0.97425804 8.963315 C 0.95481806 8.963315 0.94824682 8.9645547 0.94502661 8.9652784 L 0.94293865 8.9652784 L 0.94293865 5.0659765 z M 3.1457357 6.0103694 A 1.0690351 1.0052581 0 0 0 2.0767006 7.0156275 A 1.0690351 1.0052581 0 0 0 3.1457357 8.0208856 A 1.0690351 1.0052581 0 0 0 4.2147709 7.0156275 A 1.0690351 1.0052581 0 0 0 3.1457357 6.0103694 z M 6.3528412 6.0103694 A 1.0690369 1.0052597 0 0 0 5.2838061 7.0156275 A 1.0690369 1.0052597 0 0 0 6.3528412 8.0208856 L 11.714721 8.0208856 A 1.0690369 1.0052597 0 0 0 12.783756 7.0156275 A 1.0690369 1.0052597 0 0 0 11.714721 6.0103694 L 6.3528412 6.0103694 z M 3.1457357 12.041918 A 1.0690352 1.0052581 0 0 0 2.0767006 13.047176 A 1.0690352 1.0052581 0 0 0 3.1457357 14.052434 A 1.0690352 1.0052581 0 0 0 4.2147709 13.047176 A 1.0690352 1.0052581 0 0 0 3.1457357 12.041918 z M 5.8183237 12.177392 A 1.0690352 1.0052581 0 0 0 5.2838061 13.047176 A 1.0690352 1.0052581 0 0 0 5.8183237 13.91696 L 5.8183237 12.177392 z "
-     transform="matrix(0.93542292,0,0,0.99476941,1.0574067,-2.9789316)" />
-  <rect
-     style="fill:#c80000;fill-opacity:1;stroke:none;stroke-width:2.99999;stroke-linecap:round"
-     id="rect1"
-     width="8"
-     height="8"
+     id="rect1-4"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000"
+     d="M 1.5 1 A 0.50005 0.50005 0 0 0 1 1.5 L 1 5.5 L 1 9.5 A 0.50005 0.50005 0 0 0 1.5 10 L 7 10 L 7 9 L 2 9 L 2 6 L 14 6 L 14 7 L 14.5 7 C 14.674542 7 14.843 7.0308166 15 7.0878906 L 15 5.5 L 15 1.5 A 0.50005 0.50005 0 0 0 14.5 1 L 1.5 1 z M 2 2 L 14 2 L 14 5 L 2 5 L 2 2 z " />
+  <circle
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+     id="path1-6"
+     cx="3.4999998"
+     cy="3.5"
+     r="0.5" />
+  <path
+     style="fill:#eb1c24;fill-opacity:1;stroke:#8f8f8f;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     d="m 5.444444,3.5 h 7.111112"
+     id="path2-3" />
+  <circle
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+     id="path1-3-0"
+     cx="3.5555551"
+     cy="7.5"
+     r="0.5" />
+  <path
+     id="path4"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000"
+     d="M 5.5 7 A 0.5 0.5 0 0 0 5 7.5 A 0.5 0.5 0 0 0 5.5 8 L 7.0878906 8 C 7.2978334 7.4224847 7.8579593 7 8.5 7 L 5.5 7 z " />
+  <path
+     style="fill:#eb1c24;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;fill-opacity:1"
+     id="rect3"
+     width="7"
+     height="7"
      x="8"
      y="8"
-     rx="0.99999988"
-     ry="0.99999988" />
+     inkscape:path-effect="#path-effect3"
+     sodipodi:type="rect"
+     d="m 8.5,8 h 6 A 0.5,0.5 45 0 1 15,8.5 v 6 A 0.5,0.5 135 0 1 14.5,15 h -6 A 0.5,0.5 45 0 1 8,14.5 v -6 A 0.5,0.5 135 0 1 8.5,8 Z" />
 </svg>

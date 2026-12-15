@@ -24,11 +24,11 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#545454"
-     inkscape:zoom="19.987395"
-     inkscape:cx="6.9293673"
-     inkscape:cy="8.9806601"
+     inkscape:zoom="26.19438"
+     inkscape:cx="0.83987482"
+     inkscape:cy="7.4825211"
      inkscape:window-width="1728"
-     inkscape:window-height="990"
+     inkscape:window-height="1005"
      inkscape:window-x="0"
      inkscape:window-y="33"
      inkscape:window-maximized="1"
@@ -53,6 +53,74 @@
   </sodipodi:namedview>
   <defs
      id="defs6">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect16"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1"
+       radius="0.5"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect12"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1"
+       radius="0.5"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect4"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1"
+       radius="0.5"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1 @ F,0,0,1,0,0.5,0,1"
+       radius="0.5"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
     <inkscape:path-effect
        effect="fillet_chamfer"
        id="path-effect2"
@@ -423,19 +491,43 @@
        hide_knots="false" />
   </defs>
   <path
-     id="rect1-2"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
-     d="M 9.75 0 A 1.0001 1.0001 0 0 0 8.75 1 L 8.75 6.25 A 1.0001 1.0001 0 0 0 9.75 7.25 L 15 7.25 A 1.0001 1.0001 0 0 0 16 6.25 L 16 1 A 1.0001 1.0001 0 0 0 15 0 L 9.75 0 z " />
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     id="rect2"
+     width="6"
+     height="6"
+     x="1"
+     y="1"
+     inkscape:path-effect="#path-effect4"
+     sodipodi:type="rect"
+     d="m 1.5,1 h 5 A 0.5,0.5 45 0 1 7,1.5 l 0,5 A 0.5,0.5 135 0 1 6.5,7 l -5,0 A 0.5,0.5 45 0 1 1,6.5 v -5 A 0.5,0.5 135 0 1 1.5,1 Z" />
   <path
-     id="rect1-2-81"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
-     d="m 9.75,8.75 a 1.0001,1.0001 0 0 0 -1,1 V 15 a 1.0001,1.0001 0 0 0 1,1 H 15 a 1.0001,1.0001 0 0 0 1,-1 V 9.75 a 1.0001,1.0001 0 0 0 -1,-1 z" />
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     id="rect2-8"
+     width="6"
+     height="6"
+     x="9"
+     y="1"
+     inkscape:path-effect="#path-effect3"
+     sodipodi:type="rect"
+     d="m 9.5,1 h 5 A 0.5,0.5 45 0 1 15,1.5 v 5 A 0.5,0.5 135 0 1 14.5,7 l -5,0 A 0.5,0.5 45 0 1 9,6.5 v -5 A 0.5,0.5 135 0 1 9.5,1 Z" />
   <path
-     id="rect1-2-3"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
-     d="m 1,8.75 a 1.0001,1.0001 0 0 0 -1,1 V 15 a 1.0001,1.0001 0 0 0 1,1 h 5.25 a 1.0001,1.0001 0 0 0 1,-1 V 9.75 a 1.0001,1.0001 0 0 0 -1,-1 z" />
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     id="rect2-9"
+     width="6"
+     height="6"
+     x="1"
+     y="9"
+     inkscape:path-effect="#path-effect12"
+     sodipodi:type="rect"
+     d="m 1.5,9 h 5 A 0.5,0.5 45 0 1 7,9.5 l 0,5 A 0.5,0.5 135 0 1 6.5,15 h -5 A 0.5,0.5 45 0 1 1,14.5 v -5 A 0.5,0.5 135 0 1 1.5,9 Z" />
   <path
-     id="rect1-2-8"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
-     d="M 1,0 A 1.0001,1.0001 0 0 0 0,1 v 5.25 a 1.0001,1.0001 0 0 0 1,1 h 5.25 a 1.0001,1.0001 0 0 0 1,-1 V 1 a 1.0001,1.0001 0 0 0 -1,-1 z" />
+     style="fill:#8f8f8f;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     id="rect2-8-9"
+     width="6"
+     height="6"
+     x="9"
+     y="9"
+     inkscape:path-effect="#path-effect16"
+     sodipodi:type="rect"
+     d="m 9.5,9 h 5 A 0.5,0.5 45 0 1 15,9.5 v 5 A 0.5,0.5 135 0 1 14.5,15 h -5 A 0.5,0.5 45 0 1 9,14.5 v -5 A 0.5,0.5 135 0 1 9.5,9 Z" />
 </svg>

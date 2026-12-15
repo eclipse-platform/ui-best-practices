@@ -6,8 +6,8 @@
    fill="none"
    version="1.1"
    id="svg6"
-   sodipodi:docname="run_exc.svg"
-   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="run.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
    inkscape:export-filename="run_exc_32x32.png"
    inkscape:export-xdpi="192"
    inkscape:export-ydpi="192"
@@ -24,13 +24,13 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#545454"
-     inkscape:zoom="32"
-     inkscape:cx="5.921875"
-     inkscape:cy="5.765625"
-     inkscape:window-width="1920"
-     inkscape:window-height="991"
-     inkscape:window-x="-9"
-     inkscape:window-y="-9"
+     inkscape:zoom="19.585867"
+     inkscape:cx="-1.710417"
+     inkscape:cy="9.088186"
+     inkscape:window-width="1728"
+     inkscape:window-height="1005"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg6"
      showguides="false"
@@ -54,6 +54,23 @@
   </sodipodi:namedview>
   <defs
      id="defs6">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.4722884,0,1 @ F,0,0,1,0,0.4722884,0,1 @ F,0,0,1,0,0.4722884,0,1 @ F,0,0,1,0,0.4722884,0,1 @ F,0,0,1,0,0.4722884,0,1 @ F,0,0,1,0,0.4722884,0,1"
+       radius="0.5"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
     <inkscape:path-effect
        effect="fillet_chamfer"
        id="path-effect1"
@@ -118,10 +135,21 @@
        hide_knots="false" />
   </defs>
   <path
-     style="color:#000000;fill:#499C54;fill-opacity:1;stroke:none;stroke-width:0.571014;stroke-linecap:square;-inkscape-stroke:none;paint-order:markers stroke fill"
-     d="M 9.4700011,15.152002 5.5299989,8.8479983 a 0.625,0.625 0 0 0 -1.0599978,0 L 0.52999894,15.152002 A 0.55424764,0.55424764 61.002692 0 0 1,16 h 8 a 0.55424764,0.55424764 118.99731 0 0 0.4700011,-0.847998 z"
-     id="path40-3"
-     inkscape:path-effect="#path-effect1"
-     inkscape:original-d="M 10,16 5,8 0,16 Z"
-     transform="matrix(0,1.7566019,-1.7459619,0,29.43539,-0.7830095)" />
+     sodipodi:type="star"
+     style="fill:#4ca157;fill-opacity:1;stroke:none;stroke-width:1.83785;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     id="path1"
+     inkscape:flatsided="false"
+     sodipodi:sides="3"
+     sodipodi:cx="6.3685055"
+     sodipodi:cy="3.7149613"
+     sodipodi:r1="7.5955667"
+     sodipodi:r2="3.7977843"
+     sodipodi:arg1="2.0943951"
+     sodipodi:arg2="3.1415927"
+     inkscape:rounded="0"
+     inkscape:randomized="0"
+     d="m 2.570722,9.8206267 -8e-7,-5.6333772 8e-7,-6.5779536 A 0.27267593,0.27267593 150 0 1 2.9797359,-2.6268483 L 7.858384,0.18983953 13.555059,3.478817 a 0.27267593,0.27267593 90 0 1 0,0.4722885 L 8.6764112,6.7677948 2.9797359,10.056771 A 0.27267593,0.27267593 30 0 1 2.570722,9.8206267 Z"
+     inkscape:transform-center-x="-2.0490396"
+     transform="matrix(1.0790712,0,0,1.097464,-0.77399141,3.9229637)"
+     inkscape:path-effect="#path-effect2" />
 </svg>
