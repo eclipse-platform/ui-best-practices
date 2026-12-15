@@ -15,7 +15,7 @@
    viewBox="0 0 16 16"
    version="1.1"
    id="svg-dual-tone-template"
-   sodipodi:docname="container_1.svg"
+   sodipodi:docname="container.svg"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -31,9 +31,9 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="false"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="42.275452"
-     inkscape:cx="7.6167133"
-     inkscape:cy="7.9478748"
+     inkscape:zoom="20.609684"
+     inkscape:cx="2.7171692"
+     inkscape:cy="10.868677"
      inkscape:window-width="1728"
      inkscape:window-height="999"
      inkscape:window-x="0"
@@ -217,26 +217,26 @@
      inkscape:label="icon"
      style="fill:none;stroke:#a8a8a8;stroke-width:1;stroke-linecap:round;stroke-linejoin:round">
     <rect
-       style="fill:none;stroke:#a8a8a8;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#8f8f8f;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
        id="rect2"
        width="13"
        height="9.000001"
        x="1.5"
        y="3.4999995" />
     <path
-       style="fill:none;stroke:#a8a8a8;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#8f8f8f;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 12.499999,5.4999995 V 10.5"
        id="path3" />
     <path
-       style="fill:none;stroke:#a8a8a8;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#8f8f8f;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 3.4999995,5.4999995 V 10.5"
        id="path3-5" />
     <path
-       style="fill:none;stroke:#a8a8a8;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#8f8f8f;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 6.4999995,5.4999995 V 10.499999"
        id="path3-5-2" />
     <path
-       style="fill:none;stroke:#a8a8a8;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#8f8f8f;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 9.4999995,5.4999995 V 10.5"
        id="path3-5-2-3-9" />
   </g>

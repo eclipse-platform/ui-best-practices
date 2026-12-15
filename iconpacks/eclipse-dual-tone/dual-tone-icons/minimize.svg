@@ -24,13 +24,13 @@
      inkscape:deskcolor="#ffffff"
      inkscape:document-units="px"
      showgrid="true"
-     inkscape:zoom="21.078125"
-     inkscape:cx="8.4210526"
-     inkscape:cy="8.4210526"
+     inkscape:zoom="18.182422"
+     inkscape:cx="1.7049433"
+     inkscape:cy="7.6172468"
      inkscape:window-width="1728"
      inkscape:window-height="990"
      inkscape:window-x="0"
-     inkscape:window-y="344"
+     inkscape:window-y="48"
      inkscape:window-maximized="0"
      inkscape:current-layer="layer1"
      showguides="true">
@@ -50,14 +50,38 @@
        visible="true" />
   </sodipodi:namedview>
   <defs
-     id="defs1" />
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
   <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
     <path
-       id="path1"
-       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:square;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
-       d="M 0.29093831 0 C 0.13333423 0 0 0.13333423 0 0.29093831 L 0 1.4552083 L 0.2635498 1.4552083 L 0.52916666 1.4552083 L 3.7052001 1.4552083 L 3.9687499 1.4552083 L 4.2322997 1.4552083 L 4.2322997 0.29093831 C 4.2322997 0.13333423 4.0989654 0 3.9413614 0 L 0.29093831 0 z M 0.52916666 0.52916666 L 3.7052001 0.52916666 L 3.7052001 0.92552488 L 0.52916666 0.92552488 L 0.52916666 0.52916666 z " />
+       style="fill:none;stroke:#8f8f8f;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect2"
+       width="3.4395833"
+       height="1.0583336"
+       x="0.39687505"
+       y="0.39687479"
+       inkscape:path-effect="#path-effect2"
+       sodipodi:type="rect"
+       d="M 0.39687505,0.39687479 H 3.8364584 V 1.4552084 H 0.39687505 Z" />
   </g>
 </svg>
