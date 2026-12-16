@@ -6,7 +6,7 @@
    fill="none"
    version="1.1"
    id="svg6"
-   sodipodi:docname="java-display-expression 1.svg"
+   sodipodi:docname="java-display-expression.svg"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
    inkscape:export-filename="import_config_obj_16x16.png"
    inkscape:export-xdpi="96"
@@ -24,9 +24,9 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:zoom="28.266445"
-     inkscape:cx="9.5696505"
-     inkscape:cy="5.1828237"
+     inkscape:zoom="16.682887"
+     inkscape:cx="-9.0511911"
+     inkscape:cy="10.45982"
      inkscape:window-width="1728"
      inkscape:window-height="990"
      inkscape:window-x="0"
@@ -542,23 +542,19 @@
        hide_knots="false" />
   </defs>
   <path
-     id="path1-2"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;paint-order:markers stroke fill;enable-background:accumulate;stop-color:#000000"
-     d="m 3.5,1 a 0.99999499,0.99999499 0 0 0 -1,1 V 3.5 H 1 a 0.99999499,0.99999499 0 0 0 -1,1 0.99999499,0.99999499 0 0 0 1,1 H 2.5 V 7 a 0.99999499,0.99999499 0 0 0 1,1 0.99999499,0.99999499 0 0 0 1,-1 V 5.5 H 6 a 0.99999499,0.99999499 0 0 0 1,-1 0.99999499,0.99999499 0 0 0 -1,-1 H 4.5 V 2 a 0.99999499,0.99999499 0 0 0 -1,-1 z" />
+     id="path2"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#0086ff;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000"
+     d="M 14.5,8 A 0.5,0.5 0 0 0 14,8.5 v 4.484375 a 0.5,0.5 0 0 0 0,0.01563 0.5,0.5 0 0 0 0,0.01563 c -0.0017,0.320865 -0.09546,0.603073 -0.210938,0.773437 -0.115479,0.170359 -0.216848,0.211375 -0.291015,0.210933 -0.07417,-4.47e-4 -0.175856,-0.04417 -0.291016,-0.216802 C 13.091871,13.610574 13,13.328691 13,13.007812 a 0.5,0.5 0 0 0 -0.5,-0.5 0.5,0.5 0 0 0 -0.5,0.5 c 0,0.501391 0.129837,0.962569 0.375,1.330079 0.245163,0.367509 0.640633,0.659269 1.117188,0.662109 0.476554,0.0028 0.877277,-0.284929 1.125,-0.650391 C 14.864909,13.984148 14.997319,13.522864 15,13.021484 A 0.5,0.5 0 0 0 14.998,13.003904 0.5,0.5 0 0 0 15,12.984375 V 8.5 A 0.5,0.5 0 0 0 14.5,8 Z" />
   <path
-     id="path6"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;paint-order:markers stroke fill;enable-background:accumulate;stop-color:#000000"
-     d="m 9.5,3.5 a 0.99999499,0.99999499 0 0 0 -1,1 0.99999499,0.99999499 0 0 0 1,1 H 15 a 0.99999499,0.99999499 0 0 0 1,-1 0.99999499,0.99999499 0 0 0 -1,-1 z" />
+     id="path1"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="M 4.5,1 A 0.5,0.5 0 0 0 4,1.5 V 4 H 1.5 A 0.5,0.5 0 0 0 1,4.5 0.5,0.5 0 0 0 1.5,5 H 4 V 7.5 A 0.5,0.5 0 0 0 4.5,8 0.5,0.5 0 0 0 5,7.5 V 5 H 7.5 A 0.5,0.5 0 0 0 8,4.5 0.5,0.5 0 0 0 7.5,4 H 5 V 1.5 A 0.5,0.5 0 0 0 4.5,1 Z" />
   <path
-     id="path8"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;paint-order:markers stroke fill;enable-background:accumulate;stop-color:#000000"
-     d="M 5 13 A 1 1 0 0 0 4 14 A 1 1 0 0 0 5 15 L 9.7910156 15 C 9.5985429 14.517338 9.5070985 14.008669 9.5078125 13.507812 A 1.4994178 1.50015 0 0 1 9.5 13.5 L 9.5 13.300781 A 1.4994178 1.50015 0 0 1 9.5039062 13.294922 C 9.5043517 13.1957 9.5114365 13.097252 9.5234375 13 L 5 13 z " />
+     id="path7"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="M 9.5,4 A 0.49999851,0.49999851 0 0 0 9,4.5 0.49999851,0.49999851 0 0 0 9.5,5 h 5 A 0.49999851,0.49999851 0 0 0 15,4.5 0.49999851,0.49999851 0 0 0 14.5,4 Z" />
   <path
-     id="path10"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;paint-order:markers stroke fill;enable-background:accumulate;stop-color:#000000"
-     d="M 5 9.5 A 1 1 0 0 0 4 10.5 A 1 1 0 0 0 5 11.5 L 10.271484 11.5 C 10.416854 11.359607 10.580456 11.235857 10.759766 11.132812 C 11.123424 10.923573 11.533877 10.809273 11.953125 10.800781 A 1 1 0 0 0 12 10.5 A 1 1 0 0 0 11 9.5 L 5 9.5 z " />
-  <path
-     id="rect9"
-     style="fill:#0065c7;fill-rule:evenodd;stroke-width:1"
-     d="m 15.000779,8.0002588 a 0.99922061,1 0 0 0 -0.99922,1 v 4.5000002 h 0.002 c 0.0041,0.177503 -0.08426,0.347062 -0.253708,0.443359 -0.249722,0.141929 -0.535891,0.05888 -0.679158,-0.193359 -0.04631,-0.08154 -0.07055,-0.166629 -0.0722,-0.25 V 13.30104 h 0.0039 a 0.99927517,1.00398 0 0 0 -0.128851,-0.488281 l -0.0059,-0.0078 A 0.99927517,1.00398 0 0 0 12.005069,12.30104 0.99927517,1.00398 0 0 0 11.50741,12.433853 0.99927517,1.00398 0 0 0 11.003897,13.30104 h -0.0039 v 0.199219 h 0.0039 c -0.0023,0.422562 0.10256,0.85043 0.323966,1.240234 0.675545,1.189365 2.220032,1.613512 3.40945,0.9375 C 15.541377,15.221 15.9966,14.371172 16,13.500259 V 9.0002588 a 0.99922061,1 0 0 0 -0.999221,-1 z" />
+     id="path9"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="M 5.5,10 A 0.49999699,0.49999699 0 0 0 5,10.5 0.49999699,0.49999699 0 0 0 5.5,11 h 5 A 0.49999699,0.49999699 0 0 0 11,10.5 0.49999699,0.49999699 0 0 0 10.5,10 Z m 0,3 A 0.49999699,0.49999699 0 0 0 5,13.5 0.49999699,0.49999699 0 0 0 5.5,14 h 5 A 0.49999699,0.49999699 0 0 0 11,13.5 0.49999699,0.49999699 0 0 0 10.5,13 Z" />
 </svg>
