@@ -1,226 +1,226 @@
 {
-  "application-model.svg" : [
+  "application-model.svg": [
     "org.eclipse.e4.tools.emf.editor3x/icons/full/obj16/application_view_tile.svg"
   ],
-  "autoformat-menu.svg" : [
+  "autoformat-menu.svg": [
     "org.eclipse.jdt.debug.ui/elcl16/autoform_menu.svg",
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/autoform_menu.svg"
   ],
-  "method-result.svg" : [
+  "method-result.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/methodresult_obj.svg"
   ],
-  "java-applet.svg" : [
+  "java-applet.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/etool16/java_applet.svg"
   ],
-  "breakpoint-installed.svg" : [
+  "breakpoint-installed.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/brkpi_obj.svg",
     "org.eclipse.pde.bnd.ui/icons/brkpi_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/brkpi_obj.svg"
   ],
-  "java-classload-breakpoint.svg" : [
+  "java-classload-breakpoint.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/jload_obj.svg"
   ],
-  "java-method-breakpoint.svg" : [
+  "java-method-breakpoint.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/jmeth_obj.svg"
   ],
-  "commit.svg" : [
+  "commit.svg": [
     "org.eclipse.egit.ui/icons/elcl16/commit.svg",
     "org.eclipse.egit.ui/icons/obj16/commit.svg"
   ],
-  "push.svg" : [
+  "push.svg": [
     "org.eclipse.egit.ui/icons/obj16/push.svg"
   ],
-  "fetch.svg" : [
+  "fetch.svg": [
     "org.eclipse.egit.ui/icons/obj16/fetch.svg"
   ],
-  "pull.svg" : [
+  "pull.svg": [
     "org.eclipse.egit.ui/icons/obj16/pull.svg",
     "org.eclipse.egit.ui/icons/obj16/pull_with_options.svg"
   ],
-  "branch.svg" : [
+  "branch.svg": [
     "org.eclipse.egit.ui/icons/obj16/branch_obj.svg",
     "org.eclipse.egit.ui/icons/obj16/branches_obj.svg"
   ],
-  "new-branch.svg" : [
+  "new-branch.svg": [
     "org.eclipse.egit.ui/icons/obj16/new_branch_obj.svg"
   ],
-  "checkout.svg" : [
+  "checkout.svg": [
     "org.eclipse.egit.ui/icons/obj16/checkout.svg"
   ],
-  "merge.svg" : [
+  "merge.svg": [
     "org.eclipse.egit.ui/icons/obj16/merge.svg",
     "org.eclipse.egit.ui/icons/obj16/mergetool.svg"
   ],
-  "rebase.svg" : [
+  "rebase.svg": [
     "org.eclipse.egit.ui/icons/obj16/rebase.svg",
     "org.eclipse.egit.ui/icons/obj16/rebase_interactive.svg",
     "org.eclipse.egit.ui/icons/eview16/rebase_interactive.svg"
   ],
-  "stash.svg" : [
+  "stash.svg": [
     "org.eclipse.egit.ui/icons/obj16/stash.svg"
   ],
-  "stash-create.svg" : [
+  "stash-create.svg": [
     "org.eclipse.egit.ui/icons/obj16/stash-create.svg"
   ],
-  "stash-apply.svg" : [
+  "stash-apply.svg": [
     "org.eclipse.egit.ui/icons/obj16/stash-apply.svg"
   ],
-  "stage.svg" : [
+  "stage.svg": [
     "org.eclipse.egit.ui/icons/obj16/add.svg",
     "org.eclipse.egit.ui/icons/elcl16/add.svg",
     "org.eclipse.egit.ui/icons/elcl16/add_all.svg"
   ],
-  "unstage.svg" : [
+  "unstage.svg": [
     "org.eclipse.egit.ui/icons/obj16/unstage.svg",
     "org.eclipse.egit.ui/icons/elcl16/unstage_all.svg"
   ],
-  "staging-view.svg" : [
+  "staging-view.svg": [
     "org.eclipse.egit.ui/icons/eview16/staging.svg"
   ],
-  "tag.svg" : [
+  "tag.svg": [
     "org.eclipse.egit.ui/icons/obj16/tags.svg",
     "org.eclipse.egit.ui/icons/obj16/annotated-tag.svg"
   ],
-  "new-tag.svg" : [
+  "new-tag.svg": [
     "org.eclipse.egit.ui/icons/obj16/new_tag_obj.svg"
   ],
-  "git-repository.svg" : [
+  "git-repository.svg": [
     "org.eclipse.egit.ui/icons/obj16/repository_rep.svg",
     "org.eclipse.egit.ui/icons/obj16/gitrepository.svg",
     "org.eclipse.egit.ui/icons/eview16/repo_rep.svg"
   ],
-  "clone.svg" : [
+  "clone.svg": [
     "org.eclipse.egit.ui/icons/obj16/cloneGit.svg"
   ],
-  "ovr-warning.svg" : [
+  "ovr-warning.svg": [
     "org.eclipse.jface/org/eclipse/jface/fieldassist/images/warn_ovr.svg",
     "org.eclipse.pde.api.tools.ui/icons/full/ovr16/warning_ovr.svg",
     "org.eclipse.ui/icons/full/ovr16/warning_ovr.svg"
   ],
-  "synchronization-interrupted.svg" : [
+  "synchronization-interrupted.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/sync_broken.svg"
   ],
-  "environment-variable.svg" : [
+  "environment-variable.svg": [
     "org.eclipse.jdt.doc.user/images/org.eclipse.jdt.ui/obj16/envvar_obj.svg",
     "org.eclipse.jdt.debug.ui/icons/full/obj16/envvar_obj.svg",
     "org.eclipse.debug.ui/icons/full/obj16/envvar_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/envvar_obj.svg"
   ],
-  "shift-left.svg" : [
+  "shift-left.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/shift_l_edit.svg"
   ],
-  "shift-right.svg" : [
+  "shift-right.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/shift_r_edit.svg"
   ],
-  "grouped-frame.svg" : [
+  "grouped-frame.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/groupedframe.svg"
   ],
-  "junit-fail.svg" : [
+  "junit-fail.svg": [
     "org.eclipse.jdt.junit/icons/full/eview16/juniterr.svg"
   ],
-  "junit-ok.svg" : [
+  "junit-ok.svg": [
     "org.eclipse.jdt.junit/icons/full/eview16/junitsucc.svg"
   ],
-  "static-variable.svg" : [
+  "static-variable.svg": [
     "org.eclipse.jdt.ui/icons/full/ovr16/static_co.svg",
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/static_co.svg"
   ],
-  "tab-error-warning.svg" : [
+  "tab-error-warning.svg": [
     "org.eclipse.jdt.ui/icons/full/eview16/errorwarning_tab.svg"
   ],
-  "clipboard-variable.svg" : [
+  "clipboard-variable.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/compareVariableClipboard.svg"
   ],
-  "java-attach.svg" : [
+  "java-attach.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/etool16/java_attach.svg",
     "org.eclipse.jdt.ui/icons/full/etool16/java_attach.svg"
   ],
-  "record-protected.svg" : [
+  "record-protected.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/record_protected_obj.svg"
   ],
-  "innerinterface-protected.svg" : [
+  "innerinterface-protected.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/innerinterface_protected_obj.svg"
   ],
-  "innerclass-protected.svg" : [
+  "innerclass-protected.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/innerclass_protected_obj.svg"
   ],
-  "enum-protected.svg" : [
+  "enum-protected.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/enum_protected_obj.svg"
   ],
-  "record-private.svg" : [
+  "record-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/record_private_obj.svg"
   ],
-  "innerinterface-private.svg" : [
+  "innerinterface-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/innerinterface_private_obj.svg"
   ],
-  "packages.svg" : [
+  "packages.svg": [
     "org.eclipse.jdt.ui/icons/full/eview16/packages.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/logical_package_obj.svg"
   ],
-  "package-folder-test.svg" : [
+  "package-folder-test.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/packagefolder_test_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/packagefolder_testsources_obj.svg"
   ],
-  "package-hierarchy.svg" : [
+  "package-hierarchy.svg": [
     "org.eclipse.jdt.ui/icons/full/eview16/package.svg"
   ],
-  "sort-packages.svg" : [
+  "sort-packages.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/package_mode.svg"
   ],
-  "innerclass-private.svg" : [
+  "innerclass-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/innerclass_private_obj.svg"
   ],
-  "enum-private.svg" : [
+  "enum-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/enum_private_obj.svg"
   ],
-  "package-private-access-modifier.svg" : [
+  "package-private-access-modifier.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/default_co.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/methdef_obj.svg"
   ],
-  "thread-and-monitor.svg" : [
+  "thread-and-monitor.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/thread_and_monitor_obj.svg",
     "org.eclipse.jdt.debug.ui/icons/full/eview16/thread_and_monitor_view.svg"
   ],
-  "open-console.svg" : [
+  "open-console.svg": [
     "org.eclipse.jdt.junit/icons/full/elcl16/open_console.svg",
     "org.eclipse.pde.ui/icons/obj16/open_console_obj.svg",
     "org.eclipse.unittest.ui/icons/full/elcl16/open_console.svg"
   ],
-  "ovr-java.svg" : [
+  "ovr-java.svg": [
     "org.eclipse.jdt.ui/icons/full/ovr16/java_ovr.svg"
   ],
-  "ovr-run.svg" : [
+  "ovr-run.svg": [
     "org.eclipse.ui/icons/full/ovr16/running_ovr.svg"
   ],
-  "record-package-private.svg" : [
+  "record-package-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/record_default_obj.svg"
   ],
-  "interface-package-private.svg" : [
+  "interface-package-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/int_default_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/innerinterface_default_obj.svg"
   ],
-  "class-package-private.svg" : [
+  "class-package-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/class_default_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/innerclass_default_obj.svg"
   ],
-  "annotation-package-private.svg" : [
+  "annotation-package-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/annotation_default_obj.svg"
   ],
-  "enum-package-private.svg" : [
+  "enum-package-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/enum_default_obj.svg"
   ],
-  "ovr-error.svg" : [
+  "ovr-error.svg": [
     "org.eclipse.unittest.ui/icons/full/ovr16/error_ovr.svg",
     "org.eclipse.jface/org/eclipse/jface/fieldassist/images/error_ovr.svg",
     "org.eclipse.ui/icons/full/ovr16/error_ovr.svg",
     "org.eclipse.jdt.junit/icons/full/ovr16/error_ovr.svg",
     "org.eclipse.pde.api.tools.ui/icons/full/ovr16/error_ovr.svg"
   ],
-  "local-variable.svg" : [
+  "local-variable.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/localvariable_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/localvariable_obj.svg"
   ],
-  "annotation-private.svg" : [
+  "annotation-private.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/annotation_private_obj.svg"
   ],
   "terminal.svg": [
@@ -228,132 +228,132 @@
     "org.eclipse.terminal.connector.local/icons/eview16/terminal_view.svg",
     "org.eclipse.debug.terminal/icons/console_view.svg"
   ],
-  "junit.svg" : [
+  "junit.svg": [
     "org.eclipse.jdt.junit/icons/full/eview16/junit.svg",
     "org.eclipse.jdt.ui.unittest.junit/icons/full/obj16/julaunch.svg",
     "org.eclipse.jdt.junit/icons/full/obj16/julaunch.svg"
   ],
-  "protected-access-modifier.svg" : [
+  "protected-access-modifier.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/methpro_obj.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/protected_co.svg"
   ],
-  "public-access-modifier.svg" : [
+  "public-access-modifier.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/methpub_obj.svg",
     "org.eclipse.pde.spy.context/icons/methpub_obj.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/public_co.svg"
   ],
-  "new-record.svg" : [
+  "new-record.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/newrecord_wiz.svg"
   ],
-  "private-access-modifier.svg" : [
+  "private-access-modifier.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/methpri_obj.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/private_co.svg"
   ],
-  "java-exception-red.svg" : [
+  "java-exception-red.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/jrtexception_obj.svg",
     "org.eclipse.jdt.doc.user/images/org.eclipse.jdt.debug.ui/obj16/jrtexception_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/jrtexception_obj.svg"
   ],
-  "record.svg" : [
+  "record.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/record_obj.svg"
   ],
-  "tip.svg" : [
+  "tip.svg": [
     "org.eclipse.pde.bnd.ui/icons/tricks.svg",
     "org.eclipse.ui/icons/full/etool16/tricks.svg"
   ],
-  "nested-projects.svg" : [
+  "nested-projects.svg": [
     "org.eclipse.ui.navigator.resources/icons/full/obj16/nested_projects.svg"
   ],
-  "annotation.svg" : [
+  "annotation.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/annotation_obj.svg",
     "org.eclipse.pde.api.tools.ui/icons/full/obj16/annotation_obj.svg",
     "org.eclipse.pde.spy.context/icons/annotation_obj.svg"
   ],
-  "external-browser.svg" : [
+  "external-browser.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/external_browser.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/open_browser.svg"
   ],
-  "sleeping.svg" : [
+  "sleeping.svg": [
     "org.eclipse.e4.ui.progress/icons/full/progress/sleeping.svg",
     "org.eclipse.ui/icons/full/progress/sleeping.svg"
   ],
-  "interface.svg" : [
+  "interface.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/int_obj.svg",
     "org.eclipse.pde.runtime/icons/obj16/int_obj.svg",
     "org.eclipse.pde.ds.ui/icons/obj16/int_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/innerinterface_public_obj.svg"
   ],
-  "call-hierarchy.svg" : [
+  "call-hierarchy.svg": [
     "org.eclipse.jdt.ui/icons/full/eview16/call_hierarchy.svg"
   ],
-  "waiting.svg" : [
+  "waiting.svg": [
     "org.eclipse.e4.ui.progress/icons/full/progress/waiting.svg",
     "org.eclipse.ui/icons/full/progress/waiting.svg"
   ],
-  "trash.svg" : [
+  "trash.svg": [
     "org.eclipse.ui/icons/full/elcl16/trash.svg"
   ],
-  "remove_stop.svg" : [
+  "remove-stop.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/terminate_rem_co.svg"
   ],
-  "all-references.svg" : [
+  "all-references.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/all_references.svg",
     "org.eclipse.jdt.debug.ui/icons/full/obj16/reference_obj.svg"
   ],
-  "testcase.svg" : [
+  "testcase.svg": [
     "org.eclipse.jdt.junit/icons/full/obj16/test.svg",
     "org.eclipse.pde.ui/icons/obj16/test.svg",
     "org.eclipse.pde.unittest.junit/icons/full/obj16/test.svg",
     "org.eclipse.jdt.ui.unittest.junit/icons/full/obj16/test.svg",
     "org.eclipse.unittest.ui/icons/full/obj16/test.svg"
   ],
-  "locked.svg" : [
+  "locked.svg": [
     "org.eclipse.e4.ui.progress/icons/full/progress/lockedstate.svg",
     "org.eclipse.ui/icons/full/progress/lockedstate.svg",
     "org.eclipse.pde.bnd.ui/icons/lockedstate.svg",
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/deadlock_view.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/lock.svg"
   ],
-  "java-stacktrace.svg" : [
+  "java-stacktrace.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/java_stacktrace.svg",
     "org.eclipse.jdt.debug.ui/icons/full/obj16/javastacktrace_console.svg"
   ],
-  "run-to-line.svg" : [
+  "run-to-line.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/runtoline_co.svg",
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/runtoline_co.svg"
   ],
-  "pause-debug-process.svg" : [
+  "pause-debug-process.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/debugts_obj.svg"
   ],
-  "progress-error.svg" : [
+  "progress-error.svg": [
     "org.eclipse.e4.ui.progress/icons/full/progress/progress_error.svg",
     "org.eclipse.ui/icons/full/progress/progress_error.svg"
   ],
-  "progress-none.svg" : [
+  "progress-none.svg": [
     "org.eclipse.e4.ui.progress/icons/full/progress/progress_none.svg",
     "org.eclipse.ui/icons/full/progress/progress_none.svg"
   ],
-  "progress-ok.svg" : [
+  "progress-ok.svg": [
     "org.eclipse.e4.ui.progress/icons/full/progress/progress_ok.svg",
     "org.eclipse.ui/icons/full/progress/progress_ok.svg"
   ],
-  "progress-task.svg" : [
+  "progress-task.svg": [
     "org.eclipse.e4.ui.progress/icons/full/progress/progress_task.svg",
     "org.eclipse.ui/icons/full/progress/progress_task.svg"
   ],
-  "all-instances.svg" : [
+  "all-instances.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/all_instances.svg"
   ],
-  "hide-fields.svg" : [
+  "hide-fields.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/fields_co.svg"
   ],
-  "hide-static-methods.svg" : [
+  "hide-static-methods.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/static_co.svg"
   ],
-  "hide-local-types.svg" : [
+  "hide-local-types.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/localtypes_co.svg"
   ],
-  "delete.svg" : [
+  "delete.svg": [
     "org.eclipse.ui.workbench.texteditor/icons/full/elcl16/delete_template.svg",
     "org.eclipse.ui/icons/full/etool16/delete.svg",
     "org.eclipse.ui/icons/full/etool16/delete_edit.svg",
@@ -365,13 +365,13 @@
     "org.eclipse.platform.doc.user/images/delete_edit.svg",
     "org.eclipse.ui.views.log/icons/elcl16/remove.svg"
   ],
-  "drag-handle-horizontal.svg" : [
+  "drag-handle-horizontal.svg": [
     "org.eclipse.e4.ui.workbench.swt/images/dragHandle-rotated.svg"
   ],
-  "drag-handle-vertical.svg" : [
+  "drag-handle-vertical.svg": [
     "org.eclipse.e4.ui.workbench.swt/images/dragHandle.svg"
   ],
-  "package.svg" : [
+  "package.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/package_obj.svg",
     "org.eclipse.pde.bnd.ui/icons/package_obj.svg",
     "org.eclipse.pde.ui/icons/elcl16/package_obj.svg",
@@ -379,45 +379,45 @@
     "org.eclipse.pde.runtime/icons/obj16/package_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/packd_obj.svg"
   ],
-  "package-folder.svg" : [
+  "package-folder.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/packagefolder_obj.svg",
     "org.eclipse.jdt.doc.user/gettingStarted/images/packagefolder_obj.svg"
   ],
-  "new-package.svg" : [
+  "new-package.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/newpack_wiz.svg"
   ],
-  "stop_all.svg" : [
+  "stop-all.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/terminate_all_co.svg",
     "org.eclipse.debug.ui.launchview/icons/terminate_all_co.svg"
   ],
-  "console.svg" : [
+  "console.svg": [
     "org.eclipse.ui.console/icons/full/eview16/console_view.svg",
     "org.eclipse.ui.console/icons/full/cview16/console_view.svg",
     "org.eclipse.terminal.view.ui/icons/eview16/console_view.svg",
     "org.eclipse.jdt.debug.ui/icons/full/obj16/monitor_obj.svg",
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/monitor_view.svg"
   ],
-  "quickfix-error.svg" : [
+  "quickfix-error.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/quickfix_error_obj.svg",
     "org.eclipse.platform.doc.user/images/quickfix_error_obj.svg",
     "org.eclipse.ui.ide/icons/full/obj16/quickfix_error_obj.svg"
   ],
-  "quickfix-info.svg" : [
+  "quickfix-info.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/quickfix_info_obj.svg",
     "org.eclipse.ui.ide/icons/full/obj16/quickfix_info_obj.svg"
   ],
-  "quickfix-warning.svg" : [
+  "quickfix-warning.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/quickfix_warning_obj.svg",
     "org.eclipse.ui.ide/icons/full/obj16/quickfix_warning_obj.svg",
     "org.eclipse.platform.doc.user/images/quickfix_warning_obj.svg"
   ],
-  "fatal_error.svg" : [
+  "fatal-error.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/fatalerror_obj.svg",
     "org.eclipse.ltk.ui.refactoring/icons/full/obj16/fatalerror_obj.svg",
     "org.eclipse.ui.ide/icons/full/obj16/excludeMode_filter.svg",
     "org.eclipse.pde.bnd.ui/icons/excludeMode_filter.svg"
   ],
-  "inspect-expression.svg" : [
+  "inspect-expression.svg": [
     "org.eclipse.pde.ui/icons/obj16/focus.svg",
     "org.eclipse.jdt.astview/icons/e/setfocus.svg",
     "org.eclipse.jdt.jeview/icons/c/setfocus.svg",
@@ -425,16 +425,16 @@
     "org.eclipse.jdt.debug.ui/icons/full/etool16/insp_sbook.svg",
     "org.eclipse.ui.workbench.texteditor/icons/full/obj16/preview.svg"
   ],
-  "java-project.svg" : [
+  "java-project.svg": [
     "org.eclipse.jdt.ui/icons/full/eview16/projects.svg"
   ],
-  "java-working-sets.svg" : [
+  "java-working-sets.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/jworkingSet_obj.svg"
   ],
-  "java-application.svg" : [
+  "java-application.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/etool16/java_app.svg"
   ],
-  "error.svg" : [
+  "error.svg": [
     "org.eclipse.ui/icons/full/obj16/error_tsk.svg",
     "org.eclipse.ant.ui/icons/full/obj16/ant_target_err.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/error_obj.svg",
@@ -452,21 +452,21 @@
     "org.eclipse.platform.doc.user/images/error_obj.svg",
     "org.eclipse.pde.ui/icons/obj16/error_st_obj.svg"
   ],
-  "breadcrumb.svg" : [
+  "breadcrumb.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/toggle_breadcrumb.svg"
   ],
-  "error_log.svg" : [
+  "error-log.svg": [
     "org.eclipse.ui.views.log/icons/eview16/error_log.svg",
     "org.eclipse.ui.views.log/icons/obj16/error_stack.svg"
   ],
-  "smartmode.svg" : [
+  "smartmode.svg": [
     "org.eclipse.compare/icons/full/elcl16/smartmode_co.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/smartmode_co.svg",
     "org.eclipse.ui.ide/icons/full/elcl16/smartmode_co.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/quickfix_obj.svg",
     "org.eclipse.tips.ui/icons/lightbulb.svg"
   ],
-  "warning.svg" : [
+  "warning.svg": [
     "org.eclipse.ui/icons/full/obj16/warn_tsk.svg",
     "org.eclipse.jface/icons/full/message_warning.svg",
     "org.eclipse.ui.ide/icons/full/elcl16/showwarn_tsk.svg",
@@ -480,10 +480,10 @@
     "org.eclipse.pde.bnd.ui/icons/warning_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/warning_obj.svg"
   ],
-  "install-software.svg" : [
+  "install-software.svg": [
     "org.eclipse.pde.ui/icons/obj16/feature_obj.svg"
   ],
-  "hierarchical_layout.svg": [
+  "hierarchical-layout.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/hierarchicalLayout.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/hierarchicalLayout.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/hierarchicalLayout.svg",
@@ -507,7 +507,7 @@
     "org.eclipse.jdt.ui/icons/full/eview16/class_hi.svg",
     "org.eclipse.ui.navigator/icons/full/elcl16/content.svg"
   ],
-  "flat_layout.svg" : [
+  "flat-layout.svg": [
     "org.eclipse.search/icons/full/elcl16/flatLayout.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/flatLayout.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/flatLayout.svg",
@@ -519,19 +519,19 @@
     "org.eclipse.pde.spy.preferences/icons/flatLayout.svg",
     "org.eclipse.debug.ui/icons/full/elcl16/select_all.svg"
   ],
-  "inherited-members-filter.svg" : [
+  "inherited-members-filter.svg": [
     "org.eclipse.ui.ide/icons/full/obj16/inheritable_filter.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/inher_co.svg"
   ],
-  "copy.svg" : [
+  "copy.svg": [
     "org.eclipse.ui/icons/full/etool16/copy_edit.svg",
     "org.eclipse.platform.doc.user/images/copy_edit.svg"
   ],
-  "paste.svg" : [
+  "paste.svg": [
     "org.eclipse.ui/icons/full/etool16/paste_edit.svg",
     "org.eclipse.platform.doc.user/images/paste_edit.svg"
   ],
-  "memory.svg" : [
+  "memory.svg": [
     "org.eclipse.debug.ui/icons/full/eview16/memory_view.svg"
   ],
   "outline.svg": [
@@ -542,7 +542,7 @@
     "org.eclipse.ui/icons/full/etool16/undo_edit.svg",
     "org.eclipse.platform.doc.user/images/undo_edit.svg"
   ],
-  "copy-qualified-name.svg" : [
+  "copy-qualified-name.svg": [
     "org.eclipse.pde.runtime/icons/elcl16/cpyqual_menu.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/cpyqual_menu.svg",
     "org.eclipse.ui.ide/icons/full/elcl16/cpyqual_menu.svg"
@@ -551,18 +551,18 @@
     "org.eclipse.ui/icons/full/etool16/redo_edit.svg",
     "org.eclipse.platform.doc.user/images/redo_edit.svg"
   ],
-  "previous-step-into.svg" : [
+  "previous-step-into.svg": [
     "org.eclipse.compare/icons/full/elcl16/prev_nav_into.svg"
   ],
-  "restart_stop.svg" : [
+  "restart-stop.svg": [
     "org.eclipse.debug.ui/icons/full/etool16/term_restart.svg",
     "org.eclipse.debug.ui.launchview/icons/term_restart.svg"
   ],
-  "caller-hierarchy.svg" : [
+  "caller-hierarchy.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/ch_callers.svg",
     "org.eclipse.pde.ui/icons/elcl16/ch_callers.svg"
   ],
-  "callee-hierarchy.svg" : [
+  "callee-hierarchy.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/ch_callees.svg",
     "org.eclipse.pde.ui/icons/elcl16/ch_callees.svg"
   ],
@@ -586,16 +586,16 @@
     "org.eclipse.jdt.doc.user/gettingStarted/images/search.svg",
     "org.eclipse.help.ui/icons/obj16/sinfocenter_obj.svg"
   ],
-  "update.svg" : [
+  "update.svg": [
     "org.eclipse.equinox.p2.ui/icons/obj/iu_update_obj.svg",
     "org.eclipse.equinox.p2.ui.sdk/icons/obj/iu_update_obj.svg"
   ],
-  "date.svg" : [
+  "date.svg": [
     "org.eclipse.compare/icons/full/obj16/date_obj.svg",
     "org.eclipse.ltk.ui.refactoring/icons/full/obj16/date_obj.svg",
     "org.eclipse.team.ui/icons/full/obj/dates.svg"
   ],
-  "back.svg" : [
+  "back.svg": [
     "org.eclipse.help.webapp/advanced/images/e_back.svg",
     "org.eclipse.help.webapp/advanced/images/back.svg",
     "org.eclipse.ui/icons/full/elcl16/backward_nav.svg",
@@ -603,20 +603,20 @@
     "org.eclipse.platform.doc.user/images/backward_nav.svg",
     "org.eclipse.platform.doc.user/tips/images/backward_nav.svg"
   ],
-  "forward.svg" : [
+  "forward.svg": [
     "org.eclipse.help.webapp/advanced/images/e_forward.svg",
     "org.eclipse.help.webapp/advanced/images/forward.svg",
     "org.eclipse.ui/icons/full/elcl16/forward_nav.svg",
     "org.eclipse.ui.intro/icons/full/elcl16/forward_nav.svg",
     "org.eclipse.platform.doc.user/images/forward_nav.svg"
   ],
-  "tree-view.svg" : [
+  "tree-view.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/debug_view_tree.svg"
   ],
-  "open-type.svg" : [
+  "open-type.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/opentype.svg"
   ],
-  "next.svg" : [
+  "next.svg": [
     "org.eclipse.compare/icons/full/elcl16/next_nav.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/select_next.svg",
     "org.eclipse.pde.spy.bundle/icons/state_stopping.svg",
@@ -631,13 +631,13 @@
     "org.eclipse.platform.doc.user/images/next_nav2.svg",
     "org.eclipse.jdt.doc.user/gettingStarted/images/search_next.svg"
   ],
-  "file-navigator.svg" : [
+  "file-navigator.svg": [
     "org.eclipse.e4.ui.tests/icons/filenav_nav.svg",
     "org.eclipse.ui.navigator.resources/icons/full/cview16/filenav_nav.svg",
     "org.eclipse.ui/icons/full/eview16/filenav_nav.svg",
     "org.eclipse.ui.ide/icons/full/eview16/filenav_nav.svg"
   ],
-  "previous.svg" : [
+  "previous.svg": [
     "org.eclipse.compare/icons/full/elcl16/prev_nav.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/select_prev.svg",
     "org.eclipse.pde.spy.bundle/icons/state_starting.svg",
@@ -653,7 +653,7 @@
     "org.eclipse.jdt.doc.user/gettingStarted/images/search_prev.svg",
     "org.eclipse.jdt.ui/icons/full/etool16/move_up.svg"
   ],
-  "sync-navigation.svg" : [
+  "sync-navigation.svg": [
     "org.eclipse.help.webapp/advanced/images/synch_toc_nav.svg",
     "org.eclipse.help.webapp/advanced/images/e_synch_toc_nav.svg",
     "org.eclipse.help.base/doc/e_synch_toc_nav.svg",
@@ -673,7 +673,7 @@
     "org.eclipse.ui.browser/icons/clcl16/nav_backward.svg",
     "org.eclipse.ui.browser/icons/elcl16/nav_backward.svg"
   ],
-  "container.svg" : [
+  "container.svg": [
     "org.eclipse.help.ui/icons/obj16/container_obj.svg",
     "org.eclipse.ui.intro/icons/container_obj.svg",
     "org.eclipse.help.webapp/advanced/images/container_obj.svg"
@@ -684,27 +684,27 @@
     "org.eclipse.ui/icons/full/elcl16/step_current.svg",
     "org.eclipse.ui.ide/icons/full/elcl16/step_current.svg"
   ],
-  "problems_view.svg" : [
+  "problems-view.svg": [
     "org.eclipse.ui/icons/full/eview16/problems_view.svg",
     "org.eclipse.ui.ide/icons/full/eview16/problems_view.svg"
   ],
-  "add-bookmark.svg" : [
+  "add-bookmark.svg": [
     "org.eclipse.help.ui/icons/elcl16/addbkmrk_co.svg",
     "org.eclipse.help.webapp/advanced/images/e_add_bkmrk.svg",
     "org.eclipse.help.webapp/advanced/images/add_bkmrk.svg",
     "org.eclipse.platform.doc.user/images/addbkmrk_co.svg",
     "org.eclipse.platform.doc.user/tips/images/help_bookmarks_1.svg"
   ],
-  "set-hit-count.svg" : [
+  "set-hit-count.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/sethitcount_co.svg",
     "org.eclipse.jdt.doc.user/images/org.eclipse.jdt.debug.ui/elcl16/sethitcount_co.svg"
   ],
-  "breakpoint-disabled.svg" : [
+  "breakpoint-disabled.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/brkpd_obj.svg",
     "org.eclipse.jdt.debug.ui/icons/full/obj16/brkpd_obj.svg",
     "org.eclipse.jdt.doc.user/images/org.eclipse.debug.ui/obj16/brkpd_obj.svg"
   ],
-  "java-line-breakpoint.svg" : [
+  "java-line-breakpoint.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/jline_obj.svg"
   ],
   "resume.svg": [
@@ -715,13 +715,13 @@
     "org.eclipse.compare/icons/full/elcl16/next_nav_into.svg",
     "org.eclipse.debug.ui/icons/full/elcl16/stepinto_co.svg"
   ],
-  "zoom-in.svg" : [
+  "zoom-in.svg": [
     "org.eclipse.ui.workbench.texteditor/icons/full/etool16/zoomIn.svg"
   ],
-  "zoom-out.svg" : [
+  "zoom-out.svg": [
     "org.eclipse.ui.workbench.texteditor/icons/full/etool16/zoomOut.svg"
   ],
-  "search-history.svg" : [
+  "search-history.svg": [
     "org.eclipse.search/icons/full/elcl16/search_history.svg",
     "org.eclipse.help.webapp/advanced/images/e_quick_search.svg",
     "org.eclipse.help.webapp/advanced/images/e_search_results_view.svg",
@@ -730,10 +730,10 @@
   "toggle-breakpoint-filter.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/stepbystep_co.svg"
   ],
-  "java-perspective.svg" : [
+  "java-perspective.svg": [
     "org.eclipse.jdt.ui/icons/full/eview16/jperspective.svg"
   ],
-  "java-exception-breakpoint.svg" : [
+  "java-exception-breakpoint.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/exc_catch.svg",
     "org.eclipse.jdt.junit/icons/full/obj16/exc_catch.svg",
     "org.eclipse.jdt.debug.ui/icons/full/elcl16/exc_catch.svg",
@@ -743,12 +743,12 @@
     "org.eclipse.jdt.debug.ui/icons/full/obj16/jexception_obj.svg",
     "org.eclipse.jdt.debug.ui/icons/full/obj16/jexceptiond_obj.svg"
   ],
-  "ant-view.svg" : [
+  "ant-view.svg": [
     "org.eclipse.ant.ui/icons/full/eview16/ant_view.svg",
     "org.eclipse.platform.doc.user/images/ant_view.svg",
     "org.eclipse.ant.ui/icons/full/obj16/ant.svg"
   ],
-  "segment-selection.svg" : [
+  "segment-selection.svg": [
     "org.eclipse.ui.workbench.texteditor/icons/full/etool16/segment_edit.svg",
     "org.eclipse.jdt.ui/icons/full/etool16/segment_edit.svg",
     "org.eclipse.pde.ui/icons/obj16/doc_section_obj.svg",
@@ -756,7 +756,7 @@
     "org.eclipse.platform.doc.user/images/segment_edit.svg",
     "org.eclipse.ant.ui/icons/full/etool16/segment_edit.svg"
   ],
-  "java-class.svg" : [
+  "java-class.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/class_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/innerclass_public_obj.svg",
     "org.eclipse.pde.runtime/icons/obj16/class_obj.svg",
@@ -766,30 +766,30 @@
     "org.eclipse.core.tools.resources/icons/classes.svg",
     "org.eclipse.pde.ui/icons/elcl16/generate_class.svg"
   ],
-  "execute-expression.svg" : [
+  "execute-expression.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/etool16/run_sbook.svg"
   ],
-  "java-display-expression.svg" : [
+  "java-display-expression.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/jsbook_obj.svg",
     "org.eclipse.jdt.debug.ui/icons/full/obj16/jsbook_obj.svg",
     "org.eclipse.jdt.debug.ui/icons/full/etool16/disp_sbook.svg"
   ],
-  "java-search.svg" : [
+  "java-search.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/jsearch_obj.svg"
   ],
-  "java-doc.svg" : [
+  "java-doc.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/javadoc.svg",
     "org.eclipse.pde.runtime/icons/obj16/location_obj.svg",
     "org.eclipse.jdt.ui/icons/full/eview16/javadoc.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/javadoc_location_attrib.svg"
   ],
-  "java-browsing-view.svg" : [
+  "java-browsing-view.svg": [
     "org.eclipse.jdt.ui/icons/full/eview16/browse_persp.svg"
   ],
-  "owned-monitor.svg" : [
+  "owned-monitor.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/owned_monitor_obj.svg"
   ],
-  "contended-monitor.svg" : [
+  "contended-monitor.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/contended_monitor_obj.svg"
   ],
   "step-over.svg": [
@@ -803,7 +803,7 @@
     "org.eclipse.debug.ui/icons/full/elcl16/suspend_co.svg",
     "org.eclipse.ui.navigator/icons/full/clcl16/pause.svg"
   ],
-  "final-variable.svg" : [
+  "final-variable.svg": [
     "org.eclipse.jdt.ui/icons/full/ovr16/final_co.svg"
   ],
   "stop.svg": [
@@ -841,7 +841,7 @@
   "debug-process.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/debugt_obj.svg"
   ],
-  "java-file.svg" : [
+  "java-file.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/jcu_obj.svg",
     "org.eclipse.pde.bnd.ui/icons/jcu_obj.svg"
   ],
@@ -881,7 +881,7 @@
   "group-breakpoints-by-breakpoint-types.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/brkp_type.svg"
   ],
-  "details.svg" : [
+  "details.svg": [
     "org.eclipse.debug.ui/icons/full/eview16/details_view.svg"
   ],
   "properties.svg": [
@@ -899,23 +899,23 @@
     "org.eclipse.pde.ds.ui/icons/obj16/properties_obj.svg",
     "org.eclipse.pde.ds.ui/icons/obj16/property_obj.svg"
   ],
-  "group_by_project.svg" : [
+  "group-by-project.svg": [
     "org.eclipse.search/icons/full/etool16/group_by_project.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/prj_mode.svg",
     "org.eclipse.ltk.ui.refactoring/icons/full/elcl16/prj_mode.svg"
   ],
-  "group_by_folder.svg" : [
+  "group-by-folder.svg": [
     "org.eclipse.search/icons/full/etool16/group_by_folder.svg"
   ],
-  "group_by_file.svg" : [
+  "group-by-file.svg": [
     "org.eclipse.search/icons/full/etool16/group_by_file.svg"
   ],
-  "single_orientation.svg" : [
+  "single-orientation.svg": [
     "org.eclipse.search/icons/full/elcl16/singleOrientation.svg",
     "org.eclipse.debug.ui/icons/full/elcl16/det_pane_hide.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/th_single.svg"
   ],
-  "automatic_orientation.svg" : [
+  "automatic-orientation.svg": [
     "org.eclipse.search/icons/full/elcl16/automaticOrientation.svg",
     "org.eclipse.debug.ui/icons/full/elcl16/det_pane_auto.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/th_automatic.svg",
@@ -923,7 +923,7 @@
     "org.eclipse.debug.ui/icons/full/elcl16/debug_view_auto.svg",
     "org.eclipse.unittest.ui/icons/full/elcl16/th_automatic.svg"
   ],
-  "horizontal_orientation.svg" : [
+  "horizontal-orientation.svg": [
     "org.eclipse.search/icons/full/elcl16/horizontalOrientation.svg",
     "org.eclipse.debug.ui/icons/full/elcl16/det_pane_right.svg",
     "org.eclipse.pde.runtime/icons/eview16/horizontal_view.svg",
@@ -934,7 +934,7 @@
     "org.eclipse.pde.ui/icons/elcl16/th_horizontal.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/th_horizontal.svg"
   ],
-  "vertical_orientation.svg" : [
+  "vertical-orientation.svg": [
     "org.eclipse.search/icons/full/elcl16/verticalOrientation.svg",
     "org.eclipse.debug.ui/icons/full/elcl16/det_pane_under.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/th_vertical.svg",
@@ -950,7 +950,7 @@
     "org.eclipse.pde.ui/icons/obj16/environment.svg"
   ],
   "file.svg": [
-	  "org.eclipse.ui/icons/full/obj16/file_obj.svg",
+    "org.eclipse.ui/icons/full/obj16/file_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/file_obj.svg",
     "org.eclipse.pde.ua.ui/icons/obj16/toc_leaftopic_obj.svg",
     "org.eclipse.pde.ui/icons/obj16/toc_leaftopic_obj.svg",
@@ -982,10 +982,9 @@
     "org.eclipse.egit.ui/icons/elcl16/filter_resource_funnel.svg",
     "org.eclipse.platform.doc.user/images/filter_ps.svg",
     "org.eclipse.debug.ui/icons/full/elcl16/filter_ps.svg"
-  ]
-  ,
+  ],
   "folder.svg": [
-	  "org.eclipse.ui/icons/full/obj16/fldr_obj.svg",
+    "org.eclipse.ui/icons/full/obj16/fldr_obj.svg",
     "org.eclipse.debug.ui/icons/full/obj16/fldr_obj.svg",
     "org.eclipse.e4.ui.workbench.swt/icons/full/obj16/fldr_obj.svg",
     "org.eclipse.mylyn.tasks.ui/icons/etool16/category.svg",
@@ -1006,7 +1005,7 @@
     "org.eclipse.jdt.ui/icons/full/obj16/jar_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/jar_l_obj.svg"
   ],
-  "line-break.svg" : [
+  "line-break.svg": [
     "org.eclipse.ui.workbench.texteditor/icons/full/etool16/wordwrap.svg",
     "org.eclipse.ui.console/icons/full/elcl16/wordwrap.svg"
   ],
@@ -1060,7 +1059,7 @@
     "org.eclipse.egit.ui/icons/obj16/disconnect_co.svg",
     "org.eclipse.terminal.view.ui/icons/elcl16/disconnect.svg"
   ],
-  "synchronize-resources.svg" : [
+  "synchronize-resources.svg": [
     "org.eclipse.team.ui/icons/full/eview16/synch_synch.svg",
     "org.eclipse.team.ui/icons/full/elcl16/synch_participants.svg",
     "org.eclipse.platform.doc.user/images/synch_participants.svg"
@@ -1101,7 +1100,7 @@
     "org.eclipse.pde.spy.preferences/icons/remove_co.svg",
     "org.eclipse.platform.doc.user/images/remove_co.svg"
   ],
-  "help.svg" : [
+  "help.svg": [
     "org.eclipse.help.ui/icons/etool16/help.svg",
     "org.eclipse.jface/icons/full/help.svg",
     "org.eclipse.mylyn.wikitext.ui/icons/help.svg",
@@ -1121,10 +1120,10 @@
     "org.eclipse.platform.doc.user/images/help.svg",
     "org.eclipse.platform.doc.user/images/linkto_help.svg"
   ],
-  "import_dir.svg": [
+  "import-dir.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/importdir_wiz.svg"
   ],
-  "export_dir.svg" : [
+  "export-dir.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/exportdir_wiz.svg"
   ],
   "skip-breakpoint.svg": [
@@ -1174,18 +1173,18 @@
     "org.eclipse.ui.ide.application/icons/full/elcl16/usearch_obj.svg",
     "org.eclipse.ui.ide/icons/full/elcl16/usearch_obj.svg"
   ],
-  "new_file.svg" : [
+  "new-file.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/newfile_wiz.svg",
     "org.eclipse.ui.genericeditor.tests/icons/newfile_wiz.svg",
     "org.eclipse.platform.doc.user/images/newfile_wiz.svg"
   ],
-  "new_folder.svg" : [
+  "new-folder.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/newfolder_wiz.svg",
     "org.eclipse.mylyn.tasks.ui/icons/etool16/category-new.svg",
     "org.eclipse.ui.genericeditor.tests/icons/newfolder_wiz.svg",
     "org.eclipse.platform.doc.user/images/newfolder_wiz.svg"
   ],
-  "new_group.svg" : [
+  "new-group.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/newgroup_wiz.svg"
   ],
   "check.svg": [
@@ -1214,7 +1213,7 @@
     "org.eclipse.ui.navigator.resources/icons/full/eview16/resource_persp.svg",
     "org.eclipse.ui.ide/icons/full/obj16/fileFolderType_filter.svg"
   ],
-  "enum.svg" : [
+  "enum.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/enum_obj.svg"
   ],
   "export-config.svg": [
@@ -1223,7 +1222,7 @@
   "import-config.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/import_config_obj.svg"
   ],
-  "pin.svg" : [
+  "pin.svg": [
     "org.eclipse.search/icons/full/elcl16/pin_view.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/pin_view.svg",
     "org.eclipse.ui/icons/full/etool16/pin_editor.svg",
@@ -1232,7 +1231,7 @@
     "org.eclipse.debug.ui/icons/full/elcl16/pin.svg",
     "org.eclipse.platform.doc.user/images/pin_editor.svg"
   ],
-  "tasks.svg" : [
+  "tasks.svg": [
     "org.eclipse.ui/icons/full/eview16/tasks_tsk.svg",
     "org.eclipse.ui.ide/icons/full/eview16/tasks_tsk.svg",
     "org.eclipse.ui.ide/icons/full/elcl16/showtsk_tsk.svg",
@@ -1248,7 +1247,7 @@
   "partition.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/arraypartition_obj.svg"
   ],
-  "print.svg" : [
+  "print.svg": [
     "org.eclipse.ui/icons/full/etool16/print_edit.svg",
     "org.eclipse.help.ui/icons/etool16/print_topic.svg",
     "org.eclipse.ui.browser/icons/clcl16/nav_print.svg",
@@ -1259,7 +1258,7 @@
     "org.eclipse.platform.doc.user/images/print_edit.svg",
     "org.eclipse.help.webapp/advanced/images/print_topic.svg"
   ],
-  "working_sets.svg" : [
+  "working-sets.svg": [
     "org.eclipse.ui/icons/full/obj16/workingsets.svg",
     "org.eclipse.ui.navigator.resources/icons/full/obj16/otherprojects_workingsets.svg",
     "org.eclipse.ui.ide/icons/full/elcl16/workingsets.svg",
@@ -1269,11 +1268,11 @@
   "register-group-indicator.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/genericreggroup_obj.svg"
   ],
-  "welcome.svg" : [
+  "welcome.svg": [
     "org.eclipse.ui.intro/icons/welcome16.svg",
     "org.eclipse.ui.intro.universal/icons/welcome16.svg"
   ],
-  "classpath.svg" : [
+  "classpath.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/classpath_obj.svg",
     "org.eclipse.ant.ui/icons/full/obj16/classpath.svg",
     "org.eclipse.jdt.debug.ui/icons/full/obj16/classpath_obj.svg",
@@ -1297,12 +1296,12 @@
   "memorychanged.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/memorychanged_obj.svg"
   ],
-  "open_new_resource_wizard.svg" : [
+  "open-new-resource-wizard.svg": [
     "org.eclipse.ui/icons/full/etool16/new_wiz.svg",
     "org.eclipse.ui.views/icons/full/elcl16/new.svg",
     "org.eclipse.platform.doc.user/images/new_wiz.svg"
   ],
-  "clear.svg" : [
+  "clear.svg": [
     "org.eclipse.core.tools.resources/icons/clear.svg",
     "org.eclipse.pde.ui/icons/elcl16/clear.svg",
     "org.eclipse.ui/icons/full/etool16/clear.svg",
@@ -1318,7 +1317,7 @@
     "org.eclipse.mylyn.tasks.ui/icons/etool16/context-clear.svg",
     "org.eclipse.jdt.astview/icons/e/clear.svg"
   ],
-  "sort.svg" : [
+  "sort.svg": [
     "org.eclipse.jdt.ui/icons/full/elcl16/search_sortmatch.svg",
     "org.eclipse.search/icons/full/elcl16/search_sortmatch.svg",
     "org.eclipse.ant.ui/icons/full/elcl16/alpha_mode.svg",
@@ -1331,7 +1330,7 @@
   "prototype.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/proto_tab.svg"
   ],
-  "compact-view.svg" : [
+  "compact-view.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/debug_view_compact.svg"
   ],
   "rundebug.svg": [
@@ -1340,7 +1339,7 @@
   "copyedit.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/copy_edit_co.svg"
   ],
-  "block-selection.svg" : [
+  "block-selection.svg": [
     "org.eclipse.ui.workbench.texteditor/icons/full/etool16/block_selection_mode.svg",
     "org.eclipse.platform.doc.user/images/block_selection_mode.svg"
   ],
@@ -1377,8 +1376,8 @@
   "save-all.svg": [
     "org.eclipse.ui/icons/full/etool16/saveall_edit.svg",
     "org.eclipse.platform.doc.user/images/saveall_edit.svg"
-  ],  
-  "highlight.svg" : [
+  ],
+  "highlight.svg": [
     "org.eclipse.ant.ui/icons/full/etool16/mark_occurrences.svg",
     "org.eclipse.help.ui/icons/elcl16/highlight.svg",
     "org.eclipse.help.webapp/advanced/images/e_highlight.svg",
@@ -1421,17 +1420,17 @@
     "org.eclipse.platform.doc.user/images/collapse_expand_all.svg",
     "org.eclipse.ui.cheatsheets/icons/elcl16/collapse_expand_all.svg"
   ],
-  "run-last.svg" : [
+  "run-last.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/runlast_co.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/relaunch.svg",
     "org.eclipse.unittest.ui/icons/full/elcl16/relaunch.svg",
     "org.eclipse.debug.ui/icons/full/elcl16/restart_co.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/relaunchf.svg"
   ],
-  "run-last-debug.svg" : [
+  "run-last-debug.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/debuglast_co.svg"
   ],
-  "cheatsheet.svg" : [
+  "cheatsheet.svg": [
     "org.eclipse.ui.cheatsheets/icons/view16/cheatsheet_view.svg",
     "org.eclipse.platform/icons/etool16/cheatsheet_view.svg",
     "org.eclipse.pde.ua.ui/icons/obj16/cheatsheet_obj.svg",
@@ -1451,7 +1450,7 @@
     "org.eclipse.jdt.ui/icons/full/elcl16/expandall.svg",
     "org.eclipse.pde.spy.preferences/icons/expandall.svg"
   ],
-  "bookmark.svg" : [
+  "bookmark.svg": [
     "org.eclipse.help.ui/icons/obj16/bookmarks_view.svg",
     "org.eclipse.ui.ide/icons/full/eview16/bkmrk_nav.svg",
     "org.eclipse.help.webapp/advanced/images/e_bookmarks_view.svg",
@@ -1460,7 +1459,7 @@
     "org.eclipse.help.ui/icons/obj16/bookmark_obj.svg",
     "org.eclipse.platform.doc.user/images/bookmark_obj.svg"
   ],
-  "rename.svg" : [
+  "rename.svg": [
     "org.eclipse.ui/icons/full/etool16/editor_area.svg",
     "org.eclipse.compare.win32/icons/full/elcl16/editor_area.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/correction_linked_rename.svg"
@@ -1491,7 +1490,7 @@
     "org.eclipse.ui.editors/icons/full/etool16/next_nav.svg",
     "org.eclipse.platform.doc.user/images/next_nav.svg"
   ],
-  "options.svg" : [
+  "options.svg": [
     "org.eclipse.ui/icons/full/elcl16/view_menu.svg",
     "org.eclipse.ui/icons/full/elcl16/thin_view_menu.svg",
     "org.eclipse.ui/icons/full/elcl16/button_menu.svg",
@@ -1500,13 +1499,13 @@
     "org.eclipse.platform.doc.user/images/view_menu.svg",
     "org.eclipse.tips.ui/icons/popup_menu.svg"
   ],
-  "show-in-history-view.svg" : [
+  "show-in-history-view.svg": [
     "org.eclipse.team.ui/icons/full/eview16/history_view.svg",
     "org.eclipse.search/icons/full/elcl16/tsearch_obj.svg",
     "org.eclipse.jdt.ui/icons/full/obj16/history_working_set_obj.svg",
     "org.eclipse.jdt.junit/icons/full/obj16/time_obj.svg"
   ],
-  "close.svg" : [
+  "close.svg": [
     "org.eclipse.ui/icons/full/elcl16/close_view.svg",
     "org.eclipse.ui/icons/full/elcl16/thin_close_view.svg",
     "org.eclipse.help.ui/icons/elcl16/close.svg",
@@ -1517,19 +1516,19 @@
     "org.eclipse.platform.doc.user/images/close_view.svg",
     "org.eclipse.ui.workbench.texteditor/icons/full/elcl16/close.svg"
   ],
-  "maximize.svg" : [
+  "maximize.svg": [
     "org.eclipse.ui/icons/full/elcl16/thin_max_view.svg",
     "org.eclipse.help.webapp/advanced/images/e_maximize.svg",
     "org.eclipse.help.webapp/advanced/images/maximize.svg",
     "org.eclipse.platform.doc.user/images/maximize.svg",
     "org.eclipse.pde.ui/icons/elcl16/maximize.svg"
   ],
-  "minimize.svg" : [
+  "minimize.svg": [
     "org.eclipse.ui/icons/full/elcl16/min_view.svg",
     "org.eclipse.ui/icons/full/elcl16/thin_min_view.svg",
     "org.eclipse.platform.doc.user/images/thin_min_view.svg"
   ],
-  "restore_view.svg" : [
+  "restore-view.svg": [
     "org.eclipse.ui/icons/full/elcl16/thin_restore_view.svg",
     "org.eclipse.ui/icons/full/etool16/fastview_restore.svg",
     "org.eclipse.help.webapp/advanced/images/e_restore.svg",
@@ -1555,23 +1554,23 @@
     "org.eclipse.jdt.ui/icons/full/elcl16/add_exc.svg",
     "org.eclipse.jdt.astview/icons/e/add.svg"
   ],
-  "internal_browser.svg" : [
+  "internal-browser.svg": [
     "org.eclipse.ui.browser/icons/obj16/internal_browser.svg",
     "org.eclipse.pde.ui/icons/obj16/discovery.svg"
   ],
-  "breakpoint_view.svg" : [
+  "breakpoint-view.svg": [
     "org.eclipse.debug.ui/icons/full/eview16/breakpoint_view.svg",
     "org.eclipse.ui/icons/full/obj16/generic_element.svg"
   ],
-  "cut.svg" : [
+  "cut.svg": [
     "org.eclipse.ui/icons/full/etool16/cut_edit.svg",
     "org.eclipse.platform.doc.user/images/cut_edit.svg"
   ],
-  "save_as.svg" : [
+  "save-as.svg": [
     "org.eclipse.ui/icons/full/etool16/saveas_edit.svg",
     "org.eclipse.platform.doc.user/images/saveas_edit.svg"
   ],
-  "import.svg" : [
+  "import.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/import_wiz.svg",
     "org.eclipse.egit.ui/icons/obj16/import_obj.svg",
     "org.eclipse.egit.ui/icons/obj16/import_prj.svg",
@@ -1583,7 +1582,7 @@
     "org.eclipse.platform.doc.user/images/import_wiz.svg",
     "org.eclipse.ant.ui/icons/full/ovr16/import_co.svg"
   ],
-  "export.svg" : [
+  "export.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/export_wiz.svg",
     "org.eclipse.mylyn.tasks.ui/icons/etool16/export.svg",
     "org.eclipse.pde.spy.bundle/icons/state_uninstalled.svg",
@@ -1593,12 +1592,12 @@
     "org.eclipse.platform.doc.user/images/export_wiz.svg",
     "org.eclipse.jdt.junit/icons/full/etool16/export_wiz.svg"
   ],
-  "progress_view.svg" : [
+  "progress-view.svg": [
     "org.eclipse.e4.ui.progress/icons/full/progress/pview.svg",
     "org.eclipse.ui/icons/full/progress/pview.svg",
     "org.eclipse.ui.ide/icons/full/eview16/pview.svg"
   ],
-  "plugin.svg" : [
+  "plugin.svg": [
     "org.eclipse.core.tools.resources/icons/plugin.svg",
     "org.eclipse.pde.api.tools.ui/icons/full/obj16/plugin_obj.svg",
     "org.eclipse.pde.runtime/icons/obj16/plugin_obj.svg",
@@ -1608,22 +1607,22 @@
     "org.eclipse.pde.ui/icons/eview16/plugin_depend.svg",
     "org.eclipse.pde.runtime/icons/obj16/plugins_obj.svg"
   ],
-  "minimap.svg" : [
+  "minimap.svg": [
     "org.eclipse.ui.workbench.texteditor/icons/full/eview16/minimap.svg"
   ],
-  "code-coverage.svg" : [
+  "code-coverage.svg": [
     "org.eclipse.debug.ui.launchview/icons/coverage.svg"
   ],
-  "problems_view_error.svg" : [
+  "problems-view-error.svg": [
     "org.eclipse.ui.ide/icons/full/eview16/problems_view_error.svg"
   ],
-  "problems_view_warning.svg" : [
+  "problems-view-warning.svg": [
     "org.eclipse.ui.ide/icons/full/eview16/problems_view_warning.svg"
   ],
-  "problems_view_info.svg" : [
+  "problems-view-info.svg": [
     "org.eclipse.ui.ide/icons/full/eview16/problems_view_info.svg"
   ],
-  "build-projects.svg" : [
+  "build-projects.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/build_exec.svg",
     "org.eclipse.pde.ui/icons/etool16/build_exec.svg",
     "org.eclipse.pde.ui/icons/obj16/build_exec.svg",
@@ -1632,10 +1631,10 @@
     "org.eclipse.platform.doc.user/images/build_exec.svg",
     "org.eclipse.platform.doc.user/images/build_tab.svg"
   ],
-  "debug-tool-tip.svg" : [
+  "debug-tool-tip.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/debugtt_obj.svg"
   ],
-  "info.svg" : [
+  "info.svg": [
     "org.eclipse.ui/icons/full/obj16/info_tsk.svg",
     "org.eclipse.ltk.ui.refactoring/icons/full/obj16/info_obj.svg",
     "org.eclipse.ui.views.log/icons/obj16/info_st_obj.svg",
@@ -1648,33 +1647,33 @@
     "org.eclipse.jdt.ui/icons/full/obj16/info_obj.svg",
     "org.eclipse.platform.doc.user/images/info_obj.svg"
   ],
-  "copy-content-to-left.svg" : [
+  "copy-content-to-left.svg": [
     "org.eclipse.compare/icons/full/elcl16/copycont_l_co.svg",
     "org.eclipse.team.ui/icons/full/elcl16/checkout_action.svg",
     "org.eclipse.platform.doc.user/images/copycont_l_co.svg"
   ],
-  "copy-content-to-right.svg" : [
+  "copy-content-to-right.svg": [
     "org.eclipse.compare/icons/full/elcl16/copycont_r_co.svg",
     "org.eclipse.team.ui/icons/full/elcl16/checkin_action.svg",
     "org.eclipse.platform.doc.user/images/copycont_r_co.svg"
   ],
-  "favorite.svg" : [
+  "favorite.svg": [
     "org.eclipse.debug.ui.launchview/icons/favorite_star.svg"
   ],
-  "new_project.svg" : [
+  "new-project.svg": [
     "org.eclipse.ui.ide/icons/full/etool16/newprj_wiz.svg",
     "org.eclipse.platform.doc.user/images/newprj_wiz.svg"
   ],
-  "new_text_file.svg" : [
+  "new-text-file.svg": [
     "org.eclipse.ui.editors/icons/full/etool16/new_untitled_text_file.svg"
   ],
-  "profile-execution.svg" : [
+  "profile-execution.svg": [
     "org.eclipse.debug.ui/icons/full/etool16/profile_exc.svg",
     "org.eclipse.e4.ui.model.workbench.edit/icons/full/obj16/CommandParameter.svg",
     "org.eclipse.pde.ui/icons/obj16/profile_exc.svg",
     "org.eclipse.debug.ui.launchview/icons/profile_exc.svg"
   ],
-  "templates.svg" : [
+  "templates.svg": [
     "org.eclipse.jdt.ui/icons/full/eview16/templates.svg",
     "org.eclipse.ui.workbench.texteditor/icons/full/eview16/templates.svg",
     "org.eclipse.ui.workbench.texteditor/icons/full/obj16/template_obj.svg",
@@ -1682,10 +1681,10 @@
     "org.eclipse.ant.ui/icons/full/obj16/template_obj.svg",
     "org.eclipse.jdt.ui/icons/full/elcl16/templateprop_co.svg"
   ],
-  "new-terminal.svg" : [
+  "new-terminal.svg": [
     "org.eclipse.terminal.view.ui/icons/elcl16/new_terminal_view.svg"
   ],
-  "library.svg" : [
+  "library.svg": [
     "org.eclipse.debug.ui/icons/full/eview16/module_view.svg",
     "eclipse.platform.releng.aggregator/sites/eclipse/overview/images/build_done.svg",
     "org.eclipse.pde.runtime/icons/obj16/java_lib_obj.svg",
@@ -1694,103 +1693,103 @@
     "org.eclipse.jdt.debug.ui/icons/full/obj16/library_obj.svg",
     "org.eclipse.pde.api.tools.ui/icons/full/obj16/library_obj.svg"
   ],
-  "compare-previous-difference.svg" : [
+  "compare-previous-difference.svg": [
     "org.eclipse.compare/icons/full/elcl16/prev_diff_nav.svg",
     "org.eclipse.platform.doc.user/images/prev_diff_nav.svg"
   ],
-  "success-progress-bar-1.svg" : [
+  "success-progress-bar-1.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss1.svg"
   ],
-  "success-progress-bar-2.svg" : [
+  "success-progress-bar-2.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss2.svg"
   ],
-  "success-progress-bar-3.svg" : [
+  "success-progress-bar-3.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss3.svg"
   ],
-  "success-progress-bar-4.svg" : [
+  "success-progress-bar-4.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss4.svg"
   ],
-  "success-progress-bar-5.svg" : [
+  "success-progress-bar-5.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss5.svg"
   ],
-  "success-progress-bar-6.svg" : [
+  "success-progress-bar-6.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss6.svg"
   ],
-  "success-progress-bar-7.svg" : [
+  "success-progress-bar-7.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss7.svg"
   ],
-  "success-progress-bar-8.svg" : [
+  "success-progress-bar-8.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss8.svg"
   ],
-  "success-progress-bar-9.svg" : [
+  "success-progress-bar-9.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ss9.svg"
   ],
-  "copy-view-to-clipboard.svg" : [
+  "copy-view-to-clipboard.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/copyviewtoclipboard_tsk.svg",
     "org.eclipse.pde.ui/icons/obj16/copyviewtoclipboard_tsk.svg"
   ],
-  "font.svg" : [
+  "font.svg": [
     "org.eclipse.ui/icons/full/obj16/font.svg"
   ],
-  "compare-next-difference.svg" : [
+  "compare-next-difference.svg": [
     "org.eclipse.compare/icons/full/elcl16/next_diff_nav.svg",
     "org.eclipse.platform.doc.user/images/next_diff_nav.svg"
   ],
-  "compare-previous-change.svg" : [
+  "compare-previous-change.svg": [
     "org.eclipse.compare/icons/full/elcl16/prev_change_nav.svg",
     "org.eclipse.platform.doc.user/images/prev_change_nav.svg"
   ],
-  "compare-next-change.svg" : [
+  "compare-next-change.svg": [
     "org.eclipse.compare/icons/full/elcl16/next_change_nav.svg",
     "org.eclipse.platform.doc.user/images/next_change_nav.svg"
   ],
-  "copy-from-right-to-left.svg" : [
+  "copy-from-right-to-left.svg": [
     "org.eclipse.compare/icons/full/elcl16/copy_l_co.svg",
     "org.eclipse.platform.doc.user/images/copy_l_co.svg"
   ],
-  "copy-from-left-to-right.svg" : [
+  "copy-from-left-to-right.svg": [
     "org.eclipse.compare/icons/full/elcl16/copy_r_co.svg",
     "org.eclipse.platform.doc.user/images/copy_r_co.svg"
   ],
-  "layout.svg" : [
+  "layout.svg": [
     "org.eclipse.e4.ui.workbench.addons.swt/icons/full/obj16/layout_co.svg",
     "org.eclipse.ui/icons/full/obj16/layout_co.svg"
   ],
-  "compare-view.svg" : [
+  "compare-view.svg": [
     "org.eclipse.compare/icons/full/eview16/compare_view.svg",
     "org.eclipse.team.ui/icons/full/eview16/compare_view.svg",
     "org.eclipse.jdt.junit/icons/full/elcl16/compare.svg",
     "org.eclipse.mylyn.tasks.ui/icons/etool16/compare.svg",
     "org.eclipse.unittest.ui/icons/full/elcl16/compare.svg"
   ],
-  "default.svg" : [
+  "default.svg": [
     "org.eclipse.ant.ui/icons/full/obj16/eclipse_obj.svg",
     "org.eclipse.pde.ui.tests/icons/sample.svg",
     "org.eclipse.ui.examples.javaeditor/icons/resolver.svg",
     "org.eclipse.ui.examples.javaeditor/icons/sample.svg"
   ],
-  "main-tab.svg" : [
+  "main-tab.svg": [
     "org.eclipse.ant.ui/icons/full/obj16/main_tab.svg",
     "org.eclipse.pde.ui/icons/obj16/main_tab.svg",
     "org.eclipse.ui.externaltools/icons/full/obj16/main_tab.svg"
   ],
-  "whitespace.svg" : [
+  "whitespace.svg": [
     "org.eclipse.ui.workbench.texteditor/icons/full/etool16/show_whitespace_chars.svg",
     "org.eclipse.platform.doc.user/images/show_whitespace_chars.svg"
   ],
-  "export-breakpoints.svg" : [
+  "export-breakpoints.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/export_brkpts.svg"
   ],
-  "resource-count.svg" : [
+  "resource-count.svg": [
     "org.eclipse.core.tools.resources/icons/spy.svg"
   ],
-  "import-breakpoints.svg" : [
+  "import-breakpoints.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/import_brkpts.svg"
   ],
-  "edit-source-lookup-path.svg" : [
+  "edit-source-lookup-path.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/edtsrclkup_co.svg"
   ],
-  "home.svg" : [
+  "home.svg": [
     "org.eclipse.ui.browser/icons/clcl16/nav_home.svg",
     "org.eclipse.ui.browser/icons/elcl16/nav_home.svg",
     "org.eclipse.ui.intro/icons/full/elcl16/home_nav.svg",
@@ -1799,118 +1798,118 @@
     "org.eclipse.platform.doc.user/images/home_nav.svg",
     "org.eclipse.help.webapp/advanced/images/home.svg"
   ],
-  "console-error-output.svg" : [
+  "console-error-output.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/writeerr_co.svg"
   ],
-  "launch-configuration.svg" : [
+  "launch-configuration.svg": [
     "org.eclipse.debug.ui/icons/full/obj16/launchConfiguration.svg"
   ],
-  "new-testcase.svg" : [
+  "new-testcase.svg": [
     "org.eclipse.jdt.junit/icons/full/etool16/new_testcase.svg",
     "org.eclipse.unittest.ui/icons/full/etool16/new_testcase.svg",
     "org.eclipse.jdt.ui/icons/full/etool16/new_testcase.svg"
   ],
-  "new-class.svg" : [
+  "new-class.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/newclass_wiz.svg"
   ],
-  "new-enum.svg" : [
+  "new-enum.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/newenum_wiz.svg"
   ],
-  "new-annotation.svg" : [
+  "new-annotation.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/newannotation_wiz.svg"
   ],
-  "new-interface.svg" : [
+  "new-interface.svg": [
     "org.eclipse.jdt.ui/icons/full/etool16/newint_wiz.svg"
   ],
-  "console-standard-output.svg" : [
+  "console-standard-output.svg": [
     "org.eclipse.debug.ui/icons/full/elcl16/writeout_co.svg"
   ],
-  "test-suite.svg" : [
+  "test-suite.svg": [
     "org.eclipse.unittest.ui/icons/full/obj16/tsuite.svg",
     "org.eclipse.jdt.junit/icons/full/obj16/tsuite.svg"
   ],
-  "test-suite-error.svg" : [
+  "test-suite-error.svg": [
     "org.eclipse.jdt.junit/icons/full/obj16/tsuiteerror.svg",
     "org.eclipse.unittest.ui/icons/full/obj16/tsuiteerror.svg"
   ],
-  "test-suite-fail.svg" : [
+  "test-suite-fail.svg": [
     "org.eclipse.jdt.junit/icons/full/obj16/tsuitefail.svg",
     "org.eclipse.unittest.ui/icons/full/obj16/tsuitefail.svg"
   ],
-  "test-suite-ok.svg" : [
+  "test-suite-ok.svg": [
     "org.eclipse.unittest.ui/icons/full/obj16/tsuiteok.svg",
     "org.eclipse.jdt.junit/icons/full/obj16/tsuiteok.svg"
   ],
-  "test-suite-run.svg" : [
+  "test-suite-run.svg": [
     "org.eclipse.jdt.junit/icons/full/obj16/tsuiterun.svg",
     "org.eclipse.unittest.ui/icons/full/obj16/tsuiterun.svg"
   ],
-  "newclass_wiz.svg" : [
+  "newclass-wiz.svg": [
     "org.eclipse.jdt.ui/icons/full/wizban/newclass_wiz.svg"
   ],
-  "newinterface_wiz.svg" : [
+  "newinterface-wiz.svg": [
     "org.eclipse.jdt.ui/icons/full/wizban/newint_wiz.svg"
   ],
-  "newenum_wiz.svg" : [
+  "newenum-wiz.svg": [
     "org.eclipse.jdt.ui/icons/full/wizban/newenum_wiz.svg"
   ],
-  "new_wiz.svg" : [
+  "new-wiz.svg": [
     "org.eclipse.ui/icons/full/wizban/new_wiz.svg",
     "org.eclipse.ui.ide/icons/full/wizban/new_wiz.svg"
   ],
-  "annotation-protected.svg" : [
+  "annotation-protected.svg": [
     "org.eclipse.jdt.ui/icons/full/obj16/annotation_protected_obj.svg"
   ],
-  "test-run.svg" : [
+  "test-run.svg": [
     "org.eclipse.jdt.junit/icons/full/obj16/testrun.svg",
     "org.eclipse.unittest.ui/icons/full/obj16/testrun.svg"
   ],
-  "test-ok.svg" : [
+  "test-ok.svg": [
     "org.eclipse.jdt.junit/icons/full/obj16/testok.svg",
     "org.eclipse.unittest.ui/icons/full/obj16/testok.svg"
   ],
-  "test-fail.svg" : [
+  "test-fail.svg": [
     "org.eclipse.jdt.junit/icons/full/obj16/testfail.svg",
     "org.eclipse.unittest.ui/icons/full/obj16/testfail.svg"
   ],
-  "test-error.svg" : [
+  "test-error.svg": [
     "org.eclipse.unittest.ui/icons/full/obj16/testerr.svg",
     "org.eclipse.jdt.junit/icons/full/obj16/testerr.svg"
   ],
-  "test-assumption-fail.svg" : [
+  "test-assumption-fail.svg": [
     "org.eclipse.jdt.junit/icons/full/obj16/testassumptionfailed.svg",
     "org.eclipse.unittest.ui/icons/full/obj16/testassumptionfailed.svg",
     "org.eclipse.jdt.junit/icons/full/obj16/testignored.svg"
   ],
-  "thread-group.svg" : [
+  "thread-group.svg": [
     "org.eclipse.jdt.debug.ui/icons/full/obj16/threadgroup_obj.svg",
     "org.eclipse.jdt.doc.user/images/org.eclipse.jdt.debug.ui/obj16/threadgroup_obj.svg"
   ],
-  "failure-progress-bar-1.svg" : [
+  "failure-progress-bar-1.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff1.svg"
   ],
-  "failure-progress-bar-2.svg" : [
+  "failure-progress-bar-2.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff2.svg"
   ],
-  "failure-progress-bar-3.svg" : [
+  "failure-progress-bar-3.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff3.svg"
   ],
-  "failure-progress-bar-4.svg" : [
+  "failure-progress-bar-4.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff4.svg"
   ],
-  "failure-progress-bar-5.svg" : [
+  "failure-progress-bar-5.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff5.svg"
   ],
-  "failure-progress-bar-6.svg" : [
+  "failure-progress-bar-6.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff6.svg"
   ],
-  "failure-progress-bar-7.svg" : [
+  "failure-progress-bar-7.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff7.svg"
   ],
-  "failure-progress-bar-8.svg" : [
+  "failure-progress-bar-8.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff8.svg"
   ],
-  "failure-progress-bar-9.svg" : [
+  "failure-progress-bar-9.svg": [
     "org.eclipse.jdt.junit/icons/full/prgss/ff9.svg"
   ]
 }
