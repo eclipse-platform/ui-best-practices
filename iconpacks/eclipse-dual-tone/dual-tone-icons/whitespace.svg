@@ -24,13 +24,13 @@
      inkscape:deskcolor="#ffffff"
      inkscape:document-units="px"
      showgrid="true"
-     inkscape:zoom="31.78916"
-     inkscape:cx="8.4462753"
-     inkscape:cy="8.3204463"
+     inkscape:zoom="21.045675"
+     inkscape:cx="5.1316958"
+     inkscape:cy="9.5031403"
      inkscape:window-width="1728"
-     inkscape:window-height="990"
+     inkscape:window-height="1005"
      inkscape:window-x="0"
-     inkscape:window-y="344"
+     inkscape:window-y="33"
      inkscape:window-maximized="1"
      inkscape:current-layer="layer1"
      showguides="true">
@@ -56,8 +56,8 @@
      inkscape:groupmode="layer"
      id="layer1">
     <path
-       id="path3"
-       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
-       d="m 1.323692,0 c -1.09944431,0.23492052 -1.01851753,2.160202 0,2.3818279 H 1.8528584 V 3.9697131 A 0.26484197,0.26464771 0 0 0 2.1187347,4.2333269 0.26484197,0.26464771 0 0 0 2.382542,3.9697131 V 0.52929509 H 2.7792874 V 3.9697131 A 0.26484197,0.26464771 0 0 0 3.045681,4.2333269 0.26484197,0.26464771 0 0 0 3.3094883,3.9697131 V 0.52929509 H 3.4382884 A 0.26484197,0.26464771 0 0 0 3.7041646,0.26361376 0.26484197,0.26464771 0 0 0 3.4382884,0 H 3.045681 3.0425775 2.1187347 2.1166656 1.8533757 1.5968102 Z" />
+       id="path6"
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;fill-opacity:1;stroke-width:0.999994;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000"
+       d="M 1.6660894,0.2646034 C 1.3019683,0.26958889 0.99139146,0.54647281 0.86144928,0.93620582 0.73150709,1.3259387 0.79049545,1.7677887 1.0252713,2.0825794 c 0.2039502,0.2734592 0.525091,0.4006954 0.8263453,0.328052 v 1.425347 A 0.13229827,0.13225435 0 0 0 1.9844314,3.9687489 0.13229827,0.13225435 0 0 0 2.1172461,3.8359784 V 0.53014467 H 2.6464377 V 3.8359784 A 0.13229827,0.13225435 0 0 0 2.7771853,3.9687489 0.13229827,0.13225435 0 0 0 2.91,3.8359784 V 0.53014467 H 3.3068939 A 0.13229777,0.13225385 0 0 0 3.4397087,0.39737403 0.13229777,0.13225385 0 0 0 3.3068939,0.2646034 H 2.7787357 2.7771853 1.985465 1.9833978 1.7208691 a 0.13229777,0.13225385 0 0 0 -0.026356,0.002583 0.13229777,0.13225385 0 0 0 -0.028424,-0.002583 z" />
   </g>
 </svg>
