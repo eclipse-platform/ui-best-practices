@@ -24,12 +24,12 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:zoom="28.266446"
-     inkscape:cx="8.4906323"
-     inkscape:cy="7.8361461"
-     inkscape:window-width="1640"
-     inkscape:window-height="990"
-     inkscape:window-x="88"
+     inkscape:zoom="16.384698"
+     inkscape:cx="-3.6009209"
+     inkscape:cy="4.3333115"
+     inkscape:window-width="1728"
+     inkscape:window-height="1005"
+     inkscape:window-x="0"
      inkscape:window-y="33"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg6"
@@ -54,7 +54,7 @@
   <defs
      id="defs6" />
   <path
-     id="path2"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;fill-opacity:1"
-     d="M 3 0 A 1 1 0 0 0 2 1 L 2 15 A 1 1 0 0 0 3 16 A 1 1 0 0 0 4 15 L 4 12.5 L 8.3300781 12.5 A 1 1 0 0 0 8.5 12.486328 L 8.5 13.150391 C 8.5 13.746059 9.0039408 14.25 9.5996094 14.25 L 12.900391 14.25 C 13.496059 14.25 14 13.746059 14 13.150391 L 14 9.8496094 C 14 9.2539408 13.496059 8.75 12.900391 8.75 L 9.5996094 8.75 C 9.0039408 8.75 8.5 9.2539408 8.5 9.8496094 L 8.5 10.513672 A 1 1 0 0 0 8.3300781 10.5 L 4 10.5 L 4 5.5 L 8.3222656 5.5 A 1 1 0 0 0 8.5 5.484375 L 8.5 6.1503906 C 8.5 6.7460592 9.0039408 7.25 9.5996094 7.25 L 12.900391 7.25 C 13.496059 7.25 14 6.7460592 14 6.1503906 L 14 2.8496094 C 14 2.2539408 13.496059 1.75 12.900391 1.75 L 9.5996094 1.75 C 9.0039408 1.75 8.5 2.2539408 8.5 2.8496094 L 8.5 3.515625 A 1 1 0 0 0 8.3222656 3.5 L 4 3.5 L 4 1 A 1 1 0 0 0 3 0 z M 10.5 3.75 L 12 3.75 L 12 5.25 L 10.5 5.25 L 10.5 3.75 z M 10.5 10.75 L 12 10.75 L 12 12.25 L 10.5 12.25 L 10.5 10.75 z " />
+     id="path1"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1;fill-opacity:1"
+     d="M 2.5 1 A 0.5 0.5 0 0 0 2 1.5 L 2 14.5 A 0.5 0.5 0 0 0 2.5 15 A 0.5 0.5 0 0 0 3 14.5 L 3 12.5 L 7.9765625 12.5 A 0.49999949 0.49999949 0 0 0 8 12.5 L 8 14.5 A 0.50005 0.50005 0 0 0 8.5 15 L 13.5 15 A 0.50005 0.50005 0 0 0 14 14.5 L 14 9.5 A 0.50005 0.50005 0 0 0 13.5 9 L 8.5 9 A 0.50005 0.50005 0 0 0 8 9.5 L 8 11.5 A 0.49999949 0.49999949 0 0 0 7.9765625 11.5 L 3 11.5 L 3 4.5 L 7.9960938 4.5 A 0.49999949 0.49999949 0 0 0 8 4.5 L 8 6.5 A 0.50005 0.50005 0 0 0 8.5 7 L 13.5 7 A 0.50005 0.50005 0 0 0 14 6.5 L 14 1.5 A 0.50005 0.50005 0 0 0 13.5 1 L 8.5 1 A 0.50005 0.50005 0 0 0 8 1.5 L 8 3.5 A 0.49999949 0.49999949 0 0 0 7.9960938 3.5 L 3 3.5 L 3 1.5 A 0.5 0.5 0 0 0 2.5 1 z M 9 2 L 13 2 L 13 6 L 9 6 L 9 2 z M 9 10 L 13 10 L 13 14 L 9 14 L 9 10 z " />
 </svg>

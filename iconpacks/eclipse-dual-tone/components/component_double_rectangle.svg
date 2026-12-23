@@ -32,7 +32,7 @@
      inkscape:pagecheckerboard="false"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="26.845948"
-     inkscape:cx="3.4269604"
+     inkscape:cx="3.4642099"
      inkscape:cy="9.945635"
      inkscape:window-width="1728"
      inkscape:window-height="999"
@@ -200,12 +200,8 @@
      inkscape:label="icon"
      style="fill:none;stroke:#8f8f8f;stroke-width:1;stroke-linecap:round;stroke-linejoin:round">
     <path
-       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke:none;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1;fill-opacity:1"
-       d="M 3.5,3 A 0.5000475,0.5000475 0 0 0 3,3.5 v 11 A 0.5000475,0.5000475 0 0 0 3.5,15 h 11 A 0.5000475,0.5000475 0 0 0 15,14.5 V 3.5 A 0.5000475,0.5000475 0 0 0 14.5,3 Z M 4,4 H 14 V 14 H 4 Z"
-       id="rect1" />
-    <path
-       id="rect1-9"
-       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke:none;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1;fill-opacity:1"
-       d="M 1.5 1 A 0.50005 0.50005 0 0 0 1 1.5 L 1 12.5 A 0.50005 0.50005 0 0 0 1.5 13 L 4 13 L 4 12 L 2 12 L 2 2 L 12 2 L 12 4 L 13 4 L 13 1.5 A 0.50005 0.50005 0 0 0 12.5 1 L 1.5 1 z " />
+       id="path3"
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke:none;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+       d="M 1.5,0.99999782 A 0.5,0.5 0 0 0 0.99999996,1.4999978 V 11.499998 A 0.5,0.5 0 0 0 1.5,11.999998 H 4 v 2.5 a 0.5,0.5 0 0 0 0.5,0.5 h 10 a 0.5,0.5 0 0 0 0.06445,-0.0039 A 0.5,0.5 0 0 0 15,14.499998 V 4.4999978 a 0.5,0.5 0 0 0 -0.5,-0.5 H 12 v -2.5 A 0.5,0.5 0 0 0 11.5,0.99999782 Z M 2,1.9999978 h 9 v 2 H 4.5 a 0.5,0.5 0 0 0 -0.5,0.5 V 10.999998 H 2 Z m 3,3 h 9 V 13.999998 H 5 Z" />
   </g>
 </svg>

@@ -25,12 +25,12 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#545454"
      inkscape:zoom="22.627417"
-     inkscape:cx="5.8778251"
-     inkscape:cy="5.855728"
+     inkscape:cx="-2.3422912"
+     inkscape:cy="11.313708"
      inkscape:window-width="1728"
-     inkscape:window-height="990"
+     inkscape:window-height="1005"
      inkscape:window-x="0"
-     inkscape:window-y="344"
+     inkscape:window-y="33"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg6"
      showguides="true"
@@ -388,19 +388,16 @@
        only_selected="false"
        hide_knots="false" />
   </defs>
-  <path
-     id="rect1-7"
-     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#a8a8a8;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000"
-     d="M 1.0996094 0 C 0.50394137 0 0 0.5058625 0 1.1015625 L 0 11.400391 C 0 11.996091 0.50394137 12.5 1.0996094 12.5 L 3.5 12.5 L 3.5 14.900391 C 3.5 15.496091 4.0039414 16 4.5996094 16 L 8.0703125 16 C 8.0276241 15.845588 8.0039062 15.682848 8.0039062 15.513672 L 8.0039062 14 L 5.5 14 L 5.5 5.5 L 14 5.5 L 14 8.6640625 L 16 9.921875 L 16 4.6015625 C 16 4.0058625 15.496059 3.5 14.900391 3.5 L 12.5 3.5 L 12.5 1.1015625 C 12.5 0.5058625 11.996059 0 11.400391 0 L 1.0996094 0 z M 2 2 L 10.5 2 L 10.5 3.5 L 4.5996094 3.5 C 4.0039414 3.5 3.5 4.0058625 3.5 4.6015625 L 3.5 10.5 L 2 10.5 L 2 2 z M 16 14.078125 L 12.943359 16 L 14.900391 16 C 15.496059 16 16 15.496091 16 14.900391 L 16 14.078125 z " />
-  <path
-     style="color:#000000;display:inline;fill:#499c54;fill-opacity:1;stroke:none;stroke-width:1.14203;stroke-linecap:square;-inkscape-stroke:none;paint-order:markers stroke fill"
-     d="M 9.4700011,15.152002 5.5299989,8.8479983 a 0.625,0.625 0 0 0 -1.0599978,0 L 0.52999894,15.152002 A 0.55424764,0.55424764 61.002692 0 0 1,16 h 8 a 0.55424764,0.55424764 118.99731 0 0 0.4700011,-0.847998 z"
-     id="path40-3-0"
-     inkscape:path-effect="#path-effect1-2"
-     inkscape:original-d="M 10,16 5,8 0,16 Z"
-     transform="matrix(0,0.87830094,-0.87298096,0,23.467695,7.6084953)" />
   <g
      id="path40-3-0-0"
      style="opacity:1"
      transform="matrix(0,0.87830094,-0.87298096,0,23.467695,7.6084953)" />
+  <path
+     id="path3"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="M 1.5 1 A 0.5 0.5 0 0 0 1 1.5 L 1 11.5 A 0.5 0.5 0 0 0 1.5 12 L 4 12 L 4 14.5 A 0.5 0.5 0 0 0 4.5 15 L 8.0683594 15 C 8.0246896 14.867625 7.9999998 14.725045 8 14.574219 L 8 14 L 5 14 L 5 5 L 14 5 L 14 9.4746094 L 15 10.070312 L 15 4.5 A 0.5 0.5 0 0 0 14.5 4 L 12 4 L 12 1.5 A 0.5 0.5 0 0 0 11.5 1 L 1.5 1 z M 2 2 L 11 2 L 11 4 L 4.5 4 A 0.5 0.5 0 0 0 4 4.5 L 4 11 L 2 11 L 2 2 z M 15 12.929688 L 14 13.525391 L 14 14 L 13.205078 14 L 11.529297 15 L 14.5 15 A 0.5 0.5 0 0 0 14.564453 14.996094 A 0.5 0.5 0 0 0 15 14.5 L 15 12.929688 z " />
+  <path
+     style="color:#000000;display:inline;fill:#4ca157;fill-opacity:1;stroke:none;stroke-width:0.999997;stroke-linecap:square;stroke-linejoin:round;-inkscape-stroke:none;paint-order:markers stroke fill"
+     d="m 9.683341,14.935256 5.079947,-3.027946 a 0.50364289,0.48032102 0 0 0 0,-0.814623 L 9.683341,8.0647445 A 0.44662861,0.42594686 0 0 0 9,8.4259455 v 6.1481075 a 0.44662861,0.42594686 0 0 0 0.683341,0.361203 z"
+     id="path40-3-0-03" />
 </svg>
