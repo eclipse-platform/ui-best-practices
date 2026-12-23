@@ -6,8 +6,8 @@
    fill="none"
    version="1.1"
    id="svg6"
-   sodipodi:docname="var_cntnt_prvdr.svg"
-   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="toggle-logical-structure.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
    inkscape:export-filename="collapseall_16x16.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
@@ -24,13 +24,13 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#545454"
-     inkscape:zoom="32"
-     inkscape:cx="6.125"
-     inkscape:cy="7.171875"
-     inkscape:window-width="1920"
-     inkscape:window-height="991"
-     inkscape:window-x="-9"
-     inkscape:window-y="-9"
+     inkscape:zoom="23.77042"
+     inkscape:cx="-1.4303492"
+     inkscape:cy="5.0482912"
+     inkscape:window-width="1728"
+     inkscape:window-height="1005"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg6"
      showgrid="true">
@@ -100,12 +100,14 @@
       </g>
     </clipPath>
   </defs>
+  <circle
+     style="fill:none;stroke:#8f8f8f;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+     id="path1-2"
+     cx="8"
+     cy="8"
+     r="6.5" />
   <path
-     id="path3"
-     style="stroke:#a8a8a8;stroke-width:2;stroke-linecap:round"
-     d="M 15,8 A 7,7 0 0 1 8,15 7,7 0 0 1 1,8 7,7 0 0 1 8,1 7,7 0 0 1 15,8 Z" />
-  <path
-     id="path1"
-     style="fill:#a8a8a8;stroke-width:3;stroke-linecap:round"
-     d="M 8 3.5 A 1.5 1.5 0 0 0 6.5 5 A 1.5 1.5 0 0 0 6.7324219 5.7988281 L 5.3789062 8.5097656 A 1.5 1.5 0 0 0 4 10 A 1.5 1.5 0 0 0 5.5 11.5 A 1.5 1.5 0 0 0 7 10 A 1.5 1.5 0 0 0 6.9824219 9.7714844 L 8 7.734375 L 9.0175781 9.7753906 A 1.5 1.5 0 0 0 9 10 A 1.5 1.5 0 0 0 10.5 11.5 A 1.5 1.5 0 0 0 12 10 A 1.5 1.5 0 0 0 10.619141 8.5058594 L 9.2675781 5.7988281 A 1.5 1.5 0 0 0 9.5 5 A 1.5 1.5 0 0 0 8 3.5 z " />
+     id="path6"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000"
+     d="M 8 3 C 7.4536376 3 7 3.4536376 7 4 C 7 4.2222362 7.0753515 4.4284383 7.2011719 4.5957031 L 4.8808594 10.007812 C 4.3896011 10.068283 4 10.494167 4 11 C 4 11.546362 4.4536376 12 5 12 C 5.5463624 12 6 11.546362 6 11 C 6 10.777764 5.9246485 10.571562 5.7988281 10.404297 L 8 5.2675781 L 10.201172 10.404297 C 10.075351 10.571562 10 10.777764 10 11 C 10 11.546362 10.453638 12 11 12 C 11.546362 12 12 11.546362 12 11 C 12 10.494167 11.610399 10.068283 11.119141 10.007812 L 11.117188 10.007812 L 8.7988281 4.5957031 C 8.9246486 4.4284383 9 4.2222362 9 4 C 9 3.4536376 8.5463624 3 8 3 z " />
 </svg>
