@@ -229,7 +229,7 @@ public class GenerateIconPack {
 	private static Map<String, String> mappingKeys(Map<String, String> iconByOriginal) {
 		Map<String, Set<String>> iconsByStem = new TreeMap<>();
 		iconByOriginal.forEach((original, icon) -> iconsByStem
-				.computeIfAbsent(IMAGE_EXTENSION.matcher(original).replaceFirst(""), stem -> new TreeSet<>()).add(icon));
+				.computeIfAbsent(IMAGE_EXTENSION.matcher(original).replaceFirst(""), _ -> new TreeSet<>()).add(icon));
 		Map<String, String> iconByKey = new TreeMap<>();
 		iconByOriginal.forEach((original, icon) -> {
 			String stem = IMAGE_EXTENSION.matcher(original).replaceFirst("");

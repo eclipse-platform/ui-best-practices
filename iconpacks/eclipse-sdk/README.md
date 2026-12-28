@@ -29,7 +29,7 @@ the Eclipse SDK build can include it.
 To work on the packs in the Eclipse IDE, import this directory with _File > Import > Existing Maven Projects_,
 which generates the packs.
 After the icons or the mapping changed, for example by a pull, generate them again with _Maven > Update Project_,
-or with a JDK 17 or newer by running `java icon-pack-generator/GenerateIconPack.java` in this directory and
+or with a JDK 25 or newer by running `java icon-pack-generator/GenerateIconPack.java` in this directory and
 refreshing the pack projects.
 
 ## Adding a pack
