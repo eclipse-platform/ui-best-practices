@@ -6,7 +6,7 @@
    fill="none"
    version="1.1"
    id="svg6"
-   sodipodi:docname="z_local-variable.svg"
+   sodipodi:docname="local-variable.svg"
    inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
    inkscape:export-filename="import_config_obj_16x16.png"
    inkscape:export-xdpi="96"
@@ -24,13 +24,13 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#ffffff"
-     inkscape:zoom="9.9936975"
-     inkscape:cx="-6.9043515"
-     inkscape:cy="21.56359"
+     inkscape:zoom="19.987395"
+     inkscape:cx="7.0544461"
+     inkscape:cy="8.9806601"
      inkscape:window-width="1972"
      inkscape:window-height="1211"
-     inkscape:window-x="1592"
-     inkscape:window-y="181"
+     inkscape:window-x="1011"
+     inkscape:window-y="159"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg6"
      showguides="true"
@@ -54,7 +54,7 @@
   <defs
      id="defs6" />
   <path
-     style="opacity:1;fill:none;stroke:#a8a8a8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
-     d="m 5,1 v 14 h 7"
-     id="path1" />
+     id="path7"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#8f8f8f;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="M 5.5,1 A 0.5,0.5 0 0 0 5,1.5 v 13 A 0.5,0.5 0 0 0 5.5,15 h 5 A 0.5,0.5 0 0 0 11,14.5 0.5,0.5 0 0 0 10.5,14 H 6 V 1.5 A 0.5,0.5 0 0 0 5.5,1 Z" />
 </svg>
